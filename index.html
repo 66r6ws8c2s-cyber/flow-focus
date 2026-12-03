@@ -15,6 +15,21 @@ h1{font-size:20px;margin:0;letter-spacing:-.3px;font-weight:700;color:var(--ink)
 .group{margin:0 0 20px}.group:last-of-type{margin-bottom:0}
 .group-label{margin:0 0 8px;font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
 .group-empty{margin:0;font-size:13px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr);gap:28px 28px;align-items:start}
+.col-label{margin:0 0 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#111}
+.read5{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.read5 .marks{display:flex;gap:8px;align-items:flex-end}
+.read5 .d{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:28px}
+.read5 .wd{font-size:10px;color:var(--mut);letter-spacing:.02em}
+.read5 .mk{font-size:11px;font-weight:700;color:#6b7280}
+.read5 .d.bull .mk{color:var(--g)}
+.read5 .d.bear .mk{color:var(--r)}
+.read5 .d.building .mk{color:#9ca3af;font-weight:600}
+.read5 .sum{margin-top:4px;font-size:12px;color:#374151;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+.read5 .ov{font-weight:700;color:#111}
+.read5 .ov.bull{color:var(--g)}
+.read5 .ov.bear{color:var(--r)}
+.read5 .ov.building{color:#6b7280;font-weight:600}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px}
 .card.is-focus{outline:2px solid #111;outline-offset:-1px}
 .call{margin:0 0 10px;font-size:16px;font-weight:600;letter-spacing:-.15px;line-height:1.35;color:#6b7280}
@@ -55,15 +70,16 @@ h1{font-size:20px;margin:0;letter-spacing:-.3px;font-weight:700;color:var(--ink)
 .empty{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;text-align:center;font-size:16px}
 .err{background:#fafafa;border:1px solid var(--line);color:#374151;border-radius:12px;padding:8px 12px;margin-bottom:12px;font-size:13px}
 footer{margin-top:22px;color:var(--mut);font-size:12px;line-height:1.55}
-@media(max-width:640px){h1{font-size:18px}.grid{grid-template-columns:1fr}.lean-big .pct{font-size:32px}.call{font-size:15px}}
+@media(max-width:820px){.cols{grid-template-columns:1fr}.col+.col{margin-top:8px}}@media(max-width:640px){h1{font-size:18px}.grid{grid-template-columns:1fr}.lean-big .pct{font-size:32px}.call{font-size:15px}}
 </style></head><body><div class="wrap">
 <header><h1>Flow Focus</h1><div class="chips"><span class="chip" id="upd">Updated …</span><span class="chip" id="cd">…</span></div></header>
 <div id="stage"><div class="empty">Loading…</div></div>
 <footer><span id="asof">Source: Unusual Whales · refreshes every 15 min, 9:30 AM–4:00 PM ET.</span><br>
 Bullish = calls bought at ask + puts sold at bid; bearish = the reverse. Counts single-leg orders of $25K+ since 9:30 AM ET and skips spreads/multi-leg, stock-tied, mid-price and deep in-the-money prints. The % is the share of directional money that is bullish (60%+ bullish, 40% or less bearish). Vs normal = order counts vs the previous 10 trading days at this time of day. Top lines are the largest $200K+ orders (buyer = paid the ask, seller = hit the bid). Open More on a card for counts vs normal, the $200K+ split, the expiry split, the checklist, and up to five big orders.<br>
-Cards are grouped Bullish, Bearish, then Neutral: a significant call sets the group, otherwise lean 55%+ is bullish and 45% or less is bearish.<br><b>The line at the top of each card is a rule-based call, not trade advice.</b><br>
+Cards are split into TRADE and HOLD. QQQ stays on the Market Tide line with SPY, not as a card. Inside each column, cards are grouped Bullish, Bearish, then Neutral: a significant call sets the group, otherwise lean 55%+ is bullish and 45% or less is bearish.<br>
+The 5-day row is each of the last 5 sessions' flow lean (60%+ bull, 40% or less bear, else mix). Days we have not yet stored show as build. Overall is Bullish only if at least 3 of those days are bullish, the close is above the 20-day average, and the 5-day change is positive. Bearish is the mirror. Otherwise Mixed, or Building if fewer than 3 days have flow. The 50-day average is shown for context. More has the same numbers.<br><b>The line at the top of each card is a rule-based call, not trade advice.</b><br>
 <b>Context only, not trade advice.</b></footer></div><script>
-const ORDER = ["GOOGL","MSFT","AAPL","AMZN","NBIS","AMD","TSLA","SHOP","CRWD","PLTR","AVGO","NVDA","META","WMT","MU","ABNB","SPOT","BRK.B"];
+const ORDER = ["GOOGL","MSFT","AAPL","AMD","NVDA","MU","AMZN","META","TSLA","AVGO","CRWD","NBIS","PLTR","SHOP","BRK.B","KO","PEP","WMT","JPM","SCHW","LUV","DAL","WEC","DUK","SO"];
 const BUCKETS = [["wk","This week"],["2w","<2 wks"],["1m","2 wks–1 mo"],["1m+","1 mo+"]];
 const VERDICT_MAP = {
   "one-sided lean":"no one-sided lean",
@@ -187,12 +203,16 @@ function card(tk,o,focusTk,day){
     return `<li><span class="ci">${mark}</span><span>${esc(i.label)}<span class="muted"> · ${esc(i.detail||"")}</span></span></li>`;
   }).join("");
   const note=o.repeat?`<div class="note">${esc(o.repeat)}</div>`:"";
+  const r5=read5HTML(o.read5);
+  const r5more=read5More(o.read5);
   return `<div class="card${focusTk===tk?" is-focus":""}" data-tk="${esc(tk)}">
 <div class="call ${dir}">${esc(call)}</div>
 <div class="row"><div class="tk">${esc(tk)}</div><div class="lean-big ${lv.cls}"><span class="pct">${lv.pct}</span><span class="w">${lv.word}</span></div></div>
 <div class="flag ${flag.cls}">${esc(flag.text)}</div><div class="verdict">${esc(verdict)}</div>
+${r5}
 ${tops?`<ul class="tops">${tops}</ul>`:""}
 <details class="more-d"><summary>More</summary><div class="more">
+${r5more}
 <div class="mh">Orders vs normal</div><ul class="lines">${counts}</ul>
 <div class="mh">$200K+ money</div><ul class="lines">${moneyRows}</ul>
 <div class="mh">By expiry</div><ul class="lines">${buckets}</ul>
@@ -201,6 +221,53 @@ ${tops?`<ul class="tops">${tops}</ul>`:""}
 ${note}
 </div></details>
 </div>`;
+}
+function read5Word(mark){
+  return mark==="bull"?"bull":mark==="bear"?"bear":mark==="building"?"build":"mix";
+}
+function chg5Text(v){
+  if(v==null||v==="")return "";
+  const n=Number(v);
+  const sign=n>0?"+":"";
+  return sign+oneDec(n)+"% 5d";
+}
+function vsText(px, key, label){
+  const v=px&&px[key];
+  if(!v)return "";
+  return v+" "+label;
+}
+function read5HTML(r){
+  if(!r||!r.days||!r.days.length)return "";
+  const marks=r.days.map(d=>{
+    const mk=d.mark||"building";
+    return `<span class="d ${esc(mk)}" title="${esc(d.date||"")} ${esc(d.lean!=null?d.lean+"%":mk)}"><span class="wd">${esc((d.wd||"").slice(0,3))}</span><span class="mk">${read5Word(mk)}</span></span>`;
+  }).join("");
+  const ov=(r.overall||"Mixed");
+  const ocls=ov==="Bullish"?"bull":ov==="Bearish"?"bear":ov==="Building"?"building":"";
+  const bits=[`<span class="ov ${ocls}">${esc(ov)}</span>`];
+  const chg=chg5Text(r.chg5);
+  if(chg)bits.push(chg);
+  const a=vsText(r,"vs20","20-day");
+  const b=vsText(r,"vs50","50-day");
+  if(a)bits.push(a);
+  if(b)bits.push(b);
+  return `<div class="read5"><div class="marks">${marks}</div><div class="sum">${bits.join("<span class=\"muted\"> · </span>")}</div></div>`;
+}
+function read5More(r){
+  if(!r||!r.days||!r.days.length)return "";
+  const days=r.days.map(d=>{
+    const mk=d.mark||"building";
+    const tail=d.lean!=null?`${oneDec(d.lean)}%`:(mk==="building"?"building":"—");
+    return `<li>${esc(d.wd||d.date)} <b>${read5Word(mk)}</b> <span class="x">${tail}</span></li>`;
+  }).join("");
+  const rows=[["Overall",r.overall||"—"]];
+  if(r.chg5!=null)rows.push(["5-day change",chg5Text(r.chg5)]);
+  if(r.close!=null)rows.push(["Close","$"+oneDec(r.close)]);
+  if(r.vs20)rows.push(["vs 20-day average",r.vs20+(r.sma20!=null?"  $"+oneDec(r.sma20):"")]);
+  if(r.vs50)rows.push(["vs 50-day average",r.vs50+(r.sma50!=null?"  $"+oneDec(r.sma50):"")]);
+  const stats=rows.map(([k,v])=>`<li>${esc(k)} <b>${esc(v)}</b></li>`).join("");
+  return `<div class="mh">5-day read</div><ul class="lines">${days}${stats}</ul>
+<div class="note">Each session is bullish at a 60%+ flow lean, bearish at 40% or less, otherwise mixed. Overall is Bullish only with at least 3 bullish days, a close above the 20-day average, and a positive 5-day change. Bearish is the mirror. Missing days are building, not guessed.</div>`;
 }
 function tideHTML(d){
   const g=d.gauges||{}, bits=[];
@@ -231,16 +298,30 @@ function render(d){
     if(!names.length)html+=`<div class="empty">No qualifying orders yet.</div>`;
     else{
       const focus=d.focus&&d.focus.ticker;
-      const buckets={bull:[],bear:[],neutral:[]};
-      names.forEach(tk=>buckets[groupOf(d.tickers[tk])].push(tk));
-      html+=tideHTML(d);
-      [["bull","Bullish"],["bear","Bearish"],["neutral","Neutral"]].forEach(([key,label])=>{
-        const list=sortGroup(buckets[key],d.tickers);
-        html+=`<section class="group" data-group="${key}"><h2 class="group-label">${label}</h2>`;
+      const cols=d.columns||{TRADE:names,HOLD:[]};
+      const used={};
+      html+=tideHTML(d)+`<div class="cols">`;
+      ["TRADE","HOLD"].forEach(col=>{
+        let list=(cols[col]||[]).filter(tk=>d.tickers&&d.tickers[tk]);
+        if(col==="TRADE"){
+          names.forEach(tk=>{if(!used[tk]&&list.indexOf(tk)<0&&(cols.HOLD||[]).indexOf(tk)<0)list.push(tk)});
+        }
+        list.forEach(tk=>used[tk]=true);
+        const buckets={bull:[],bear:[],neutral:[]};
+        list.forEach(tk=>buckets[groupOf(d.tickers[tk]||{})].push(tk));
+        html+=`<section class="col" data-col="${col}"><h2 class="col-label">${col}</h2>`;
         if(!list.length)html+=`<p class="group-empty">None</p>`;
-        else html+=`<div class="grid">`+list.map(tk=>card(tk,d.tickers[tk],focus,d.date)).join("")+`</div>`;
+        else{
+          [["bull","Bullish"],["bear","Bearish"],["neutral","Neutral"]].forEach(([key,label])=>{
+            const grp=sortGroup(buckets[key],d.tickers);
+            if(!grp.length)return;
+            html+=`<section class="group" data-group="${key}"><h2 class="group-label">${label}</h2>`;
+            html+=`<div class="grid">`+grp.map(tk=>card(tk,d.tickers[tk],focus,d.date)).join("")+`</div></section>`;
+          });
+        }
         html+=`</section>`;
       });
+      html+=`</div>`;
     }
   }
   stage.innerHTML=html;

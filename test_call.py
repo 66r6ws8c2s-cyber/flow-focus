@@ -250,8 +250,9 @@ def test_copy():
     check("abcdef" not in q.scrub("Bearer abcdef"), "scrub")
     html = open(os.path.join(HERE, "index.html"), encoding="utf-8").read()
     for needle in ("class=\"call", "more-d", "Nothing significant", "rule-based", "not trade advice",
-                   "latest.json", "fixtures/preview.json", "ff_more"):
+                   "latest.json", "fixtures/preview.json", "ff_more", "data-col", "read5", "TRADE"):
         check(needle in html, "index missing " + needle)
+    check("ABNB" not in html and "SPOT" not in html, "removed names still in index")
     yml = open(os.path.join(HERE, ".github/workflows/refresh.yml"), encoding="utf-8").read()
     for needle in ("workflow_dispatch", "secrets.UW_API_KEY", "latest.json", "baselines.json",
                    "*/15 13-20 * * 1-5", "0 21 * * 1-5"):
@@ -292,9 +293,54 @@ def main():
     test_guard_and_calendar()
     test_copy()
     test_preview_file(preview)
-    subprocess.check_call([sys.executable, "-m", "py_compile", "compute.py", "q.py", "holidays.py", "baseline.py"])
+    test_read5()
+    subprocess.check_call([sys.executable, "-m", "py_compile", "compute.py", "q.py", "holidays.py", "baseline.py", "read5.py"])
     print("ok", {tk: preview["tickers"][tk]["call"] for tk in SCENARIOS})
     print("focus", preview["focus"])
+
+
+def test_read5():
+    import datetime as dt
+    import read5
+    names = list(c.TICKERS)
+    check("ABNB" not in names and "SPOT" not in names, "removed names still in TICKERS")
+    check("KO" in names and "BRK.B" in names and "SO" in names, "hold names missing from TICKERS")
+    check("QQQ" not in names and "QQQ" in c.GAUGES, "QQQ should stay a gauge")
+    cols = read5.load_columns(names)
+    check(cols["HOLD"] == ["BRK.B", "KO", "PEP", "WMT", "JPM", "SCHW", "LUV", "DAL", "WEC", "DUK", "SO"], "hold list " + str(cols["HOLD"]))
+    check("AAPL" in cols["TRADE"] and "WMT" not in cols["TRADE"] and "QQQ" not in cols["TRADE"], "trade list " + str(cols["TRADE"]))
+    check("BRK.B" not in cols["TRADE"], "brk in hold only")
+    check(read5.mark_from_lean(60) == "bull" and read5.mark_from_lean(59.9) == "mixed", "bull cut")
+    check(read5.mark_from_lean(40) == "bear" and read5.mark_from_lean(40.1) == "mixed", "bear cut")
+    check(read5.mark_from_lean(None) == "building", "none lean")
+    marks = ["building", "building", "building", "bull", "bull"]
+    check(read5.overall(marks, {"chg5": 2.0, "vs20": "above"}) == "Building", "not enough days")
+    marks = ["bull", "bull", "bull", "mixed", "building"]
+    check(read5.overall(marks, {"chg5": 1.2, "vs20": "above"}) == "Bullish", "3 bull + price")
+    check(read5.overall(marks, {"chg5": -1.0, "vs20": "above"}) == "Mixed", "price disagrees")
+    marks = ["bear", "bear", "bear", "mixed", "mixed"]
+    check(read5.overall(marks, {"chg5": -2.0, "vs20": "below"}) == "Bearish", "3 bear + price")
+    start = dt.date(2026, 9, 16)
+    bars = [{"date": f"{start + dt.timedelta(days=i):%Y-%m-%d}", "close": 100 + i} for i in range(70)]
+    day = dt.date(2026, 11, 24)
+    st = read5.price_stats(bars, day)
+    last = next(b for b in bars if b["date"]=="2026-11-24")
+    prev = next(b for b in bars if b["date"]=="2026-11-19")
+    check(st["chg5"] == round(100 * (last["close"] / prev["close"] - 1), 1), "chg5 " + str(st))
+    check(st["vs20"] in ("above", "below", "at") and "sma20" in st and "sma50" in st, "sma " + str(st))
+    days = read5.session_days(dt.date(2026, 11, 24), 5, lambda d: d.weekday() < 5)
+    check([f"{d}" for d in days] == ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24"], str(days))
+    # Prefer regular-session closes when pre/post bars share a date.
+    raw = {"data": [
+        {"date": "2026-12-02", "close": "10", "market_time": "pr"},
+        {"date": "2026-12-02", "close": "11", "market_time": "r"},
+        {"date": "2026-12-02", "close": "12", "market_time": "po"},
+        {"date": "2026-12-01", "close": "9", "market_time": "r"},
+    ]}
+    parsed = read5.parse_ohlc(raw)
+    check(parsed == [{"date": "2026-12-01", "close": 9.0}, {"date": "2026-12-02", "close": 11.0}], "ohlc rth "+str(parsed))
+    close = c.last_completed_close(dt.datetime(2026, 12, 3, 2, 13, tzinfo=c.ET))
+    check(close is not None and close.date() == dt.date(2026, 12, 2) and close.hour == 16, "last close "+str(close))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Flow Focus
 
-Static GitHub Pages dashboard. [`index.html`](index.html) reads [`latest.json`](latest.json) and draws one card per ticker from the current HCPG watchlist (GOOGL, MSFT, AAPL, AMZN, NBIS, AMD, TSLA, SHOP, CRWD, PLTR, AVGO, NVDA, META, WMT, MU, ABNB, SPOT, BRK.B). SPY and QQQ are context on the Market Tide line only.
+Static GitHub Pages dashboard. [`index.html`](index.html) reads [`latest.json`](latest.json) and draws cards in two columns from [`columns.json`](columns.json): **TRADE** (GOOGL, MSFT, AAPL, AMD, NVDA, MU, AMZN, META, TSLA, AVGO, CRWD, NBIS, PLTR, SHOP) and **HOLD** (BRK.B, KO, PEP, WMT, JPM, SCHW, LUV, DAL, WEC, DUK, SO). QQQ is on the Trade list but stays a Market Tide gauge with SPY, not a card. ABNB and SPOT are off the board. Each card has a 5-day flow-and-price read; days without a stored session lean show as building, never guessed.
 
 The page refreshes itself. GitHub Actions runs the generator on a schedule, then commits `latest.json` (and `baselines.json` after the close) back to `main`. No agent, no paid runner minutes on this public repo. The only credential is the `UW_API_KEY` repo secret. It is passed as an environment variable and is never printed, logged, or written into a file.
 
@@ -47,7 +47,9 @@ Open the layout without a key: `index.html?fixture=fixtures/preview.json` (synth
 
 ## Files
 
-- `compute.py` — one refresh. `from compute import compute`; `compute(save=False, now=...)` does not write.
+- `columns.json` — TRADE vs HOLD. Edit here to move a name; `compute.py` `TICKERS` must include it.
+- `read5.py` / `history/daily_lean.json` — 5-day marks from stored session leans plus OHLC. Missing days are building.
+- `compute.py` — one refresh. `from compute import compute`; `compute(save=False, now=...)` does not write. Off-hours it rebuilds the last completed session so a ticker-list change still publishes.
 - `q.py` — Unusual Whales GET. Reads `UW_API_KEY` at request time.
 - `holidays.py` — NYSE full-day closures through 2028, plus the early closes. A year past the table raises instead of guessing.
 - `baseline.py` / `baselines.json` — 10-day time-of-day averages. The closing run adds today from the feed cache (no API) when the cache reaches the close.
@@ -68,4 +70,6 @@ Orders of $25K+ premium since 9:30 AM ET (SPY/QQQ: $100K+, tide context only).
 - Focus (the outlined card) is unchanged: lean ≥ 65% or ≤ 35%, at least $1M of $200K+ premium on that side and more than the other side, and still accelerating. The call line does not require the $1M or the acceleration test.
 - Vs normal compares order counts with the previous 10 trading days at this time of day. The readiness line is the same four checks as before (lean, $1M+ of $200K+ dollars and more than the other side, acceleration, count vs normal). That $1M bar is higher than the call line, so a card can have a significant call and still be Thin.
 
-API use when the cache is warm: about one trades call per ticker, extra pages only when there are more than 500 new prints, plus one market-tide call. The first run of a session refetches the day; later runs reuse `data/`.
+API use when the cache is warm: about one trades call per ticker, extra pages only when there are more than 500 new prints, plus one market-tide call and, once a day, one OHLC call per ticker for the 5-day price stats. The first run of a session refetches the day; later runs reuse `data/`. Requests are spaced and retried on HTTP 429 so a long first pull does not trip the rate cap.
+
+The 5-day row marks each of the last five regular sessions: bullish if that day's flow lean is 60% or more, bearish if 40% or less, otherwise mixed. A day with no stored lean is building, never filled in. Overall is Bullish only if at least three of those sessions are bullish, the latest close is above the 20-day SMA, and the 5-day change is positive. Bearish is the mirror (three or more bearish days, close below the 20-day SMA, negative 5-day change). Otherwise Mixed, or Building if fewer than three sessions have flow. The 50-day SMA is shown for context and is not part of that gate.

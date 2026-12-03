@@ -20,11 +20,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
+import time
+
 import holidays
 import q
+import read5
 
 ET = ZoneInfo("America/New_York")
-TICKERS = "GOOGL MSFT AAPL AMZN NBIS AMD TSLA SHOP CRWD PLTR AVGO NVDA META WMT MU ABNB SPOT BRK.B".split()
+TICKERS = "GOOGL MSFT AAPL AMD NVDA MU AMZN META TSLA AVGO CRWD NBIS PLTR SHOP BRK.B KO PEP WMT JPM SCHW LUV DAL WEC DUK SO".split()
 # Unusual Whales option-trades uses BRKB; cards and latest.json use BRK.B.
 API_SYMBOL = {"BRK.B": "BRKB"}
 GAUGES = ["SPY", "QQQ"]
@@ -93,9 +96,27 @@ def scrub(text):
     return q.scrub(text)
 
 
+# Stay under typical UW request caps when the list grows (trades pages + OHLC).
+_API_GAP = 0.25
+_api_last = 0.0
+
+
 def api(path, **params):
-    CALLS["n"] += 1
-    return q.g(path, **params)
+    """Throttled Unusual Whales GET, with a short retry on HTTP 429."""
+    global _api_last
+    last = 429
+    data = "no attempt"
+    for attempt in range(3):
+        wait = _API_GAP - (time.monotonic() - _api_last)
+        if wait > 0:
+            time.sleep(wait)
+        CALLS["n"] += 1
+        last, data = q.g(path, **params)
+        _api_last = time.monotonic()
+        if last != 429:
+            return last, data
+        time.sleep(2.0 * (attempt + 1))
+    return last, data
 
 
 def ts(x):
@@ -665,6 +686,16 @@ def compute(save=True, now=None):
     except Exception as e:
         out["errors"].append(scrub(f"tide: {e}")[:100])
     attach_baselines(out["tickers"], day, now)
+    try:
+        cols, hist = read5.attach(
+            out["tickers"], day, is_trading_day, api,
+            lambda tk: API_SYMBOL.get(tk, tk),
+            errors=out["errors"], save=save)
+        out["columns"] = cols
+        out["flow_history"] = hist
+    except Exception as e:
+        out["errors"].append(scrub(f"read5: {e}")[:120])
+        out["columns"] = read5.load_columns(list(out["tickers"]))
     out["focus"] = pick_focus(out["tickers"])
     out["api_calls"] = CALLS["n"]
     if save:
@@ -692,13 +723,36 @@ def rollover_baselines(day):
     return src
 
 
+def last_completed_close(now):
+    """Cash close of the most recent finished session, or None if one is still open."""
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=ET)
+    else:
+        now = now.astimezone(ET)
+    day = now.date()
+    for _ in range(15):
+        if is_trading_day(day):
+            close = session_close(day)
+            if now > close + CLOSE_GRACE:
+                return close
+        day -= dt.timedelta(days=1)
+    return None
+
+
 def main(now=None):
     now = now or now_et()
     why = skip_reason(now)
     if why:
-        stamp = now.astimezone(ET).strftime("%Y-%m-%d %H:%M %Z")
-        print(f"skip: {why} ({stamp})")
-        return 0
+        # Rebuild the last completed session when a trading day is outside
+        # regular hours (ticker-list changes still publish). Weekends and
+        # holidays stay a no-API skip, same as before.
+        replay = last_completed_close(now) if why in ("before the open", "after the close") else None
+        if replay is None:
+            stamp = now.astimezone(ET).strftime("%Y-%m-%d %H:%M %Z")
+            print(f"skip: {why} ({stamp})")
+            return 0
+        print(f"off-hours ({why}): rebuild {replay.strftime('%Y-%m-%d')} close")
+        now = replay
     if now.tzinfo is None:
         now = now.replace(tzinfo=ET)
     r = compute(now=now)
