@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-09 13:18",
- "updated_hm": "1:18 PM",
+ "updated": "2026-12-09 14:42",
+ "updated_hm": "2:42 PM",
  "date": "2026-12-09",
  "source": "Unusual Whales API",
  "status": "ok",
  "tickers": {
   "GOOGL": {
-   "bull_small": 7506353.0,
+   "bull_small": 9130184.0,
    "bull_big": 1030140.0,
-   "bear_small": 8984348.0,
-   "bear_big": 1957215.0,
-   "n": 321,
-   "n_bull_small": 152,
+   "bear_small": 12375782.0,
+   "bear_big": 2749587.0,
+   "n": 404,
+   "n_bull_small": 180,
    "n_bull_big": 3,
-   "n_bear_small": 158,
-   "n_bear_big": 8,
-   "skipped_multileg": 12745553.0,
-   "skipped_itm": 4136568.0,
-   "bull": 8536493.0,
-   "bear": 10941563.0,
-   "lean": 43.8,
-   "big_lean": 34.5,
-   "recent_bull": 438544.0,
-   "recent_bear": 156880.0,
-   "recent_lean": 73.7,
-   "early_lean": 42.9,
+   "n_bear_small": 210,
+   "n_bear_big": 11,
+   "skipped_multileg": 17805450.0,
+   "skipped_itm": 4550188.0,
+   "bull": 10160324.0,
+   "bear": 15125369.0,
+   "lean": 40.2,
+   "big_lean": 27.3,
+   "recent_bull": 560078.0,
+   "recent_bear": 852970.0,
+   "recent_lean": 39.6,
+   "early_lean": 40.2,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 284.15,
-    "last": 281.48,
-    "low": 280.03,
+    "last": 281.0,
+    "low": 279.27,
     "high": 284.88,
-    "chg": -0.94
+    "chg": -1.11
    },
    "top": [
     {
@@ -72,6 +72,24 @@
      "bucket": "1m+"
     },
     {
+     "time": "13:55",
+     "ts": "1:55",
+     "contract": "12/09 $285P",
+     "exp": "12/09",
+     "strike": "285",
+     "cp": "PUT",
+     "size": 1035,
+     "price": "3.30",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 341522,
+     "spot": "282.09",
+     "dte": 0,
+     "bucket": "wk"
+    },
+    {
      "time": "10:09",
      "ts": "10:09",
      "contract": "4/16/27 $305C",
@@ -106,62 +124,63 @@
      "spot": "281.42",
      "dte": 373,
      "bucket": "1m+"
-    },
-    {
-     "time": "09:30",
-     "ts": "9:30",
-     "contract": "12/31 $270P",
-     "exp": "12/31",
-     "strike": "270",
-     "cp": "PUT",
-     "size": 500,
-     "price": "5.25",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bear",
-     "premium": 262500,
-     "spot": "284.22",
-     "dte": 22,
-     "bucket": "1m"
     }
    ],
    "repeat": "1/15/27 300C hit 2 times ($749K, all buyers)",
    "buckets": {
     "wk": {
-     "bull": 910778.0,
-     "bear": 893041.0,
+     "bull": 1016903.0,
+     "bear": 1748827.0,
      "bull_big": 0.0,
-     "bear_big": 0.0,
-     "bull_small": 910778.0,
-     "bear_small": 893041.0,
-     "n_bull": 18,
-     "n_bear": 18,
-     "lean": 50.5,
-     "top": []
+     "bear_big": 341522.0,
+     "bull_small": 1016903.0,
+     "bear_small": 1407305.0,
+     "n_bull": 20,
+     "n_bear": 27,
+     "lean": 36.8,
+     "top": [
+      {
+       "time": "13:55",
+       "ts": "1:55",
+       "contract": "12/09 $285P",
+       "exp": "12/09",
+       "strike": "285",
+       "cp": "PUT",
+       "size": 1035,
+       "price": "3.30",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 341522,
+       "spot": "282.09",
+       "dte": 0,
+       "bucket": "wk"
+      }
+     ]
     },
     "2w": {
-     "bull": 596550.0,
-     "bear": 328621.0,
+     "bull": 784870.0,
+     "bear": 482296.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 596550.0,
-     "bear_small": 328621.0,
-     "n_bull": 11,
-     "n_bear": 6,
-     "lean": 64.5,
+     "bull_small": 784870.0,
+     "bear_small": 482296.0,
+     "n_bull": 15,
+     "n_bear": 8,
+     "lean": 61.9,
      "top": []
     },
     "1m": {
-     "bull": 612959.0,
-     "bear": 2090998.0,
+     "bull": 639209.0,
+     "bear": 2136598.0,
      "bull_big": 0.0,
      "bear_big": 702460.0,
-     "bull_small": 612959.0,
-     "bear_small": 1388538.0,
-     "n_bull": 10,
-     "n_bear": 23,
-     "lean": 22.7,
+     "bull_small": 639209.0,
+     "bear_small": 1434138.0,
+     "n_bull": 11,
+     "n_bear": 24,
+     "lean": 23.0,
      "top": [
       {
        "time": "09:30",
@@ -220,15 +239,15 @@
      ]
     },
     "1m+": {
-     "bull": 6416206.0,
-     "bear": 7628903.0,
+     "bull": 7719342.0,
+     "bear": 10757648.0,
      "bull_big": 1030140.0,
-     "bear_big": 1254755.0,
-     "bull_small": 5386066.0,
-     "bear_small": 6374148.0,
-     "n_bull": 116,
-     "n_bear": 119,
-     "lean": 45.7,
+     "bear_big": 1705605.0,
+     "bull_small": 6689202.0,
+     "bear_small": 9052043.0,
+     "n_bull": 137,
+     "n_bear": 162,
+     "lean": 41.8,
      "top": [
       {
        "time": "11:36",
@@ -349,39 +368,59 @@
      43.5
     ],
     [
-     "13:18",
-     43.8
+     "13:30",
+     43.6
+    ],
+    [
+     "13:45",
+     44.3
+    ],
+    [
+     "14:00",
+     43.2
+    ],
+    [
+     "14:15",
+     40.2
+    ],
+    [
+     "14:30",
+     40.1
+    ],
+    [
+     "14:42",
+     40.2
     ]
    ],
-   "speed": "flip_bull",
-   "speed_text": "Flipping bullish",
-   "recent_total": 595424.0,
+   "speed": "steady",
+   "speed_text": "Steady",
+   "recent_total": 1413048.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 168.3,
-    "n_bull_big": 13.3,
-    "n_bear_small": 177.6,
-    "n_bear_big": 14.3,
-    "bull_small": 9642403.7,
-    "bull_big": 6654172.4,
-    "bear_small": 10384623.4,
-    "bear_big": 7435022.9,
-    "ratio_small": 0.99,
+    "n_bull_small": 207.0,
+    "n_bull_big": 16.1,
+    "n_bear_small": 211.9,
+    "n_bear_big": 17.0,
+    "bull_small": 11809384.1,
+    "bull_big": 7643232.7,
+    "bear_small": 12360834.7,
+    "bear_big": 8767803.6,
+    "ratio_small": 1.01,
     "ratio_big": 1.6
    },
    "vs": {
-    "n_bull_small": 0.9,
-    "n_bull_big": 0.23,
-    "n_bear_small": 0.89,
-    "n_bear_big": 0.56
+    "n_bull_small": 0.87,
+    "n_bull_big": 0.19,
+    "n_bear_small": 0.99,
+    "n_bear_big": 0.65
    },
    "vs_read": {
     "code": "normal",
-    "text": "About normal (bulls 0.9x, bears 0.9x)",
-    "x": 0.87,
+    "text": "About normal (bulls 0.8x, bears 1.0x)",
+    "x": 0.97,
     "short": "About normal"
    },
    "ready": {
@@ -391,34 +430,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "56% bearish",
+      "detail": "60% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$2.0M vs $1.0M other side (needs $1M+ and more)",
+      "detail": "$2.7M vs $1.0M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": false,
-      "detail": "flipping bullish, last 15m 74% bull",
+      "ok": true,
+      "detail": "steady, last 15m 40% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "166 bearish orders vs ~192 normal (0.9x)",
+      "detail": "221 bearish orders vs ~229 normal (1.0x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating, count not above normal",
-    "short": "Thin: no one-sided lean, not accelerating, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, count not above normal",
+    "short": "Thin: no one-sided lean, count not above normal"
    },
    "read5": {
     "days": [
@@ -450,7 +489,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 43.8
+      "lean": 40.2
      }
     ],
     "overall": "Mixed",
@@ -464,33 +503,33 @@
    }
   },
   "MSFT": {
-   "bull_small": 24227957.0,
-   "bull_big": 12336342.0,
-   "bear_small": 29089850.0,
-   "bear_big": 15946751.0,
-   "n": 955,
-   "n_bull_small": 392,
-   "n_bull_big": 28,
-   "n_bear_small": 507,
-   "n_bear_big": 28,
-   "skipped_multileg": 44498252.0,
-   "skipped_itm": 114025240.0,
-   "bull": 36564299.0,
-   "bear": 45036601.0,
-   "lean": 44.8,
-   "big_lean": 43.6,
-   "recent_bull": 2255486.0,
-   "recent_bear": 577166.0,
-   "recent_lean": 79.6,
-   "early_lean": 43.6,
+   "bull_small": 28305369.0,
+   "bull_big": 14431290.0,
+   "bear_small": 34573584.0,
+   "bear_big": 22994682.0,
+   "n": 1135,
+   "n_bull_small": 465,
+   "n_bull_big": 33,
+   "n_bear_small": 599,
+   "n_bear_big": 38,
+   "skipped_multileg": 63153968.0,
+   "skipped_itm": 114467522.0,
+   "bull": 42736659.0,
+   "bear": 57568266.0,
+   "lean": 42.6,
+   "big_lean": 38.6,
+   "recent_bull": 1502494.0,
+   "recent_bear": 1158996.0,
+   "recent_lean": 56.5,
+   "early_lean": 42.2,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 466.71,
-    "last": 458.87,
-    "low": 457.16,
+    "last": 455.45,
+    "low": 453.96,
     "high": 470.69,
-    "chg": -1.68
+    "chg": -2.41
    },
    "top": [
     {
@@ -530,6 +569,24 @@
      "bucket": "1m+"
     },
     {
+     "time": "13:49",
+     "ts": "1:49",
+     "contract": "1/21/28 $570C",
+     "exp": "1/21/28",
+     "strike": "570",
+     "cp": "CALL",
+     "size": 480,
+     "price": "35.90",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 1723200,
+     "spot": "459.02",
+     "dte": 408,
+     "bucket": "1m+"
+    },
+    {
      "time": "12:55",
      "ts": "12:55",
      "contract": "1/15/27 $450P",
@@ -548,54 +605,36 @@
      "bucket": "1m+"
     },
     {
-     "time": "10:57",
-     "ts": "10:57",
-     "contract": "1/15/27 $465P",
-     "exp": "1/15/27",
-     "strike": "465",
-     "cp": "PUT",
-     "size": 540,
-     "price": "20.70",
-     "side": "Ask",
-     "sidecode": "A",
+     "time": "13:50",
+     "ts": "1:50",
+     "contract": "1/21/28 $570C",
+     "exp": "1/21/28",
+     "strike": "570",
+     "cp": "CALL",
+     "size": 378,
+     "price": "35.90",
+     "side": "Bid",
+     "sidecode": "B",
      "sweep": false,
      "dir": "bear",
-     "premium": 1117810,
-     "spot": "461.83",
-     "dte": 37,
-     "bucket": "1m+"
-    },
-    {
-     "time": "10:42",
-     "ts": "10:42",
-     "contract": "1/15/27 $465P",
-     "exp": "1/15/27",
-     "strike": "465",
-     "cp": "PUT",
-     "size": 500,
-     "price": "20.93",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bear",
-     "premium": 1046500,
-     "spot": "461.33",
-     "dte": 37,
+     "premium": 1357060,
+     "spot": "459.03",
+     "dte": 408,
      "bucket": "1m+"
     }
    ],
-   "repeat": "1/15/27 465P hit 9 times ($9.0M, buyers and sellers); 1/19/29 400P hit 4 times ($1.7M, buyers and sellers)",
+   "repeat": "1/15/27 465P hit 9 times ($9.0M, buyers and sellers); 1/21/28 570C hit 6 times ($5.9M, all sellers)",
    "buckets": {
     "wk": {
-     "bull": 2271505.0,
-     "bear": 3629739.0,
+     "bull": 2565012.0,
+     "bear": 4219507.0,
      "bull_big": 627343.0,
      "bear_big": 554076.0,
-     "bull_small": 1644162.0,
-     "bear_small": 3075663.0,
-     "n_bull": 37,
-     "n_bear": 68,
-     "lean": 38.5,
+     "bull_small": 1937669.0,
+     "bear_small": 3665431.0,
+     "n_bull": 41,
+     "n_bear": 80,
+     "lean": 37.8,
      "top": [
       {
        "time": "10:56",
@@ -654,16 +693,52 @@
      ]
     },
     "2w": {
-     "bull": 1087961.0,
-     "bear": 1440438.0,
-     "bull_big": 0.0,
+     "bull": 2213240.0,
+     "bear": 2011573.0,
+     "bull_big": 913792.0,
      "bear_big": 240800.0,
-     "bull_small": 1087961.0,
-     "bear_small": 1199638.0,
-     "n_bull": 17,
-     "n_bear": 29,
-     "lean": 43.0,
+     "bull_small": 1299448.0,
+     "bear_small": 1770773.0,
+     "n_bull": 23,
+     "n_bear": 37,
+     "lean": 52.4,
      "top": [
+      {
+       "time": "13:22",
+       "ts": "1:22",
+       "contract": "12/18 $470P",
+       "exp": "12/18",
+       "strike": "470",
+       "cp": "PUT",
+       "size": 300,
+       "price": "17.49",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bull",
+       "premium": 524760,
+       "spot": "458.88",
+       "dte": 9,
+       "bucket": "2w"
+      },
+      {
+       "time": "14:41",
+       "ts": "2:41",
+       "contract": "12/16 $457.5C",
+       "exp": "12/16",
+       "strike": "457.5",
+       "cp": "CALL",
+       "size": 400,
+       "price": "9.73",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bull",
+       "premium": 389032,
+       "spot": "455.91",
+       "dte": 7,
+       "bucket": "2w"
+      },
       {
        "time": "11:26",
        "ts": "11:26",
@@ -685,15 +760,15 @@
      ]
     },
     "1m": {
-     "bull": 275481.0,
-     "bear": 1479759.0,
+     "bull": 535836.0,
+     "bear": 1928369.0,
      "bull_big": 0.0,
      "bear_big": 460560.0,
-     "bull_small": 275481.0,
-     "bear_small": 1019199.0,
-     "n_bull": 5,
-     "n_bear": 22,
-     "lean": 15.7,
+     "bull_small": 535836.0,
+     "bear_small": 1467809.0,
+     "n_bull": 9,
+     "n_bear": 30,
+     "lean": 21.7,
      "top": [
       {
        "time": "09:49",
@@ -716,15 +791,15 @@
      ]
     },
     "1m+": {
-     "bull": 32929352.0,
-     "bear": 38486665.0,
-     "bull_big": 11708999.0,
-     "bear_big": 14691315.0,
-     "bull_small": 21220353.0,
-     "bear_small": 23795350.0,
-     "n_bull": 361,
-     "n_bear": 416,
-     "lean": 46.1,
+     "bull": 37422571.0,
+     "bear": 49408817.0,
+     "bull_big": 12890155.0,
+     "bear_big": 21739246.0,
+     "bull_small": 24532416.0,
+     "bear_small": 27669571.0,
+     "n_bull": 425,
+     "n_bear": 490,
+     "lean": 43.1,
      "top": [
       {
        "time": "10:41",
@@ -763,21 +838,21 @@
        "bucket": "1m+"
       },
       {
-       "time": "12:55",
-       "ts": "12:55",
-       "contract": "1/15/27 $450P",
-       "exp": "1/15/27",
-       "strike": "450",
-       "cp": "PUT",
-       "size": 1060,
-       "price": "15.90",
-       "side": "Ask",
-       "sidecode": "A",
+       "time": "13:49",
+       "ts": "1:49",
+       "contract": "1/21/28 $570C",
+       "exp": "1/21/28",
+       "strike": "570",
+       "cp": "CALL",
+       "size": 480,
+       "price": "35.90",
+       "side": "Bid",
+       "sidecode": "B",
        "sweep": false,
        "dir": "bear",
-       "premium": 1685400,
-       "spot": "457.91",
-       "dte": 37,
+       "premium": 1723200,
+       "spot": "459.02",
+       "dte": 408,
        "bucket": "1m+"
       }
      ]
@@ -845,40 +920,60 @@
      44.4
     ],
     [
-     "13:18",
-     44.8
+     "13:30",
+     45.8
+    ],
+    [
+     "13:45",
+     45.9
+    ],
+    [
+     "14:00",
+     42.5
+    ],
+    [
+     "14:15",
+     42.1
+    ],
+    [
+     "14:30",
+     42.3
+    ],
+    [
+     "14:42",
+     42.6
     ]
    ],
    "speed": "flip_bull",
    "speed_text": "Flipping bullish",
-   "recent_total": 2832652.0,
+   "recent_total": 2661490.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 346.5,
-    "n_bull_big": 24.7,
-    "n_bear_small": 332.9,
-    "n_bear_big": 23.0,
-    "bull_small": 20004769.0,
-    "bull_big": 12305397.2,
-    "bear_small": 18949023.8,
-    "bear_big": 10772200.3,
-    "ratio_small": 1.06,
-    "ratio_big": 1.16
+    "n_bull_small": 435.1,
+    "n_bull_big": 31.4,
+    "n_bear_small": 420.5,
+    "n_bear_big": 27.0,
+    "bull_small": 25246252.6,
+    "bull_big": 15558154.9,
+    "bear_small": 23746551.4,
+    "bear_big": 12219463.1,
+    "ratio_small": 1.07,
+    "ratio_big": 1.23
    },
    "vs": {
-    "n_bull_small": 1.13,
-    "n_bull_big": 1.13,
-    "n_bear_small": 1.52,
-    "n_bear_big": 1.22
+    "n_bull_small": 1.07,
+    "n_bull_big": 1.05,
+    "n_bear_small": 1.42,
+    "n_bear_big": 1.41
    },
    "vs_read": {
     "code": "unusual_bear",
-    "text": "Unusually bearish: 1.5x normal bearish orders",
-    "x": 1.5,
-    "short": "Bearish orders 1.5x normal"
+    "text": "Unusually bearish: 1.4x normal bearish orders",
+    "x": 1.42,
+    "short": "Bearish orders 1.4x normal"
    },
    "ready": {
     "dir": "bear",
@@ -887,28 +982,28 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "55% bearish",
+      "detail": "57% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$15.9M vs $12.3M other side (needs $1M+ and more)",
+      "detail": "$23.0M vs $14.4M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "flipping bullish, last 15m 80% bull",
+      "detail": "flipping bullish, last 15m 56% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "535 bearish orders vs ~356 normal (1.5x)",
+      "detail": "637 bearish orders vs ~448 normal (1.4x)",
       "miss": "count not above normal"
      }
     ],
@@ -946,7 +1041,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 44.8
+      "lean": 42.6
      }
     ],
     "overall": "Mixed",
@@ -960,33 +1055,33 @@
    }
   },
   "AAPL": {
-   "bull_small": 6093354.0,
-   "bull_big": 1664754.0,
-   "bear_small": 6148706.0,
-   "bear_big": 2955937.0,
-   "n": 253,
-   "n_bull_small": 117,
-   "n_bull_big": 3,
-   "n_bear_small": 126,
-   "n_bear_big": 7,
-   "skipped_multileg": 22202695.0,
-   "skipped_itm": 3781179.0,
-   "bull": 7758108.0,
-   "bear": 9104643.0,
-   "lean": 46.0,
-   "big_lean": 36.0,
-   "recent_bull": 28950.0,
-   "recent_bear": 552205.0,
-   "recent_lean": 5.0,
-   "early_lean": 47.5,
+   "bull_small": 12612385.0,
+   "bull_big": 5606948.0,
+   "bear_small": 12239644.0,
+   "bear_big": 5345625.0,
+   "n": 460,
+   "n_bull_small": 213,
+   "n_bull_big": 13,
+   "n_bear_small": 221,
+   "n_bear_big": 13,
+   "skipped_multileg": 32179908.0,
+   "skipped_itm": 7797226.0,
+   "bull": 18219333.0,
+   "bear": 17585269.0,
+   "lean": 50.9,
+   "big_lean": 51.2,
+   "recent_bull": 3330821.0,
+   "recent_bear": 2208995.0,
+   "recent_lean": 60.1,
+   "early_lean": 49.2,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 353.57,
-    "last": 351.04,
-    "low": 350.74,
+    "last": 349.04,
+    "low": 348.16,
     "high": 353.81,
-    "chg": -0.72
+    "chg": -1.28
    },
    "top": [
     {
@@ -1005,6 +1100,42 @@
      "premium": 1023990,
      "spot": "351.64",
      "dte": 282,
+     "bucket": "1m+"
+    },
+    {
+     "time": "14:13",
+     "ts": "2:13",
+     "contract": "9/17/27 $300P",
+     "exp": "9/17/27",
+     "strike": "300",
+     "cp": "PUT",
+     "size": 804,
+     "price": "12.49",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 1004197,
+     "spot": "348.9",
+     "dte": 282,
+     "bucket": "1m+"
+    },
+    {
+     "time": "13:37",
+     "ts": "1:37",
+     "contract": "12/15/28 $380P",
+     "exp": "12/15/28",
+     "strike": "380",
+     "cp": "PUT",
+     "size": 160,
+     "price": "55.56",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bull",
+     "premium": 888960,
+     "spot": "351.42",
+     "dte": 737,
      "bucket": "1m+"
     },
     {
@@ -1042,57 +1173,39 @@
      "spot": "351.57",
      "dte": 282,
      "bucket": "1m+"
-    },
-    {
-     "time": "10:14",
-     "ts": "10:14",
-     "contract": "3/19/27 $300P",
-     "exp": "3/19/27",
-     "strike": "300",
-     "cp": "PUT",
-     "size": 1310,
-     "price": "4.35",
-     "side": "Bid",
-     "sidecode": "B",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 569895,
-     "spot": "352.38",
-     "dte": 100,
-     "bucket": "1m+"
-    },
-    {
-     "time": "11:57",
-     "ts": "11:57",
-     "contract": "1/15/27 $300C",
-     "exp": "1/15/27",
-     "strike": "300",
-     "cp": "CALL",
-     "size": 61,
-     "price": "54.00",
-     "side": "Bid",
-     "sidecode": "B",
-     "sweep": false,
-     "dir": "bear",
-     "premium": 329400,
-     "spot": "351.55",
-     "dte": 37,
-     "bucket": "1m+"
     }
    ],
-   "repeat": null,
+   "repeat": "4/16/27 380C hit 3 times ($753K, all buyers); 12/18 350P hit 2 times ($449K, all buyers)",
    "buckets": {
     "wk": {
-     "bull": 1649674.0,
-     "bear": 2086305.0,
+     "bull": 2093633.0,
+     "bear": 3427711.0,
      "bull_big": 0.0,
-     "bear_big": 227880.0,
-     "bull_small": 1649674.0,
-     "bear_small": 1858425.0,
-     "n_bull": 34,
-     "n_bear": 39,
-     "lean": 44.2,
+     "bear_big": 505230.0,
+     "bull_small": 2093633.0,
+     "bear_small": 2922481.0,
+     "n_bull": 41,
+     "n_bear": 56,
+     "lean": 37.9,
      "top": [
+      {
+       "time": "13:43",
+       "ts": "1:43",
+       "contract": "12/09 $345C",
+       "exp": "12/09",
+       "strike": "345",
+       "cp": "CALL",
+       "size": 430,
+       "price": "6.45",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 277350,
+       "spot": "351.475",
+       "dte": 0,
+       "bucket": "wk"
+      },
       {
        "time": "09:48",
        "ts": "9:48",
@@ -1114,15 +1227,15 @@
      ]
     },
     "2w": {
-     "bull": 445808.0,
-     "bear": 1628493.0,
+     "bull": 989601.0,
+     "bear": 2468157.0,
      "bull_big": 0.0,
-     "bear_big": 245000.0,
-     "bull_small": 445808.0,
-     "bear_small": 1383493.0,
-     "n_bull": 8,
-     "n_bear": 30,
-     "lean": 21.5,
+     "bear_big": 449020.0,
+     "bull_small": 989601.0,
+     "bear_small": 2019137.0,
+     "n_bull": 19,
+     "n_bear": 43,
+     "lean": 28.6,
      "top": [
       {
        "time": "12:00",
@@ -1141,31 +1254,49 @@
        "spot": "351.115",
        "dte": 9,
        "bucket": "2w"
+      },
+      {
+       "time": "13:20",
+       "ts": "1:20",
+       "contract": "12/18 $350P",
+       "exp": "12/18",
+       "strike": "350",
+       "cp": "PUT",
+       "size": 404,
+       "price": "5.05",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 204020,
+       "spot": "350.89",
+       "dte": 9,
+       "bucket": "2w"
       }
      ]
     },
     "1m": {
-     "bull": 658321.0,
-     "bear": 418549.0,
+     "bull": 739281.0,
+     "bear": 501269.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 658321.0,
-     "bear_small": 418549.0,
-     "n_bull": 18,
-     "n_bear": 10,
-     "lean": 61.1,
+     "bull_small": 739281.0,
+     "bear_small": 501269.0,
+     "n_bull": 20,
+     "n_bear": 13,
+     "lean": 59.6,
      "top": []
     },
     "1m+": {
-     "bull": 5004305.0,
-     "bear": 4971296.0,
-     "bull_big": 1664754.0,
-     "bear_big": 2483057.0,
-     "bull_small": 3339551.0,
-     "bear_small": 2488239.0,
-     "n_bull": 60,
-     "n_bear": 54,
-     "lean": 50.2,
+     "bull": 14396818.0,
+     "bear": 11188132.0,
+     "bull_big": 5606948.0,
+     "bear_big": 4391375.0,
+     "bull_small": 8789870.0,
+     "bear_small": 6796757.0,
+     "n_bull": 146,
+     "n_bear": 122,
+     "lean": 56.3,
      "top": [
       {
        "time": "12:46",
@@ -1186,39 +1317,39 @@
        "bucket": "1m+"
       },
       {
-       "time": "12:14",
-       "ts": "12:14",
-       "contract": "6/17/27 $410C",
-       "exp": "6/17/27",
-       "strike": "410",
-       "cp": "CALL",
-       "size": 1095,
-       "price": "8.10",
+       "time": "14:13",
+       "ts": "2:13",
+       "contract": "9/17/27 $300P",
+       "exp": "9/17/27",
+       "strike": "300",
+       "cp": "PUT",
+       "size": 804,
+       "price": "12.49",
        "side": "Ask",
        "sidecode": "A",
        "sweep": false,
-       "dir": "bull",
-       "premium": 886950,
-       "spot": "351.11",
-       "dte": 190,
+       "dir": "bear",
+       "premium": 1004197,
+       "spot": "348.9",
+       "dte": 282,
        "bucket": "1m+"
       },
       {
-       "time": "12:42",
-       "ts": "12:42",
-       "contract": "9/17/27 $380C",
-       "exp": "9/17/27",
+       "time": "13:37",
+       "ts": "1:37",
+       "contract": "12/15/28 $380P",
+       "exp": "12/15/28",
        "strike": "380",
-       "cp": "CALL",
-       "size": 243,
-       "price": "25.15",
+       "cp": "PUT",
+       "size": 160,
+       "price": "55.56",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
-       "dir": "bear",
-       "premium": 611177,
-       "spot": "351.57",
-       "dte": 282,
+       "dir": "bull",
+       "premium": 888960,
+       "spot": "351.42",
+       "dte": 737,
        "bucket": "1m+"
       }
      ]
@@ -1286,70 +1417,90 @@
      46.0
     ],
     [
-     "13:18",
-     46.0
+     "13:30",
+     46.4
+    ],
+    [
+     "13:45",
+     50.0
+    ],
+    [
+     "14:00",
+     53.8
+    ],
+    [
+     "14:15",
+     49.2
+    ],
+    [
+     "14:30",
+     49.1
+    ],
+    [
+     "14:42",
+     50.9
     ]
    ],
-   "speed": "up_bear",
-   "speed_text": "Picking up bearish",
-   "recent_total": 581155.0,
+   "speed": "up_bull",
+   "speed_text": "Picking up bullish",
+   "recent_total": 5539816.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 264.6,
-    "n_bull_big": 20.1,
-    "n_bear_small": 253.6,
-    "n_bear_big": 24.5,
-    "bull_small": 14601324.2,
-    "bull_big": 9092211.9,
-    "bear_small": 14205377.9,
-    "bear_big": 13607382.1,
-    "ratio_small": 1.07,
-    "ratio_big": 0.85
+    "n_bull_small": 318.7,
+    "n_bull_big": 25.6,
+    "n_bear_small": 297.3,
+    "n_bear_big": 30.7,
+    "bull_small": 17830870.1,
+    "bull_big": 12171368.1,
+    "bear_small": 16761527.3,
+    "bear_big": 16853306.7,
+    "ratio_small": 1.09,
+    "ratio_big": 0.88
    },
    "vs": {
-    "n_bull_small": 0.44,
-    "n_bull_big": 0.15,
-    "n_bear_small": 0.5,
-    "n_bear_big": 0.29
+    "n_bull_small": 0.67,
+    "n_bull_big": 0.51,
+    "n_bear_small": 0.74,
+    "n_bear_big": 0.42
    },
    "vs_read": {
-    "code": "quiet",
-    "text": "Quieter than normal (0.5x)",
-    "x": 0.48,
-    "short": "Quieter than normal (0.5x)"
+    "code": "normal",
+    "text": "About normal (bulls 0.7x, bears 0.7x)",
+    "x": 0.71,
+    "short": "About normal"
    },
    "ready": {
-    "dir": "bear",
+    "dir": "bull",
     "items": [
      {
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "54% bearish",
+      "detail": "51% bullish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
-      "label": "$1M+ of $200K+ money on the bearish side",
+      "label": "$1M+ of $200K+ money on the bullish side",
       "ok": true,
-      "detail": "$3.0M vs $1.7M other side (needs $1M+ and more)",
+      "detail": "$5.6M vs $5.3M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
       "ok": true,
-      "detail": "picking up bearish, last 15m 5% bull",
+      "detail": "picking up bullish, last 15m 60% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "133 bearish orders vs ~278 normal (0.5x)",
+      "detail": "226 bullish orders vs ~344 normal (0.7x)",
       "miss": "count not above normal"
      }
     ],
@@ -1387,7 +1538,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 46.0
+      "lean": 50.9
      }
     ],
     "overall": "Mixed",
@@ -1401,33 +1552,33 @@
    }
   },
   "AMD": {
-   "bull_small": 27627334.0,
-   "bull_big": 18704313.0,
-   "bear_small": 24837085.0,
-   "bear_big": 26257636.0,
-   "n": 1084,
-   "n_bull_small": 531,
-   "n_bull_big": 42,
-   "n_bear_small": 460,
-   "n_bear_big": 51,
-   "skipped_multileg": 81309880.0,
-   "skipped_itm": 24821307.0,
-   "bull": 46331647.0,
-   "bear": 51094721.0,
-   "lean": 47.6,
-   "big_lean": 41.6,
-   "recent_bull": 978983.0,
-   "recent_bear": 1558533.0,
-   "recent_lean": 38.6,
-   "early_lean": 47.8,
+   "bull_small": 32639665.0,
+   "bull_big": 21965811.0,
+   "bear_small": 31047459.0,
+   "bear_big": 32326678.0,
+   "n": 1322,
+   "n_bull_small": 633,
+   "n_bull_big": 45,
+   "n_bear_small": 589,
+   "n_bear_big": 55,
+   "skipped_multileg": 98699798.0,
+   "skipped_itm": 27188034.0,
+   "bull": 54605476.0,
+   "bear": 63374137.0,
+   "lean": 46.3,
+   "big_lean": 40.5,
+   "recent_bull": 4461903.0,
+   "recent_bear": 6544472.0,
+   "recent_lean": 40.5,
+   "early_lean": 46.9,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 415.51,
-    "last": 434.71,
+    "last": 430.06,
     "low": 414.7,
     "high": 438.12,
-    "chg": 4.62
+    "chg": 3.5
    },
    "top": [
     {
@@ -1449,6 +1600,60 @@
      "bucket": "1m+"
     },
     {
+     "time": "14:41",
+     "ts": "2:41",
+     "contract": "1/15/27 $400C",
+     "exp": "1/15/27",
+     "strike": "400",
+     "cp": "CALL",
+     "size": 465,
+     "price": "57.65",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bull",
+     "premium": 2680645,
+     "spot": "431.1",
+     "dte": 37,
+     "bucket": "1m+"
+    },
+    {
+     "time": "14:29",
+     "ts": "2:29",
+     "contract": "1/15/27 $400C",
+     "exp": "1/15/27",
+     "strike": "400",
+     "cp": "CALL",
+     "size": 475,
+     "price": "54.61",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 2593894,
+     "spot": "426.46",
+     "dte": 37,
+     "bucket": "1m+"
+    },
+    {
+     "time": "14:38",
+     "ts": "2:38",
+     "contract": "1/15/27 $400C",
+     "exp": "1/15/27",
+     "strike": "400",
+     "cp": "CALL",
+     "size": 448,
+     "price": "56.93",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 2550464,
+     "spot": "429.84",
+     "dte": 37,
+     "bucket": "1m+"
+    },
+    {
      "time": "10:26",
      "ts": "10:26",
      "contract": "1/15/27 $400C",
@@ -1465,74 +1670,20 @@
      "spot": "432.39",
      "dte": 37,
      "bucket": "1m+"
-    },
-    {
-     "time": "12:07",
-     "ts": "12:07",
-     "contract": "1/19/29 $220P",
-     "exp": "1/19/29",
-     "strike": "220",
-     "cp": "PUT",
-     "size": 465,
-     "price": "28.42",
-     "side": "Bid",
-     "sidecode": "B",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 1321650,
-     "spot": "434.66",
-     "dte": 772,
-     "bucket": "1m+"
-    },
-    {
-     "time": "12:07",
-     "ts": "12:07",
-     "contract": "1/19/29 $220P",
-     "exp": "1/19/29",
-     "strike": "220",
-     "cp": "PUT",
-     "size": 445,
-     "price": "28.38",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bear",
-     "premium": 1263000,
-     "spot": "434.725",
-     "dte": 772,
-     "bucket": "1m+"
-    },
-    {
-     "time": "12:36",
-     "ts": "12:36",
-     "contract": "1/19/29 $310P",
-     "exp": "1/19/29",
-     "strike": "310",
-     "cp": "PUT",
-     "size": 205,
-     "price": "61.50",
-     "side": "Bid",
-     "sidecode": "B",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 1260750,
-     "spot": "433.285",
-     "dte": 772,
-     "bucket": "1m+"
     }
    ],
-   "repeat": "1/19/29 220P hit 18 times ($11.2M, buyers and sellers); 1/15/27 400C hit 2 times ($2.6M, all sellers)",
+   "repeat": "1/19/29 220P hit 18 times ($11.2M, buyers and sellers); 1/15/27 400C hit 5 times ($10.5M, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 5825703.0,
-     "bear": 7298436.0,
-     "bull_big": 1206234.0,
+     "bull": 7574740.0,
+     "bear": 9326616.0,
+     "bull_big": 1555537.0,
      "bear_big": 2432670.0,
-     "bull_small": 4619469.0,
-     "bear_small": 4865766.0,
-     "n_bull": 98,
-     "n_bear": 101,
-     "lean": 44.4,
+     "bull_small": 6019203.0,
+     "bear_small": 6893946.0,
+     "n_bull": 125,
+     "n_bear": 141,
+     "lean": 44.8,
      "top": [
       {
        "time": "11:16",
@@ -1571,35 +1722,35 @@
        "bucket": "wk"
       },
       {
-       "time": "09:30",
-       "ts": "9:30",
-       "contract": "12/11 $405P",
-       "exp": "12/11",
-       "strike": "405",
+       "time": "14:06",
+       "ts": "2:06",
+       "contract": "12/09 $427.5P",
+       "exp": "12/09",
+       "strike": "427.5",
        "cp": "PUT",
-       "size": 280,
-       "price": "9.98",
+       "size": 803,
+       "price": "4.35",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
        "dir": "bull",
-       "premium": 279400,
-       "spot": "417.06",
-       "dte": 2,
+       "premium": 349303,
+       "spot": "428.36",
+       "dte": 0,
        "bucket": "wk"
       }
      ]
     },
     "2w": {
-     "bull": 5911016.0,
-     "bear": 6533400.0,
-     "bull_big": 3135394.0,
-     "bear_big": 3158566.0,
-     "bull_small": 2775622.0,
-     "bear_small": 3374834.0,
-     "n_bull": 71,
-     "n_bear": 77,
-     "lean": 47.5,
+     "bull": 6473750.0,
+     "bear": 7562110.0,
+     "bull_big": 3366944.0,
+     "bear_big": 3767250.0,
+     "bull_small": 3106806.0,
+     "bear_small": 3794860.0,
+     "n_bull": 80,
+     "n_bear": 90,
+     "lean": 46.1,
      "top": [
       {
        "time": "10:06",
@@ -1638,35 +1789,35 @@
        "bucket": "2w"
       },
       {
-       "time": "10:32",
-       "ts": "10:32",
-       "contract": "12/18 $430P",
+       "time": "13:28",
+       "ts": "1:28",
+       "contract": "12/18 $440P",
        "exp": "12/18",
-       "strike": "430",
+       "strike": "440",
        "cp": "PUT",
-       "size": 257,
-       "price": "23.60",
+       "size": 231,
+       "price": "26.35",
        "side": "Ask",
        "sidecode": "A",
        "sweep": false,
        "dir": "bear",
-       "premium": 606520,
-       "spot": "431.225",
+       "premium": 608684,
+       "spot": "435",
        "dte": 9,
        "bucket": "2w"
       }
      ]
     },
     "1m": {
-     "bull": 2593373.0,
-     "bear": 1481525.0,
+     "bull": 2731610.0,
+     "bear": 1716785.0,
      "bull_big": 890534.0,
      "bear_big": 1039920.0,
-     "bull_small": 1702839.0,
-     "bear_small": 441605.0,
-     "n_bull": 45,
-     "n_bear": 14,
-     "lean": 63.6,
+     "bull_small": 1841076.0,
+     "bear_small": 676865.0,
+     "n_bull": 49,
+     "n_bear": 16,
+     "lean": 61.4,
      "top": [
       {
        "time": "12:20",
@@ -1725,15 +1876,15 @@
      ]
     },
     "1m+": {
-     "bull": 32001555.0,
-     "bear": 35781360.0,
-     "bull_big": 13472151.0,
-     "bear_big": 19626480.0,
-     "bull_small": 18529404.0,
-     "bear_small": 16154880.0,
-     "n_bull": 359,
-     "n_bear": 319,
-     "lean": 47.2,
+     "bull": 37825376.0,
+     "bear": 44768626.0,
+     "bull_big": 16152796.0,
+     "bear_big": 25086838.0,
+     "bull_small": 21672580.0,
+     "bear_small": 19681788.0,
+     "n_bull": 424,
+     "n_bear": 397,
+     "lean": 45.8,
      "top": [
       {
        "time": "12:14",
@@ -1754,39 +1905,39 @@
        "bucket": "1m+"
       },
       {
-       "time": "10:26",
-       "ts": "10:26",
+       "time": "14:41",
+       "ts": "2:41",
        "contract": "1/15/27 $400C",
        "exp": "1/15/27",
        "strike": "400",
        "cp": "CALL",
-       "size": 379,
-       "price": "58.45",
-       "side": "Bid",
-       "sidecode": "B",
+       "size": 465,
+       "price": "57.65",
+       "side": "Ask",
+       "sidecode": "A",
        "sweep": false,
-       "dir": "bear",
-       "premium": 2215255,
-       "spot": "432.39",
+       "dir": "bull",
+       "premium": 2680645,
+       "spot": "431.1",
        "dte": 37,
        "bucket": "1m+"
       },
       {
-       "time": "12:07",
-       "ts": "12:07",
-       "contract": "1/19/29 $220P",
-       "exp": "1/19/29",
-       "strike": "220",
-       "cp": "PUT",
-       "size": 465,
-       "price": "28.42",
+       "time": "14:29",
+       "ts": "2:29",
+       "contract": "1/15/27 $400C",
+       "exp": "1/15/27",
+       "strike": "400",
+       "cp": "CALL",
+       "size": 475,
+       "price": "54.61",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
-       "dir": "bull",
-       "premium": 1321650,
-       "spot": "434.66",
-       "dte": 772,
+       "dir": "bear",
+       "premium": 2593894,
+       "spot": "426.46",
+       "dte": 37,
        "bucket": "1m+"
       }
      ]
@@ -1854,39 +2005,59 @@
      47.6
     ],
     [
-     "13:18",
-     47.6
+     "13:30",
+     47.2
+    ],
+    [
+     "13:45",
+     47.1
+    ],
+    [
+     "14:00",
+     47.1
+    ],
+    [
+     "14:15",
+     46.8
+    ],
+    [
+     "14:30",
+     45.8
+    ],
+    [
+     "14:42",
+     46.3
     ]
    ],
    "speed": "steady",
    "speed_text": "Steady",
-   "recent_total": 2537516.0,
+   "recent_total": 11006375.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 922.8,
-    "n_bull_big": 80.8,
-    "n_bear_small": 968.2,
-    "n_bear_big": 77.6,
-    "bull_small": 50130399.1,
-    "bull_big": 44910582.4,
-    "bear_small": 52820699.0,
-    "bear_big": 43702305.3,
-    "ratio_small": 0.98,
-    "ratio_big": 1.17
+    "n_bull_small": 1075.9,
+    "n_bull_big": 91.6,
+    "n_bear_small": 1099.7,
+    "n_bear_big": 87.2,
+    "bull_small": 58514583.4,
+    "bull_big": 51333308.1,
+    "bear_small": 60007224.3,
+    "bear_big": 48222772.3,
+    "ratio_small": 1.0,
+    "ratio_big": 1.19
    },
    "vs": {
-    "n_bull_small": 0.58,
-    "n_bull_big": 0.52,
-    "n_bear_small": 0.48,
-    "n_bear_big": 0.66
+    "n_bull_small": 0.59,
+    "n_bull_big": 0.49,
+    "n_bear_small": 0.54,
+    "n_bear_big": 0.63
    },
    "vs_read": {
     "code": "quiet",
     "text": "Quieter than normal (0.6x)",
-    "x": 0.57,
+    "x": 0.58,
     "short": "Quieter than normal (0.6x)"
    },
    "ready": {
@@ -1896,34 +2067,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "52% bearish",
+      "detail": "54% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$26.3M vs $18.7M other side (needs $1M+ and more)",
+      "detail": "$32.3M vs $22.0M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": true,
-      "detail": "steady, last 15m 39% bull",
+      "ok": false,
+      "detail": "steady, last 15m 40% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "511 bearish orders vs ~1046 normal (0.5x)",
+      "detail": "644 bearish orders vs ~1187 normal (0.5x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, count not above normal",
-    "short": "Thin: no one-sided lean, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating, count not above normal",
+    "short": "Thin: no one-sided lean, not accelerating, count not above normal"
    },
    "read5": {
     "days": [
@@ -1955,7 +2126,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 47.6
+      "lean": 46.3
      }
     ],
     "overall": "Mixed",
@@ -1969,33 +2140,33 @@
    }
   },
   "NVDA": {
-   "bull_small": 50369350.0,
-   "bull_big": 24705747.0,
-   "bear_small": 53021761.0,
-   "bear_big": 38682683.0,
-   "n": 1953,
-   "n_bull_small": 892,
-   "n_bull_big": 54,
-   "n_bear_small": 945,
-   "n_bear_big": 62,
-   "skipped_multileg": 308613696.0,
-   "skipped_itm": 138418653.0,
-   "bull": 75075097.0,
-   "bear": 91704444.0,
-   "lean": 45.0,
-   "big_lean": 39.0,
-   "recent_bull": 1668215.0,
-   "recent_bear": 1930965.0,
-   "recent_lean": 46.3,
-   "early_lean": 45.0,
+   "bull_small": 59523981.0,
+   "bull_big": 28148215.0,
+   "bear_small": 63664252.0,
+   "bear_big": 41065124.0,
+   "n": 2318,
+   "n_bull_small": 1039,
+   "n_bull_big": 64,
+   "n_bear_small": 1144,
+   "n_bear_big": 71,
+   "skipped_multileg": 351726443.0,
+   "skipped_itm": 155064593.0,
+   "bull": 87672196.0,
+   "bear": 104729376.0,
+   "lean": 45.6,
+   "big_lean": 40.7,
+   "recent_bull": 1944406.0,
+   "recent_bear": 2911754.0,
+   "recent_lean": 40.0,
+   "early_lean": 45.7,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 130.09,
-    "last": 132.4,
+    "last": 131.2,
     "low": 129.79,
     "high": 134.34,
-    "chg": 1.77
+    "chg": 0.85
    },
    "top": [
     {
@@ -2092,15 +2263,15 @@
    "repeat": "1/15/27 135P hit 5 times ($9.4M, buyers and sellers); 9/17/27 130P hit 5 times ($5.8M, all buyers)",
    "buckets": {
     "wk": {
-     "bull": 22982253.0,
-     "bear": 16311597.0,
-     "bull_big": 5516156.0,
-     "bear_big": 3189407.0,
-     "bull_small": 17466097.0,
-     "bear_small": 13122190.0,
-     "n_bull": 345,
-     "n_bear": 264,
-     "lean": 58.5,
+     "bull": 27467798.0,
+     "bear": 19887172.0,
+     "bull_big": 6929939.0,
+     "bear_big": 3655067.0,
+     "bull_small": 20537859.0,
+     "bear_small": 16232105.0,
+     "n_bull": 393,
+     "n_bear": 328,
+     "lean": 58.0,
      "top": [
       {
        "time": "09:49",
@@ -2139,35 +2310,35 @@
        "bucket": "wk"
       },
       {
-       "time": "09:36",
-       "ts": "9:36",
-       "contract": "12/09 $131C",
-       "exp": "12/09",
-       "strike": "131",
-       "cp": "CALL",
-       "size": 2040,
-       "price": "3.30",
+       "time": "13:25",
+       "ts": "1:25",
+       "contract": "12/11 $117P",
+       "exp": "12/11",
+       "strike": "117",
+       "cp": "PUT",
+       "size": 14211,
+       "price": "0.67",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
-       "dir": "bear",
-       "premium": 673028,
-       "spot": "132.617",
-       "dte": 0,
+       "dir": "bull",
+       "premium": 952137,
+       "spot": "132.115",
+       "dte": 2,
        "bucket": "wk"
       }
      ]
     },
     "2w": {
-     "bull": 7381574.0,
-     "bear": 8610274.0,
+     "bull": 8746949.0,
+     "bear": 10256061.0,
      "bull_big": 1607590.0,
-     "bear_big": 2882310.0,
-     "bull_small": 5773984.0,
-     "bear_small": 5727964.0,
-     "n_bull": 106,
-     "n_bear": 106,
-     "lean": 46.2,
+     "bear_big": 3265901.0,
+     "bull_small": 7139359.0,
+     "bear_small": 6990160.0,
+     "n_bull": 133,
+     "n_bear": 130,
+     "lean": 46.0,
      "top": [
       {
        "time": "09:36",
@@ -2226,15 +2397,15 @@
      ]
     },
     "1m": {
-     "bull": 5591299.0,
-     "bear": 7411205.0,
-     "bull_big": 1267305.0,
-     "bear_big": 3376911.0,
-     "bull_small": 4323994.0,
-     "bear_small": 4034294.0,
-     "n_bull": 74,
-     "n_bear": 64,
-     "lean": 43.0,
+     "bull": 7352782.0,
+     "bear": 8816870.0,
+     "bull_big": 2435305.0,
+     "bear_big": 3882411.0,
+     "bull_small": 4917477.0,
+     "bear_small": 4934459.0,
+     "n_bull": 87,
+     "n_bear": 81,
+     "lean": 45.5,
      "top": [
       {
        "time": "09:36",
@@ -2293,15 +2464,15 @@
      ]
     },
     "1m+": {
-     "bull": 39119971.0,
-     "bear": 59371368.0,
-     "bull_big": 16314696.0,
-     "bear_big": 29234055.0,
-     "bull_small": 22805275.0,
-     "bear_small": 30137313.0,
-     "n_bull": 421,
-     "n_bear": 573,
-     "lean": 39.7,
+     "bull": 44104667.0,
+     "bear": 65769273.0,
+     "bull_big": 17175381.0,
+     "bear_big": 30261745.0,
+     "bull_small": 26929286.0,
+     "bear_small": 35507528.0,
+     "n_bull": 490,
+     "n_bear": 676,
+     "lean": 40.1,
      "top": [
       {
        "time": "10:32",
@@ -2422,34 +2593,54 @@
      45.0
     ],
     [
-     "13:18",
-     45.0
+     "13:30",
+     45.3
+    ],
+    [
+     "13:45",
+     45.2
+    ],
+    [
+     "14:00",
+     45.4
+    ],
+    [
+     "14:15",
+     45.7
+    ],
+    [
+     "14:30",
+     45.7
+    ],
+    [
+     "14:42",
+     45.6
     ]
    ],
    "speed": "steady",
    "speed_text": "Steady",
-   "recent_total": 3599180.0,
+   "recent_total": 4856160.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 1469.9,
-    "n_bull_big": 111.3,
-    "n_bear_small": 1706.5,
-    "n_bear_big": 127.7,
-    "bull_small": 81816531.3,
-    "bull_big": 53832939.3,
-    "bear_small": 96384493.2,
-    "bear_big": 60248987.6,
-    "ratio_small": 0.87,
-    "ratio_big": 0.88
+    "n_bull_small": 1722.6,
+    "n_bull_big": 124.5,
+    "n_bear_small": 1959.9,
+    "n_bear_big": 142.2,
+    "bull_small": 95546922.5,
+    "bull_big": 59577519.3,
+    "bear_small": 109966832.6,
+    "bear_big": 65946056.8,
+    "ratio_small": 0.89,
+    "ratio_big": 0.89
    },
    "vs": {
-    "n_bull_small": 0.61,
-    "n_bull_big": 0.49,
-    "n_bear_small": 0.55,
-    "n_bear_big": 0.49
+    "n_bull_small": 0.6,
+    "n_bull_big": 0.51,
+    "n_bear_small": 0.58,
+    "n_bear_big": 0.5
    },
    "vs_read": {
     "code": "quiet",
@@ -2464,34 +2655,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "55% bearish",
+      "detail": "54% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$38.7M vs $24.7M other side (needs $1M+ and more)",
+      "detail": "$41.1M vs $28.1M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": false,
-      "detail": "steady, last 15m 46% bull",
+      "ok": true,
+      "detail": "steady, last 15m 40% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "1007 bearish orders vs ~1834 normal (0.5x)",
+      "detail": "1215 bearish orders vs ~2102 normal (0.6x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating, count not above normal",
-    "short": "Thin: no one-sided lean, not accelerating, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, count not above normal",
+    "short": "Thin: no one-sided lean, count not above normal"
    },
    "read5": {
     "days": [
@@ -2523,7 +2714,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 45.0
+      "lean": 45.6
      }
     ],
     "overall": "Mixed",
@@ -2537,33 +2728,33 @@
    }
   },
   "MU": {
-   "bull_small": 153502248.0,
-   "bull_big": 108607369.0,
-   "bear_small": 116893638.0,
-   "bear_big": 64228840.0,
-   "n": 5062,
-   "n_bull_small": 2679,
-   "n_bull_big": 194,
-   "n_bear_small": 2076,
-   "n_bear_big": 113,
-   "skipped_multileg": 269747856.0,
-   "skipped_itm": 69362093.0,
-   "bull": 262109617.0,
-   "bear": 181122478.0,
-   "lean": 59.1,
-   "big_lean": 62.8,
-   "recent_bull": 9535224.0,
-   "recent_bear": 19490943.0,
-   "recent_lean": 32.9,
-   "early_lean": 61.0,
+   "bull_small": 174484198.0,
+   "bull_big": 115442468.0,
+   "bear_small": 143212088.0,
+   "bear_big": 76242296.0,
+   "n": 5954,
+   "n_bull_small": 3067,
+   "n_bull_big": 213,
+   "n_bear_small": 2538,
+   "n_bear_big": 136,
+   "skipped_multileg": 311340517.0,
+   "skipped_itm": 80962463.0,
+   "bull": 289926666.0,
+   "bear": 219454384.0,
+   "lean": 56.9,
+   "big_lean": 60.2,
+   "recent_bull": 8173310.0,
+   "recent_bear": 9165918.0,
+   "recent_lean": 47.1,
+   "early_lean": 57.3,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 663.67,
-    "last": 729.61,
+    "last": 725.54,
     "low": 663.67,
     "high": 739.65,
-    "chg": 9.94
+    "chg": 9.32
    },
    "top": [
     {
@@ -2660,15 +2851,15 @@
    "repeat": "3/19/27 750P hit 3 times ($8.5M, all sellers); 9/17/27 650P hit 8 times ($6.0M, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 75053362.0,
-     "bear": 50406570.0,
-     "bull_big": 33246798.0,
-     "bear_big": 14897069.0,
-     "bull_small": 41806564.0,
-     "bear_small": 35509501.0,
-     "n_bull": 881,
-     "n_bear": 742,
-     "lean": 59.8,
+     "bull": 84256869.0,
+     "bear": 63746814.0,
+     "bull_big": 35625762.0,
+     "bear_big": 18765546.0,
+     "bull_small": 48631107.0,
+     "bear_small": 44981268.0,
+     "n_bull": 1050,
+     "n_bear": 942,
+     "lean": 56.9,
      "top": [
       {
        "time": "10:25",
@@ -2727,15 +2918,15 @@
      ]
     },
     "2w": {
-     "bull": 54086036.0,
-     "bear": 18352525.0,
-     "bull_big": 26471829.0,
-     "bear_big": 4440639.0,
-     "bull_small": 27614207.0,
-     "bear_small": 13911886.0,
-     "n_bull": 502,
-     "n_bear": 283,
-     "lean": 74.7,
+     "bull": 56880517.0,
+     "bear": 24806103.0,
+     "bull_big": 26691829.0,
+     "bear_big": 6635644.0,
+     "bull_small": 30188688.0,
+     "bear_small": 18170459.0,
+     "n_bull": 552,
+     "n_bear": 357,
+     "lean": 69.6,
      "top": [
       {
        "time": "09:32",
@@ -2794,15 +2985,15 @@
      ]
     },
     "1m": {
-     "bull": 14193721.0,
-     "bear": 7182501.0,
-     "bull_big": 4720471.0,
+     "bull": 15365868.0,
+     "bear": 8249971.0,
+     "bull_big": 4956971.0,
      "bear_big": 2328275.0,
-     "bull_small": 9473250.0,
-     "bear_small": 4854226.0,
-     "n_bull": 181,
-     "n_bear": 102,
-     "lean": 66.4,
+     "bull_small": 10408897.0,
+     "bear_small": 5921696.0,
+     "n_bull": 198,
+     "n_bear": 123,
+     "lean": 65.1,
      "top": [
       {
        "time": "11:28",
@@ -2861,15 +3052,15 @@
      ]
     },
     "1m+": {
-     "bull": 118776498.0,
-     "bear": 105180882.0,
-     "bull_big": 44168271.0,
-     "bear_big": 42562857.0,
-     "bull_small": 74608227.0,
-     "bear_small": 62618025.0,
-     "n_bull": 1309,
-     "n_bear": 1062,
-     "lean": 53.0,
+     "bull": 133423412.0,
+     "bear": 122651496.0,
+     "bull_big": 48167906.0,
+     "bear_big": 48512831.0,
+     "bull_small": 85255506.0,
+     "bear_small": 74138665.0,
+     "n_bull": 1480,
+     "n_bear": 1252,
+     "lean": 52.1,
      "top": [
       {
        "time": "13:13",
@@ -2990,39 +3181,59 @@
      59.6
     ],
     [
-     "13:18",
-     59.1
+     "13:30",
+     59.0
+    ],
+    [
+     "13:45",
+     58.9
+    ],
+    [
+     "14:00",
+     58.8
+    ],
+    [
+     "14:15",
+     58.2
+    ],
+    [
+     "14:30",
+     57.0
+    ],
+    [
+     "14:42",
+     56.9
     ]
    ],
-   "speed": "flip_bear",
-   "speed_text": "Flipping bearish",
-   "recent_total": 29026167.0,
+   "speed": "up_bear",
+   "speed_text": "Picking up bearish",
+   "recent_total": 17339228.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 1760.3,
-    "n_bull_big": 129.6,
-    "n_bear_small": 1811.1,
-    "n_bear_big": 132.1,
-    "bull_small": 94499171.9,
-    "bull_big": 70196767.6,
-    "bear_small": 97133029.5,
-    "bear_big": 68499428.2,
+    "n_bull_small": 2035.5,
+    "n_bull_big": 153.4,
+    "n_bear_small": 2090.0,
+    "n_bear_big": 156.7,
+    "bull_small": 109329572.6,
+    "bull_big": 81590790.3,
+    "bear_small": 112198488.7,
+    "bear_big": 81172177.2,
     "ratio_small": 0.97,
     "ratio_big": 0.97
    },
    "vs": {
-    "n_bull_small": 1.52,
-    "n_bull_big": 1.5,
-    "n_bear_small": 1.15,
-    "n_bear_big": 0.86
+    "n_bull_small": 1.51,
+    "n_bull_big": 1.39,
+    "n_bear_small": 1.21,
+    "n_bear_big": 0.87
    },
    "vs_read": {
     "code": "unusual_bull",
     "text": "Unusually bullish: 1.5x normal bullish orders",
-    "x": 1.52,
+    "x": 1.5,
     "short": "Bullish orders 1.5x normal"
    },
    "ready": {
@@ -3032,28 +3243,28 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "59% bullish",
+      "detail": "57% bullish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bullish side",
       "ok": true,
-      "detail": "$108.6M vs $64.2M other side (needs $1M+ and more)",
+      "detail": "$115.4M vs $76.2M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "flipping bearish, last 15m 33% bull",
+      "detail": "picking up bearish, last 15m 47% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "2873 bullish orders vs ~1890 normal (1.5x)",
+      "detail": "3280 bullish orders vs ~2189 normal (1.5x)",
       "miss": "count not above normal"
      }
     ],
@@ -3091,7 +3302,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 59.1
+      "lean": 56.9
      }
     ],
     "overall": "Mixed",
@@ -3105,33 +3316,33 @@
    }
   },
   "AMZN": {
-   "bull_small": 3923651.0,
-   "bull_big": 3131278.0,
-   "bear_small": 5190655.0,
-   "bear_big": 3583711.0,
-   "n": 184,
-   "n_bull_small": 73,
-   "n_bull_big": 9,
-   "n_bear_small": 95,
-   "n_bear_big": 7,
-   "skipped_multileg": 14163896.0,
-   "skipped_itm": 1277472.0,
-   "bull": 7054929.0,
-   "bear": 8774366.0,
-   "lean": 44.6,
-   "big_lean": 46.6,
-   "recent_bull": 156150.0,
-   "recent_bear": 86166.0,
-   "recent_lean": 64.4,
-   "early_lean": 44.3,
+   "bull_small": 4920779.0,
+   "bull_big": 4819341.0,
+   "bear_small": 6796034.0,
+   "bear_big": 4066816.0,
+   "n": 236,
+   "n_bull_small": 94,
+   "n_bull_big": 13,
+   "n_bear_small": 121,
+   "n_bear_big": 8,
+   "skipped_multileg": 17085100.0,
+   "skipped_itm": 2783612.0,
+   "bull": 9740120.0,
+   "bear": 10862850.0,
+   "lean": 47.3,
+   "big_lean": 54.2,
+   "recent_bull": 1426183.0,
+   "recent_bear": 512216.0,
+   "recent_lean": 73.6,
+   "early_lean": 44.5,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 260.37,
-    "last": 258.69,
-    "low": 257.86,
+    "last": 256.07,
+    "low": 254.75,
     "high": 260.71,
-    "chg": -0.64
+    "chg": -1.65
    },
    "top": [
     {
@@ -3171,6 +3382,24 @@
      "bucket": "1m+"
     },
     {
+     "time": "14:28",
+     "ts": "2:28",
+     "contract": "1/15/27 $220P",
+     "exp": "1/15/27",
+     "strike": "220",
+     "cp": "PUT",
+     "size": 3800,
+     "price": "1.93",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bull",
+     "premium": 733404,
+     "spot": "255.23",
+     "dte": 37,
+     "bucket": "1m+"
+    },
+    {
      "time": "10:34",
      "ts": "10:34",
      "contract": "4/16/27 $265C",
@@ -3205,38 +3434,20 @@
      "spot": "258.96",
      "dte": 737,
      "bucket": "1m+"
-    },
-    {
-     "time": "10:09",
-     "ts": "10:09",
-     "contract": "6/15/29 $340C",
-     "exp": "6/15/29",
-     "strike": "340",
-     "cp": "CALL",
-     "size": 101,
-     "price": "45.70",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 461565,
-     "spot": "259.265",
-     "dte": 919,
-     "bucket": "1m+"
     }
    ],
    "repeat": "1/19/29 220C hit 2 times ($513K, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 1364764.0,
-     "bear": 1577144.0,
+     "bull": 1612409.0,
+     "bear": 1792007.0,
      "bull_big": 525185.0,
      "bear_big": 234032.0,
-     "bull_small": 839579.0,
-     "bear_small": 1343112.0,
-     "n_bull": 21,
-     "n_bear": 31,
-     "lean": 46.4,
+     "bull_small": 1087224.0,
+     "bear_small": 1557975.0,
+     "n_bull": 26,
+     "n_bear": 36,
+     "lean": 47.4,
      "top": [
       {
        "time": "10:09",
@@ -3295,28 +3506,46 @@
      ]
     },
     "2w": {
-     "bull": 219021.0,
-     "bear": 750741.0,
+     "bull": 280271.0,
+     "bear": 1069147.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 219021.0,
-     "bear_small": 750741.0,
-     "n_bull": 5,
-     "n_bear": 11,
-     "lean": 22.6,
+     "bull_small": 280271.0,
+     "bear_small": 1069147.0,
+     "n_bull": 7,
+     "n_bear": 14,
+     "lean": 20.8,
      "top": []
     },
     "1m": {
-     "bull": 399325.0,
+     "bull": 877705.0,
      "bear": 376300.0,
-     "bull_big": 304425.0,
+     "bull_big": 702405.0,
      "bear_big": 0.0,
-     "bull_small": 94900.0,
+     "bull_small": 175300.0,
      "bear_small": 376300.0,
-     "n_bull": 2,
+     "n_bull": 4,
      "n_bear": 3,
-     "lean": 51.5,
+     "lean": 70.0,
      "top": [
+      {
+       "time": "14:01",
+       "ts": "2:01",
+       "contract": "12/24 $260C",
+       "exp": "12/24",
+       "strike": "260",
+       "cp": "CALL",
+       "size": 594,
+       "price": "6.70",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bull",
+       "premium": 397980,
+       "spot": "256.84",
+       "dte": 15,
+       "bucket": "1m"
+      },
       {
        "time": "10:38",
        "ts": "10:38",
@@ -3338,15 +3567,15 @@
      ]
     },
     "1m+": {
-     "bull": 5071819.0,
-     "bear": 6070181.0,
-     "bull_big": 2301668.0,
-     "bear_big": 3349679.0,
-     "bull_small": 2770151.0,
-     "bear_small": 2720502.0,
-     "n_bull": 54,
-     "n_bear": 57,
-     "lean": 45.5,
+     "bull": 6969735.0,
+     "bear": 7625396.0,
+     "bull_big": 3591751.0,
+     "bear_big": 3832784.0,
+     "bull_small": 3377984.0,
+     "bear_small": 3792612.0,
+     "n_bull": 70,
+     "n_bear": 76,
+     "lean": 47.8,
      "top": [
       {
        "time": "12:13",
@@ -3385,21 +3614,21 @@
        "bucket": "1m+"
       },
       {
-       "time": "10:34",
-       "ts": "10:34",
-       "contract": "4/16/27 $265C",
-       "exp": "4/16/27",
-       "strike": "265",
-       "cp": "CALL",
-       "size": 316,
-       "price": "21.60",
-       "side": "Ask",
-       "sidecode": "A",
+       "time": "14:28",
+       "ts": "2:28",
+       "contract": "1/15/27 $220P",
+       "exp": "1/15/27",
+       "strike": "220",
+       "cp": "PUT",
+       "size": 3800,
+       "price": "1.93",
+       "side": "Bid",
+       "sidecode": "B",
        "sweep": false,
        "dir": "bull",
-       "premium": 682560,
-       "spot": "258.37",
-       "dte": 128,
+       "premium": 733404,
+       "spot": "255.23",
+       "dte": 37,
        "bucket": "1m+"
       }
      ]
@@ -3467,39 +3696,59 @@
      44.6
     ],
     [
-     "13:18",
+     "13:30",
      44.6
+    ],
+    [
+     "13:45",
+     45.0
+    ],
+    [
+     "14:00",
+     44.9
+    ],
+    [
+     "14:15",
+     44.3
+    ],
+    [
+     "14:30",
+     46.7
+    ],
+    [
+     "14:42",
+     47.3
     ]
    ],
    "speed": "flip_bull",
    "speed_text": "Flipping bullish",
-   "recent_total": 242316.0,
+   "recent_total": 1938399.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 202.0,
-    "n_bull_big": 23.0,
-    "n_bear_small": 183.6,
-    "n_bear_big": 18.7,
-    "bull_small": 11578766.9,
-    "bull_big": 12569098.6,
-    "bear_small": 10636305.6,
-    "bear_big": 9045776.6,
-    "ratio_small": 1.15,
-    "ratio_big": 1.31
+    "n_bull_small": 255.6,
+    "n_bull_big": 29.7,
+    "n_bear_small": 229.7,
+    "n_bear_big": 25.1,
+    "bull_small": 15126710.9,
+    "bull_big": 15516891.1,
+    "bear_small": 13593577.7,
+    "bear_big": 12450524.0,
+    "ratio_small": 1.16,
+    "ratio_big": 1.13
    },
    "vs": {
-    "n_bull_small": 0.36,
-    "n_bull_big": 0.39,
-    "n_bear_small": 0.52,
-    "n_bear_big": 0.37
+    "n_bull_small": 0.37,
+    "n_bull_big": 0.44,
+    "n_bear_small": 0.53,
+    "n_bear_big": 0.32
    },
    "vs_read": {
     "code": "quiet",
     "text": "Quieter than normal (0.5x)",
-    "x": 0.5,
+    "x": 0.51,
     "short": "Quieter than normal (0.5x)"
    },
    "ready": {
@@ -3509,34 +3758,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "55% bearish",
+      "detail": "53% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
-      "ok": true,
-      "detail": "$3.6M vs $3.1M other side (needs $1M+ and more)",
+      "ok": false,
+      "detail": "$4.1M vs $4.8M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "flipping bullish, last 15m 64% bull",
+      "detail": "flipping bullish, last 15m 74% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "102 bearish orders vs ~202 normal (0.5x)",
+      "detail": "129 bearish orders vs ~255 normal (0.5x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating, count not above normal",
-    "short": "Thin: no one-sided lean, not accelerating, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, other side has more $200K+ money, not accelerating, count not above normal",
+    "short": "Thin: no one-sided lean, other side has more $200K+ money, not accelerating, count not above normal"
    },
    "read5": {
     "days": [
@@ -3568,7 +3817,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 44.6
+      "lean": 47.3
      }
     ],
     "overall": "Mixed",
@@ -3582,33 +3831,33 @@
    }
   },
   "META": {
-   "bull_small": 9882626.0,
-   "bull_big": 8013500.0,
-   "bear_small": 13088747.0,
-   "bear_big": 4772633.0,
-   "n": 468,
-   "n_bull_small": 189,
-   "n_bull_big": 10,
-   "n_bear_small": 257,
-   "n_bear_big": 12,
-   "skipped_multileg": 58952618.0,
-   "skipped_itm": 3051066.0,
-   "bull": 17896126.0,
-   "bear": 17861380.0,
-   "lean": 50.0,
-   "big_lean": 62.7,
-   "recent_bull": 552955.0,
-   "recent_bear": 802109.0,
-   "recent_lean": 40.8,
-   "early_lean": 50.4,
+   "bull_small": 13769261.0,
+   "bull_big": 11453630.0,
+   "bear_small": 17029789.0,
+   "bear_big": 7977578.0,
+   "n": 615,
+   "n_bull_small": 252,
+   "n_bull_big": 16,
+   "n_bear_small": 329,
+   "n_bear_big": 18,
+   "skipped_multileg": 68752055.0,
+   "skipped_itm": 4175645.0,
+   "bull": 25222891.0,
+   "bear": 25007367.0,
+   "lean": 50.2,
+   "big_lean": 58.9,
+   "recent_bull": 2918077.0,
+   "recent_bear": 2081600.0,
+   "recent_lean": 58.4,
+   "early_lean": 49.3,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 662.41,
-    "last": 648.43,
-    "low": 644.81,
+    "last": 649.5,
+    "low": 639.86,
     "high": 662.41,
-    "chg": -2.11
+    "chg": -1.95
    },
    "top": [
     {
@@ -3648,84 +3897,121 @@
      "bucket": "1m+"
     },
     {
-     "time": "09:47",
-     "ts": "9:47",
-     "contract": "3/19/27 $715C",
-     "exp": "3/19/27",
-     "strike": "715",
+     "time": "13:48",
+     "ts": "1:48",
+     "contract": "12/17/27 $1020C",
+     "exp": "12/17/27",
+     "strike": "1020",
      "cp": "CALL",
-     "size": 217,
-     "price": "41.45",
-     "side": "Ask",
-     "sidecode": "AA",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 899380,
-     "spot": "660.6525",
-     "dte": 100,
-     "bucket": "1m+"
-    },
-    {
-     "time": "09:47",
-     "ts": "9:47",
-     "contract": "3/19/27 $725C",
-     "exp": "3/19/27",
-     "strike": "725",
-     "cp": "CALL",
-     "size": 200,
-     "price": "37.95",
+     "size": 400,
+     "price": "28.50",
      "side": "Bid",
      "sidecode": "B",
      "sweep": false,
      "dir": "bear",
-     "premium": 759000,
-     "spot": "660.565",
-     "dte": 100,
+     "premium": 1140000,
+     "spot": "648.635",
+     "dte": 373,
      "bucket": "1m+"
     },
     {
-     "time": "10:35",
-     "ts": "10:35",
-     "contract": "5/21/27 $820C",
-     "exp": "5/21/27",
-     "strike": "820",
+     "time": "13:32",
+     "ts": "1:32",
+     "contract": "1/21/28 $600C",
+     "exp": "1/21/28",
+     "strike": "600",
      "cp": "CALL",
-     "size": 262,
-     "price": "28.55",
+     "size": 60,
+     "price": "155.85",
      "side": "Ask",
      "sidecode": "A",
      "sweep": false,
      "dir": "bull",
-     "premium": 748010,
-     "spot": "654.63",
-     "dte": 163,
+     "premium": 935100,
+     "spot": "649.205",
+     "dte": 408,
+     "bucket": "1m+"
+    },
+    {
+     "time": "14:06",
+     "ts": "2:06",
+     "contract": "12/15/28 $640C",
+     "exp": "12/15/28",
+     "strike": "640",
+     "cp": "CALL",
+     "size": 50,
+     "price": "181.65",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bull",
+     "premium": 908250,
+     "spot": "644.98",
+     "dte": 737,
      "bucket": "1m+"
     }
    ],
-   "repeat": "1/21/28 600C hit 4 times ($1.4M, buyers and sellers)",
+   "repeat": "1/21/28 600C hit 8 times ($3.4M, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 2629322.0,
-     "bear": 3038112.0,
-     "bull_big": 0.0,
-     "bear_big": 0.0,
-     "bull_small": 2629322.0,
-     "bear_small": 3038112.0,
-     "n_bull": 57,
-     "n_bear": 61,
-     "lean": 46.4,
-     "top": []
+     "bull": 4448809.0,
+     "bear": 4173359.0,
+     "bull_big": 598000.0,
+     "bear_big": 254905.0,
+     "bull_small": 3850809.0,
+     "bear_small": 3918454.0,
+     "n_bull": 79,
+     "n_bear": 77,
+     "lean": 51.6,
+     "top": [
+      {
+       "time": "14:39",
+       "ts": "2:39",
+       "contract": "12/11 $650P",
+       "exp": "12/11",
+       "strike": "650",
+       "cp": "PUT",
+       "size": 500,
+       "price": "11.96",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bull",
+       "premium": 598000,
+       "spot": "648.31",
+       "dte": 2,
+       "bucket": "wk"
+      },
+      {
+       "time": "14:13",
+       "ts": "2:13",
+       "contract": "12/11 $625P",
+       "exp": "12/11",
+       "strike": "625",
+       "cp": "PUT",
+       "size": 508,
+       "price": "5.02",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": true,
+       "dir": "bear",
+       "premium": 254905,
+       "spot": "642.155",
+       "dte": 2,
+       "bucket": "wk"
+      }
+     ]
     },
     "2w": {
-     "bull": 2037375.0,
-     "bear": 3307730.0,
-     "bull_big": 869200.0,
-     "bear_big": 318960.0,
-     "bull_small": 1168175.0,
-     "bear_small": 2988770.0,
-     "n_bull": 28,
-     "n_bear": 60,
-     "lean": 38.1,
+     "bull": 2850985.0,
+     "bear": 4464278.0,
+     "bull_big": 1120200.0,
+     "bear_big": 772960.0,
+     "bull_small": 1730785.0,
+     "bear_small": 3691318.0,
+     "n_bull": 42,
+     "n_bear": 79,
+     "lean": 39.0,
      "top": [
       {
        "time": "12:32",
@@ -3746,6 +4032,24 @@
        "bucket": "2w"
       },
       {
+       "time": "14:39",
+       "ts": "2:39",
+       "contract": "12/16 $660C",
+       "exp": "12/16",
+       "strike": "660",
+       "cp": "CALL",
+       "size": 400,
+       "price": "11.35",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 454000,
+       "spot": "648.19",
+       "dte": 7,
+       "bucket": "2w"
+      },
+      {
        "time": "09:33",
        "ts": "9:33",
        "contract": "12/16 $647.5C",
@@ -3762,37 +4066,19 @@
        "spot": "660.43",
        "dte": 7,
        "bucket": "2w"
-      },
-      {
-       "time": "12:46",
-       "ts": "12:46",
-       "contract": "12/23 $645P",
-       "exp": "12/23",
-       "strike": "645",
-       "cp": "PUT",
-       "size": 122,
-       "price": "21.68",
-       "side": "Bid",
-       "sidecode": "B",
-       "sweep": false,
-       "dir": "bull",
-       "premium": 264450,
-       "spot": "645.87",
-       "dte": 14,
-       "bucket": "2w"
       }
      ]
     },
     "1m": {
-     "bull": 422800.0,
-     "bear": 1892580.0,
+     "bull": 550285.0,
+     "bear": 2156215.0,
      "bull_big": 0.0,
      "bear_big": 1302940.0,
-     "bull_small": 422800.0,
-     "bear_small": 589640.0,
-     "n_bull": 8,
-     "n_bear": 17,
-     "lean": 18.3,
+     "bull_small": 550285.0,
+     "bear_small": 853275.0,
+     "n_bull": 11,
+     "n_bear": 21,
+     "lean": 20.3,
      "top": [
       {
        "time": "09:52",
@@ -3833,15 +4119,15 @@
      ]
     },
     "1m+": {
-     "bull": 12806629.0,
-     "bear": 9622958.0,
-     "bull_big": 7144300.0,
-     "bear_big": 3150733.0,
-     "bull_small": 5662329.0,
-     "bear_small": 6472225.0,
-     "n_bull": 106,
-     "n_bear": 131,
-     "lean": 57.1,
+     "bull": 17372812.0,
+     "bear": 14213515.0,
+     "bull_big": 9735430.0,
+     "bear_big": 5646773.0,
+     "bull_small": 7637382.0,
+     "bear_small": 8566742.0,
+     "n_bull": 136,
+     "n_bear": 170,
+     "lean": 55.0,
      "top": [
       {
        "time": "10:24",
@@ -3880,21 +4166,21 @@
        "bucket": "1m+"
       },
       {
-       "time": "09:47",
-       "ts": "9:47",
-       "contract": "3/19/27 $715C",
-       "exp": "3/19/27",
-       "strike": "715",
+       "time": "13:48",
+       "ts": "1:48",
+       "contract": "12/17/27 $1020C",
+       "exp": "12/17/27",
+       "strike": "1020",
        "cp": "CALL",
-       "size": 217,
-       "price": "41.45",
-       "side": "Ask",
-       "sidecode": "AA",
+       "size": 400,
+       "price": "28.50",
+       "side": "Bid",
+       "sidecode": "B",
        "sweep": false,
-       "dir": "bull",
-       "premium": 899380,
-       "spot": "660.6525",
-       "dte": 100,
+       "dir": "bear",
+       "premium": 1140000,
+       "spot": "648.635",
+       "dte": 373,
        "bucket": "1m+"
       }
      ]
@@ -3962,39 +4248,59 @@
      50.0
     ],
     [
-     "13:18",
-     50.0
+     "13:30",
+     49.8
+    ],
+    [
+     "13:45",
+     51.4
+    ],
+    [
+     "14:00",
+     50.1
+    ],
+    [
+     "14:15",
+     49.9
+    ],
+    [
+     "14:30",
+     49.2
+    ],
+    [
+     "14:42",
+     50.2
     ]
    ],
    "speed": "steady",
    "speed_text": "Steady",
-   "recent_total": 1355064.0,
+   "recent_total": 4999677.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 310.4,
-    "n_bull_big": 25.3,
-    "n_bear_small": 295.7,
-    "n_bear_big": 26.4,
-    "bull_small": 17534491.0,
-    "bull_big": 14624752.2,
-    "bear_small": 16581041.3,
-    "bear_big": 13885775.4,
-    "ratio_small": 1.02,
-    "ratio_big": 0.99
+    "n_bull_small": 369.2,
+    "n_bull_big": 30.4,
+    "n_bear_small": 356.5,
+    "n_bear_big": 31.3,
+    "bull_small": 20837459.6,
+    "bull_big": 17062849.2,
+    "bear_small": 19794563.3,
+    "bear_big": 16302809.8,
+    "ratio_small": 1.01,
+    "ratio_big": 1.0
    },
    "vs": {
-    "n_bull_small": 0.61,
-    "n_bull_big": 0.4,
-    "n_bear_small": 0.87,
-    "n_bear_big": 0.45
+    "n_bull_small": 0.68,
+    "n_bull_big": 0.53,
+    "n_bear_small": 0.92,
+    "n_bear_big": 0.58
    },
    "vs_read": {
     "code": "normal",
-    "text": "About normal (bulls 0.6x, bears 0.8x)",
-    "x": 0.84,
+    "text": "About normal (bulls 0.7x, bears 0.9x)",
+    "x": 0.89,
     "short": "About normal"
    },
    "ready": {
@@ -4011,21 +4317,21 @@
       "key": "big",
       "label": "$1M+ of $200K+ money on the bullish side",
       "ok": true,
-      "detail": "$8.0M vs $4.8M other side (needs $1M+ and more)",
+      "detail": "$11.5M vs $8.0M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "steady, last 15m 41% bull",
+      "detail": "steady, last 15m 58% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "199 bullish orders vs ~336 normal (0.6x)",
+      "detail": "268 bullish orders vs ~400 normal (0.7x)",
       "miss": "count not above normal"
      }
     ],
@@ -4063,7 +4369,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 50.0
+      "lean": 50.2
      }
     ],
     "overall": "Mixed",
@@ -4077,33 +4383,33 @@
    }
   },
   "TSLA": {
-   "bull_small": 24165282.0,
-   "bull_big": 17447556.0,
-   "bear_small": 33414629.0,
-   "bear_big": 17651947.0,
-   "n": 1147,
-   "n_bull_small": 440,
-   "n_bull_big": 48,
-   "n_bear_small": 616,
-   "n_bear_big": 43,
-   "skipped_multileg": 51259152.0,
-   "skipped_itm": 20772019.0,
-   "bull": 41612838.0,
-   "bear": 51066576.0,
-   "lean": 44.9,
-   "big_lean": 49.7,
-   "recent_bull": 388000.0,
-   "recent_bear": 2216002.0,
-   "recent_lean": 14.9,
-   "early_lean": 45.8,
+   "bull_small": 31931551.0,
+   "bull_big": 19704956.0,
+   "bear_small": 45911673.0,
+   "bear_big": 29772494.0,
+   "n": 1536,
+   "n_bull_small": 586,
+   "n_bull_big": 55,
+   "n_bear_small": 832,
+   "n_bear_big": 63,
+   "skipped_multileg": 72037287.0,
+   "skipped_itm": 27542834.0,
+   "bull": 51636507.0,
+   "bear": 75684167.0,
+   "lean": 40.6,
+   "big_lean": 39.8,
+   "recent_bull": 4216960.0,
+   "recent_bear": 3002891.0,
+   "recent_lean": 58.4,
+   "early_lean": 39.5,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 359.21,
-    "last": 355.31,
-    "low": 354.72,
+    "last": 353.43,
+    "low": 350.99,
     "high": 360.95,
-    "chg": -1.09
+    "chg": -1.61
    },
    "top": [
     {
@@ -4125,6 +4431,42 @@
      "bucket": "wk"
     },
     {
+     "time": "14:21",
+     "ts": "2:21",
+     "contract": "1/15/27 $350P",
+     "exp": "1/15/27",
+     "strike": "350",
+     "cp": "PUT",
+     "size": 1200,
+     "price": "20.17",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 2420404,
+     "spot": "351.71",
+     "dte": 37,
+     "bucket": "1m+"
+    },
+    {
+     "time": "14:17",
+     "ts": "2:17",
+     "contract": "12/24 $345C",
+     "exp": "12/24",
+     "strike": "345",
+     "cp": "CALL",
+     "size": 865,
+     "price": "19.00",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 1643290,
+     "spot": "351.185",
+     "dte": 15,
+     "bucket": "1m"
+    },
+    {
      "time": "11:32",
      "ts": "11:32",
      "contract": "12/24 $345C",
@@ -4143,56 +4485,20 @@
      "bucket": "1m"
     },
     {
-     "time": "10:08",
-     "ts": "10:08",
-     "contract": "12/15/28 $400C",
-     "exp": "12/15/28",
-     "strike": "400",
+     "time": "14:24",
+     "ts": "2:24",
+     "contract": "1/21/28 $430C",
+     "exp": "1/21/28",
+     "strike": "430",
      "cp": "CALL",
-     "size": 100,
-     "price": "93.20",
+     "size": 211,
+     "price": "49.35",
      "side": "Bid",
      "sidecode": "B",
      "sweep": false,
      "dir": "bear",
-     "premium": 932000,
-     "spot": "357.45",
-     "dte": 737,
-     "bucket": "1m+"
-    },
-    {
-     "time": "11:19",
-     "ts": "11:19",
-     "contract": "1/15/27 $370C",
-     "exp": "1/15/27",
-     "strike": "370",
-     "cp": "CALL",
-     "size": 500,
-     "price": "17.30",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 865000,
-     "spot": "358.2659",
-     "dte": 37,
-     "bucket": "1m+"
-    },
-    {
-     "time": "09:59",
-     "ts": "9:59",
-     "contract": "1/21/28 $680C",
-     "exp": "1/21/28",
-     "strike": "680",
-     "cp": "CALL",
-     "size": 680,
-     "price": "11.06",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 751740,
-     "spot": "357.15",
+     "premium": 1041285,
+     "spot": "352.19",
      "dte": 408,
      "bucket": "1m+"
     }
@@ -4200,15 +4506,15 @@
    "repeat": "3/19/27 405P hit 16 times ($3.9M, all sellers); 12/11 357.5P hit 2 times ($3.1M, all sellers)",
    "buckets": {
     "wk": {
-     "bull": 13837189.0,
-     "bear": 11654178.0,
-     "bull_big": 5349211.0,
-     "bear_big": 2173145.0,
-     "bull_small": 8487978.0,
-     "bear_small": 9481033.0,
-     "n_bull": 176,
-     "n_bear": 194,
-     "lean": 54.3,
+     "bull": 16985095.0,
+     "bear": 15002544.0,
+     "bull_big": 5554411.0,
+     "bear_big": 2677823.0,
+     "bull_small": 11430684.0,
+     "bear_small": 12324721.0,
+     "n_bull": 235,
+     "n_bear": 251,
+     "lean": 53.1,
      "top": [
       {
        "time": "12:26",
@@ -4267,15 +4573,15 @@
      ]
     },
     "2w": {
-     "bull": 3755739.0,
-     "bear": 7261352.0,
+     "bull": 5010747.0,
+     "bear": 10195786.0,
      "bull_big": 804450.0,
-     "bear_big": 2423205.0,
-     "bull_small": 2951289.0,
-     "bear_small": 4838147.0,
-     "n_bull": 53,
-     "n_bear": 94,
-     "lean": 34.1,
+     "bear_big": 3929920.0,
+     "bull_small": 4206297.0,
+     "bear_small": 6265866.0,
+     "n_bull": 81,
+     "n_bear": 131,
+     "lean": 33.0,
      "top": [
       {
        "time": "11:47",
@@ -4296,54 +4602,72 @@
        "bucket": "2w"
       },
       {
-       "time": "09:35",
-       "ts": "9:35",
-       "contract": "12/18 $365C",
+       "time": "14:07",
+       "ts": "2:07",
+       "contract": "12/18 $350P",
        "exp": "12/18",
-       "strike": "365",
-       "cp": "CALL",
-       "size": 305,
-       "price": "10.90",
+       "strike": "350",
+       "cp": "PUT",
+       "size": 500,
+       "price": "11.16",
        "side": "Ask",
        "sidecode": "A",
        "sweep": false,
-       "dir": "bull",
-       "premium": 332450,
-       "spot": "360.31",
+       "dir": "bear",
+       "premium": 558000,
+       "spot": "352.35",
        "dte": 9,
        "bucket": "2w"
       },
       {
-       "time": "11:50",
-       "ts": "11:50",
-       "contract": "12/16 $330C",
-       "exp": "12/16",
-       "strike": "330",
-       "cp": "CALL",
-       "size": 100,
-       "price": "28.60",
-       "side": "Bid",
-       "sidecode": "B",
+       "time": "14:06",
+       "ts": "2:06",
+       "contract": "12/18 $375P",
+       "exp": "12/18",
+       "strike": "375",
+       "cp": "PUT",
+       "size": 200,
+       "price": "24.40",
+       "side": "Ask",
+       "sidecode": "A",
        "sweep": false,
        "dir": "bear",
-       "premium": 286000,
-       "spot": "355.65",
-       "dte": 7,
+       "premium": 487995,
+       "spot": "352.29",
+       "dte": 9,
        "bucket": "2w"
       }
      ]
     },
     "1m": {
-     "bull": 1605144.0,
-     "bear": 4024136.0,
-     "bull_big": 0.0,
-     "bear_big": 1665097.0,
-     "bull_small": 1605144.0,
-     "bear_small": 2359039.0,
-     "n_bull": 33,
-     "n_bear": 45,
-     "lean": 28.5,
+     "bull": 1994776.0,
+     "bear": 7113801.0,
+     "bull_big": 201695.0,
+     "bear_big": 3868387.0,
+     "bull_small": 1793081.0,
+     "bear_small": 3245414.0,
+     "n_bull": 37,
+     "n_bear": 64,
+     "lean": 21.9,
      "top": [
+      {
+       "time": "14:17",
+       "ts": "2:17",
+       "contract": "12/24 $345C",
+       "exp": "12/24",
+       "strike": "345",
+       "cp": "CALL",
+       "size": 865,
+       "price": "19.00",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 1643290,
+       "spot": "351.185",
+       "dte": 15,
+       "bucket": "1m"
+      },
       {
        "time": "11:32",
        "ts": "11:32",
@@ -4363,36 +4687,72 @@
        "bucket": "1m"
       },
       {
-       "time": "12:42",
-       "ts": "12:42",
-       "contract": "12/31 $360C",
+       "time": "14:35",
+       "ts": "2:35",
+       "contract": "12/31 $300C",
        "exp": "12/31",
-       "strike": "360",
+       "strike": "300",
        "cp": "CALL",
-       "size": 200,
-       "price": "15.50",
+       "size": 100,
+       "price": "56.00",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
        "dir": "bear",
-       "premium": 310000,
-       "spot": "355.451",
+       "premium": 560000,
+       "spot": "352.18",
        "dte": 22,
        "bucket": "1m"
       }
      ]
     },
     "1m+": {
-     "bull": 22414766.0,
-     "bear": 28126910.0,
-     "bull_big": 11293895.0,
-     "bear_big": 11390500.0,
-     "bull_small": 11120871.0,
-     "bear_small": 16736410.0,
-     "n_bull": 226,
-     "n_bear": 326,
-     "lean": 44.3,
+     "bull": 27645889.0,
+     "bear": 43372036.0,
+     "bull_big": 13144400.0,
+     "bear_big": 19296364.0,
+     "bull_small": 14501489.0,
+     "bear_small": 24075672.0,
+     "n_bull": 288,
+     "n_bear": 449,
+     "lean": 38.9,
      "top": [
+      {
+       "time": "14:21",
+       "ts": "2:21",
+       "contract": "1/15/27 $350P",
+       "exp": "1/15/27",
+       "strike": "350",
+       "cp": "PUT",
+       "size": 1200,
+       "price": "20.17",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 2420404,
+       "spot": "351.71",
+       "dte": 37,
+       "bucket": "1m+"
+      },
+      {
+       "time": "14:24",
+       "ts": "2:24",
+       "contract": "1/21/28 $430C",
+       "exp": "1/21/28",
+       "strike": "430",
+       "cp": "CALL",
+       "size": 211,
+       "price": "49.35",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 1041285,
+       "spot": "352.19",
+       "dte": 408,
+       "bucket": "1m+"
+      },
       {
        "time": "10:08",
        "ts": "10:08",
@@ -4409,42 +4769,6 @@
        "premium": 932000,
        "spot": "357.45",
        "dte": 737,
-       "bucket": "1m+"
-      },
-      {
-       "time": "11:19",
-       "ts": "11:19",
-       "contract": "1/15/27 $370C",
-       "exp": "1/15/27",
-       "strike": "370",
-       "cp": "CALL",
-       "size": 500,
-       "price": "17.30",
-       "side": "Ask",
-       "sidecode": "A",
-       "sweep": false,
-       "dir": "bull",
-       "premium": 865000,
-       "spot": "358.2659",
-       "dte": 37,
-       "bucket": "1m+"
-      },
-      {
-       "time": "09:59",
-       "ts": "9:59",
-       "contract": "1/21/28 $680C",
-       "exp": "1/21/28",
-       "strike": "680",
-       "cp": "CALL",
-       "size": 680,
-       "price": "11.06",
-       "side": "Ask",
-       "sidecode": "A",
-       "sweep": false,
-       "dir": "bull",
-       "premium": 751740,
-       "spot": "357.15",
-       "dte": 408,
        "bucket": "1m+"
       }
      ]
@@ -4512,39 +4836,59 @@
      45.0
     ],
     [
-     "13:18",
-     44.9
+     "13:30",
+     44.4
+    ],
+    [
+     "13:45",
+     44.3
+    ],
+    [
+     "14:00",
+     44.3
+    ],
+    [
+     "14:15",
+     43.1
+    ],
+    [
+     "14:30",
+     39.6
+    ],
+    [
+     "14:42",
+     40.6
     ]
    ],
-   "speed": "up_bear",
-   "speed_text": "Picking up bearish",
-   "recent_total": 2604002.0,
+   "speed": "flip_bull",
+   "speed_text": "Flipping bullish",
+   "recent_total": 7219851.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 10,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 796.4,
-    "n_bull_big": 58.8,
-    "n_bear_small": 818.6,
-    "n_bear_big": 65.1,
-    "bull_small": 44852237.6,
-    "bull_big": 35166404.3,
-    "bear_small": 46121044.6,
-    "bear_big": 32158890.4,
-    "ratio_small": 0.99,
-    "ratio_big": 0.92
+    "n_bull_small": 943.8,
+    "n_bull_big": 67.6,
+    "n_bear_small": 948.1,
+    "n_bear_big": 73.1,
+    "bull_small": 52920270.5,
+    "bull_big": 41177535.2,
+    "bear_small": 53132558.4,
+    "bear_big": 35923746.2,
+    "ratio_small": 1.01,
+    "ratio_big": 0.94
    },
    "vs": {
-    "n_bull_small": 0.55,
-    "n_bull_big": 0.82,
-    "n_bear_small": 0.75,
-    "n_bear_big": 0.66
+    "n_bull_small": 0.62,
+    "n_bull_big": 0.81,
+    "n_bear_small": 0.88,
+    "n_bear_big": 0.86
    },
    "vs_read": {
     "code": "normal",
-    "text": "About normal (bulls 0.6x, bears 0.7x)",
-    "x": 0.75,
+    "text": "About normal (bulls 0.6x, bears 0.9x)",
+    "x": 0.88,
     "short": "About normal"
    },
    "ready": {
@@ -4554,34 +4898,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "55% bearish",
+      "detail": "59% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$17.7M vs $17.4M other side (needs $1M+ and more)",
+      "detail": "$29.8M vs $19.7M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": true,
-      "detail": "picking up bearish, last 15m 15% bull",
+      "ok": false,
+      "detail": "flipping bullish, last 15m 58% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "659 bearish orders vs ~884 normal (0.7x)",
+      "detail": "895 bearish orders vs ~1021 normal (0.9x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, count not above normal",
-    "short": "Thin: no one-sided lean, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating, count not above normal",
+    "short": "Thin: no one-sided lean, not accelerating, count not above normal"
    },
    "read5": {
     "days": [
@@ -4613,7 +4957,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 44.9
+      "lean": 40.6
      }
     ],
     "overall": "Mixed",
@@ -4627,33 +4971,33 @@
    }
   },
   "AVGO": {
-   "bull_small": 15706550.0,
-   "bull_big": 7325903.0,
-   "bear_small": 16579653.0,
-   "bear_big": 18495538.0,
-   "n": 622,
-   "n_bull_small": 288,
-   "n_bull_big": 15,
-   "n_bear_small": 287,
-   "n_bear_big": 32,
-   "skipped_multileg": 52142317.0,
-   "skipped_itm": 48595158.0,
-   "bull": 23032453.0,
-   "bear": 35075191.0,
-   "lean": 39.6,
-   "big_lean": 28.4,
-   "recent_bull": 450033.0,
-   "recent_bear": 2193550.0,
-   "recent_lean": 17.0,
-   "early_lean": 40.7,
+   "bull_small": 18468359.0,
+   "bull_big": 8731488.0,
+   "bear_small": 20098513.0,
+   "bear_big": 19484268.0,
+   "n": 760,
+   "n_bull_small": 349,
+   "n_bull_big": 18,
+   "n_bear_small": 357,
+   "n_bear_big": 36,
+   "skipped_multileg": 60208266.0,
+   "skipped_itm": 50165562.0,
+   "bull": 27199847.0,
+   "bear": 39582781.0,
+   "lean": 40.7,
+   "big_lean": 30.9,
+   "recent_bull": 783150.0,
+   "recent_bear": 809610.0,
+   "recent_lean": 49.2,
+   "early_lean": 40.5,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 311.72,
-    "last": 312.91,
-    "low": 311.57,
+    "last": 311.72,
+    "low": 309.77,
     "high": 317.9,
-    "chg": 0.38
+    "chg": 0.0
    },
    "top": [
     {
@@ -4747,18 +5091,18 @@
      "bucket": "1m"
     }
    ],
-   "repeat": "12/31 315C hit 2 times ($1.5M, all buyers); 12/31 295P hit 2 times ($1.1M, all buyers)",
+   "repeat": "12/31 315C hit 2 times ($1.5M, all buyers); 12/18 330C hit 4 times ($1.5M, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 2674035.0,
-     "bear": 3178686.0,
+     "bull": 3044512.0,
+     "bear": 3814820.0,
      "bull_big": 344400.0,
-     "bear_big": 1575643.0,
-     "bull_small": 2329635.0,
-     "bear_small": 1603043.0,
-     "n_bull": 40,
-     "n_bear": 35,
-     "lean": 45.7,
+     "bear_big": 1802843.0,
+     "bull_small": 2700112.0,
+     "bear_small": 2011977.0,
+     "n_bull": 47,
+     "n_bear": 45,
+     "lean": 44.4,
      "top": [
       {
        "time": "11:38",
@@ -4817,15 +5161,15 @@
      ]
     },
     "2w": {
-     "bull": 2666037.0,
-     "bear": 3091234.0,
-     "bull_big": 1341303.0,
-     "bear_big": 420424.0,
-     "bull_small": 1324734.0,
-     "bear_small": 2670810.0,
-     "n_bull": 29,
-     "n_bear": 56,
-     "lean": 46.3,
+     "bull": 3425937.0,
+     "bear": 4170984.0,
+     "bull_big": 1770083.0,
+     "bear_big": 956954.0,
+     "bull_small": 1655854.0,
+     "bear_small": 3214030.0,
+     "n_bull": 40,
+     "n_bear": 69,
+     "lean": 45.1,
      "top": [
       {
        "time": "12:13",
@@ -4864,34 +5208,34 @@
        "bucket": "2w"
       },
       {
-       "time": "12:13",
-       "ts": "12:13",
+       "time": "13:56",
+       "ts": "1:56",
        "contract": "12/18 $330C",
        "exp": "12/18",
        "strike": "330",
        "cp": "CALL",
-       "size": 229,
-       "price": "10.35",
+       "size": 408,
+       "price": "10.51",
        "side": "Ask",
        "sidecode": "A",
        "sweep": false,
        "dir": "bull",
-       "premium": 237015,
-       "spot": "312.87",
+       "premium": 428780,
+       "spot": "314.1",
        "dte": 9,
        "bucket": "2w"
       }
      ]
     },
     "1m": {
-     "bull": 3659886.0,
-     "bear": 2843892.0,
+     "bull": 3707386.0,
+     "bear": 2872908.0,
      "bull_big": 2873568.0,
      "bear_big": 2329332.0,
-     "bull_small": 786318.0,
-     "bear_small": 514560.0,
-     "n_bull": 24,
-     "n_bear": 14,
+     "bull_small": 833818.0,
+     "bear_small": 543576.0,
+     "n_bull": 25,
+     "n_bear": 15,
      "lean": 56.3,
      "top": [
       {
@@ -4951,15 +5295,15 @@
      ]
     },
     "1m+": {
-     "bull": 14032495.0,
-     "bear": 25961379.0,
-     "bull_big": 2766632.0,
-     "bear_big": 14170139.0,
-     "bull_small": 11265863.0,
-     "bear_small": 11791240.0,
-     "n_bull": 210,
-     "n_bear": 214,
-     "lean": 35.1,
+     "bull": 17022012.0,
+     "bear": 28724069.0,
+     "bull_big": 3743437.0,
+     "bear_big": 14395139.0,
+     "bull_small": 13278575.0,
+     "bear_small": 14328930.0,
+     "n_bull": 255,
+     "n_bear": 264,
+     "lean": 37.2,
      "top": [
       {
        "time": "12:53",
@@ -5080,39 +5424,59 @@
      40.3
     ],
     [
-     "13:18",
-     39.6
+     "13:30",
+     40.1
+    ],
+    [
+     "13:45",
+     40.4
+    ],
+    [
+     "14:00",
+     40.6
+    ],
+    [
+     "14:15",
+     40.3
+    ],
+    [
+     "14:30",
+     40.5
+    ],
+    [
+     "14:42",
+     40.7
     ]
    ],
-   "speed": "up_bear",
-   "speed_text": "Picking up bearish",
-   "recent_total": 2643583.0,
+   "speed": "steady",
+   "speed_text": "Steady",
+   "recent_total": 1592760.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 210.3,
-    "n_bull_big": 20.7,
-    "n_bear_small": 225.4,
-    "n_bear_big": 18.0,
-    "bull_small": 11127664.7,
-    "bull_big": 11235865.3,
-    "bear_small": 12370403.4,
-    "bear_big": 8747776.7,
-    "ratio_small": 0.94,
-    "ratio_big": 1.2
+    "n_bull_small": 261.3,
+    "n_bull_big": 26.6,
+    "n_bear_small": 274.7,
+    "n_bear_big": 20.9,
+    "bull_small": 14021436.1,
+    "bull_big": 14221362.9,
+    "bear_small": 14956383.7,
+    "bear_big": 11194179.0,
+    "ratio_small": 0.96,
+    "ratio_big": 1.32
    },
    "vs": {
-    "n_bull_small": 1.37,
-    "n_bull_big": 0.72,
-    "n_bear_small": 1.27,
-    "n_bear_big": 1.78
+    "n_bull_small": 1.34,
+    "n_bull_big": 0.68,
+    "n_bear_small": 1.3,
+    "n_bear_big": 1.72
    },
    "vs_read": {
     "code": "normal",
     "text": "About normal (bulls 1.3x, bears 1.3x)",
-    "x": 1.31,
+    "x": 1.33,
     "short": "About normal"
    },
    "ready": {
@@ -5122,34 +5486,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "60% bearish",
+      "detail": "59% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$18.5M vs $7.3M other side (needs $1M+ and more)",
+      "detail": "$19.5M vs $8.7M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": true,
-      "detail": "picking up bearish, last 15m 17% bull",
+      "ok": false,
+      "detail": "steady, last 15m 49% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "319 bearish orders vs ~243 normal (1.3x)",
+      "detail": "393 bearish orders vs ~296 normal (1.3x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean",
-    "short": "Thin: no one-sided lean"
+    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating",
+    "short": "Thin: no one-sided lean, not accelerating"
    },
    "read5": {
     "days": [
@@ -5180,8 +5544,8 @@
      {
       "date": "2026-12-09",
       "wd": "Wed",
-      "mark": "bear",
-      "lean": 39.6
+      "mark": "mixed",
+      "lean": 40.7
      }
     ],
     "overall": "Mixed",
@@ -5195,33 +5559,33 @@
    }
   },
   "CRWD": {
-   "bull_small": 4971773.0,
+   "bull_small": 6385338.0,
    "bull_big": 2330613.0,
-   "bear_small": 3325344.0,
+   "bear_small": 5617252.0,
    "bear_big": 2971100.0,
-   "n": 165,
-   "n_bull_small": 88,
+   "n": 250,
+   "n_bull_small": 117,
    "n_bull_big": 6,
-   "n_bear_small": 63,
+   "n_bear_small": 119,
    "n_bear_big": 8,
-   "skipped_multileg": 4719882.0,
-   "skipped_itm": 2765124.0,
-   "bull": 7302386.0,
-   "bear": 6296444.0,
-   "lean": 53.7,
+   "skipped_multileg": 5346880.0,
+   "skipped_itm": 3020749.0,
+   "bull": 8715951.0,
+   "bear": 8588352.0,
+   "lean": 50.4,
    "big_lean": 44.0,
-   "recent_bull": 2208970.0,
-   "recent_bear": 258817.0,
-   "recent_lean": 89.5,
-   "early_lean": 45.8,
+   "recent_bull": 174500.0,
+   "recent_bear": 41000.0,
+   "recent_lean": 81.0,
+   "early_lean": 50.0,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 247.6,
-    "last": 248.1,
+    "last": 249.1,
     "low": 246.36,
     "high": 252.75,
-    "chg": 0.2
+    "chg": 0.61
    },
    "top": [
     {
@@ -5318,27 +5682,27 @@
    "repeat": "12/15/28 252.5P hit 2 times ($1.1M, buyers and sellers); 12/17/27 225P hit 2 times ($852K, all buyers)",
    "buckets": {
     "wk": {
-     "bull": 359215.0,
+     "bull": 461940.0,
      "bear": 285337.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 359215.0,
+     "bull_small": 461940.0,
      "bear_small": 285337.0,
-     "n_bull": 7,
+     "n_bull": 10,
      "n_bear": 8,
-     "lean": 55.7,
+     "lean": 61.8,
      "top": []
     },
     "2w": {
-     "bull": 105575.0,
-     "bear": 871806.0,
+     "bull": 306401.0,
+     "bear": 1127763.0,
      "bull_big": 0.0,
      "bear_big": 279585.0,
-     "bull_small": 105575.0,
-     "bear_small": 592221.0,
-     "n_bull": 3,
-     "n_bear": 9,
-     "lean": 10.8,
+     "bull_small": 306401.0,
+     "bear_small": 848178.0,
+     "n_bull": 7,
+     "n_bear": 15,
+     "lean": 21.4,
      "top": [
       {
        "time": "12:09",
@@ -5392,15 +5756,15 @@
      ]
     },
     "1m+": {
-     "bull": 6228492.0,
-     "bear": 4575965.0,
+     "bull": 7338506.0,
+     "bear": 6611916.0,
      "bull_big": 2330613.0,
      "bear_big": 2453015.0,
-     "bull_small": 3897879.0,
-     "bear_small": 2122950.0,
-     "n_bull": 73,
-     "n_bear": 46,
-     "lean": 57.6,
+     "bull_small": 5007893.0,
+     "bear_small": 4158901.0,
+     "n_bull": 95,
+     "n_bear": 96,
+     "lean": 52.6,
      "top": [
       {
        "time": "12:46",
@@ -5521,40 +5885,60 @@
      52.4
     ],
     [
-     "13:18",
+     "13:30",
+     53.6
+    ],
+    [
+     "13:45",
      53.7
+    ],
+    [
+     "14:00",
+     52.2
+    ],
+    [
+     "14:15",
+     50.5
+    ],
+    [
+     "14:30",
+     50.0
+    ],
+    [
+     "14:42",
+     50.4
     ]
    ],
    "speed": "up_bull",
    "speed_text": "Picking up bullish",
-   "recent_total": 2467787.0,
+   "recent_total": 215500.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 183.3,
-    "n_bull_big": 17.1,
-    "n_bear_small": 158.4,
-    "n_bear_big": 12.0,
-    "bull_small": 10686593.3,
-    "bull_big": 8214634.3,
-    "bear_small": 9041171.0,
-    "bear_big": 5220787.0,
-    "ratio_small": 1.07,
-    "ratio_big": 1.76
+    "n_bull_small": 214.7,
+    "n_bull_big": 19.1,
+    "n_bear_small": 199.7,
+    "n_bear_big": 17.0,
+    "bull_small": 12342144.1,
+    "bull_big": 8781320.4,
+    "bear_small": 11281864.7,
+    "bear_big": 8117737.6,
+    "ratio_small": 1.05,
+    "ratio_big": 1.71
    },
    "vs": {
-    "n_bull_small": 0.48,
-    "n_bull_big": 0.35,
-    "n_bear_small": 0.4,
-    "n_bear_big": 0.67
+    "n_bull_small": 0.54,
+    "n_bull_big": 0.31,
+    "n_bear_small": 0.6,
+    "n_bear_big": 0.47
    },
    "vs_read": {
     "code": "quiet",
-    "text": "Quieter than normal (0.5x)",
-    "x": 0.47,
-    "short": "Quieter than normal (0.5x)"
+    "text": "Quieter than normal (0.6x)",
+    "x": 0.59,
+    "short": "Quieter than normal (0.6x)"
    },
    "ready": {
     "dir": "bull",
@@ -5563,7 +5947,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "54% bullish",
+      "detail": "50% bullish",
       "miss": "no one-sided lean"
      },
      {
@@ -5577,14 +5961,14 @@
       "key": "accel",
       "label": "Accelerating",
       "ok": true,
-      "detail": "picking up bullish, last 15m 90% bull",
+      "detail": "picking up bullish, last 15m 81% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "94 bullish orders vs ~200 normal (0.5x)",
+      "detail": "123 bullish orders vs ~234 normal (0.5x)",
       "miss": "count not above normal"
      }
     ],
@@ -5622,7 +6006,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 53.7
+      "lean": 50.4
      }
     ],
     "overall": "Mixed",
@@ -5636,33 +6020,33 @@
    }
   },
   "NBIS": {
-   "bull_small": 3836688.0,
-   "bull_big": 4697030.0,
-   "bear_small": 2651038.0,
-   "bear_big": 3694738.0,
-   "n": 121,
-   "n_bull_small": 53,
-   "n_bull_big": 8,
-   "n_bear_small": 50,
-   "n_bear_big": 10,
-   "skipped_multileg": 12691904.0,
-   "skipped_itm": 7011109.0,
-   "bull": 8533718.0,
-   "bear": 6345776.0,
-   "lean": 57.4,
-   "big_lean": 56.0,
-   "recent_bull": 186870.0,
-   "recent_bear": 104295.0,
-   "recent_lean": 64.2,
-   "early_lean": 57.2,
+   "bull_small": 4832073.0,
+   "bull_big": 5438155.0,
+   "bear_small": 4290108.0,
+   "bear_big": 4486738.0,
+   "n": 175,
+   "n_bull_small": 75,
+   "n_bull_big": 9,
+   "n_bear_small": 79,
+   "n_bear_big": 12,
+   "skipped_multileg": 25068898.0,
+   "skipped_itm": 9220559.0,
+   "bull": 10270228.0,
+   "bear": 8776846.0,
+   "lean": 53.9,
+   "big_lean": 54.8,
+   "recent_bull": 139690.0,
+   "recent_bear": 299300.0,
+   "recent_lean": 31.8,
+   "early_lean": 54.4,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 92.19,
-    "last": 96.75,
+    "last": 97.59,
     "low": 92.19,
-    "high": 98.36,
-    "chg": 4.95
+    "high": 98.49,
+    "chg": 5.86
    },
    "top": [
     {
@@ -5681,6 +6065,24 @@
      "premium": 1354350,
      "spot": "97.06",
      "dte": 37,
+     "bucket": "1m+"
+    },
+    {
+     "time": "14:17",
+     "ts": "2:17",
+     "contract": "3/19/27 $80P",
+     "exp": "3/19/27",
+     "strike": "80",
+     "cp": "PUT",
+     "size": 543,
+     "price": "13.65",
+     "side": "Bid",
+     "sidecode": "B",
+     "sweep": false,
+     "dir": "bull",
+     "premium": 741125,
+     "spot": "95.75",
+     "dte": 100,
      "bucket": "1m+"
     },
     {
@@ -5736,38 +6138,20 @@
      "spot": "96.1362",
      "dte": 772,
      "bucket": "1m+"
-    },
-    {
-     "time": "12:20",
-     "ts": "12:20",
-     "contract": "1/19/29 $240C",
-     "exp": "1/19/29",
-     "strike": "240",
-     "cp": "CALL",
-     "size": 200,
-     "price": "26.60",
-     "side": "Bid",
-     "sidecode": "B",
-     "sweep": false,
-     "dir": "bear",
-     "premium": 532000,
-     "spot": "96.21",
-     "dte": 772,
-     "bucket": "1m+"
     }
    ],
    "repeat": "1/19/29 240C hit 6 times ($2.6M, buyers and sellers); 1/15/27 95C hit 3 times ($2.3M, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 760813.0,
-     "bear": 341716.0,
+     "bull": 889873.0,
+     "bear": 537166.0,
      "bull_big": 442080.0,
      "bear_big": 207270.0,
-     "bull_small": 318733.0,
-     "bear_small": 134446.0,
-     "n_bull": 7,
-     "n_bear": 4,
-     "lean": 69.0,
+     "bull_small": 447793.0,
+     "bear_small": 329896.0,
+     "n_bull": 11,
+     "n_bear": 10,
+     "lean": 62.4,
      "top": [
       {
        "time": "10:33",
@@ -5808,15 +6192,15 @@
      ]
     },
     "2w": {
-     "bull": 857545.0,
-     "bear": 498543.0,
+     "bull": 882545.0,
+     "bear": 833068.0,
      "bull_big": 0.0,
      "bear_big": 332748.0,
-     "bull_small": 857545.0,
-     "bear_small": 165795.0,
-     "n_bull": 11,
-     "n_bear": 5,
-     "lean": 63.2,
+     "bull_small": 882545.0,
+     "bear_small": 500320.0,
+     "n_bull": 12,
+     "n_bear": 8,
+     "lean": 51.4,
      "top": [
       {
        "time": "10:42",
@@ -5839,27 +6223,27 @@
      ]
     },
     "1m": {
-     "bull": 71000.0,
-     "bear": 291415.0,
+     "bull": 252445.0,
+     "bear": 506645.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 71000.0,
-     "bear_small": 291415.0,
-     "n_bull": 1,
-     "n_bear": 9,
-     "lean": 19.6,
+     "bull_small": 252445.0,
+     "bear_small": 506645.0,
+     "n_bull": 5,
+     "n_bear": 12,
+     "lean": 33.3,
      "top": []
     },
     "1m+": {
-     "bull": 6844360.0,
-     "bear": 5214102.0,
-     "bull_big": 4254950.0,
-     "bear_big": 3154720.0,
-     "bull_small": 2589410.0,
-     "bear_small": 2059382.0,
-     "n_bull": 42,
-     "n_bear": 42,
-     "lean": 56.8,
+     "bull": 8245365.0,
+     "bear": 6899967.0,
+     "bull_big": 4996075.0,
+     "bear_big": 3946720.0,
+     "bull_small": 3249290.0,
+     "bear_small": 2953247.0,
+     "n_bull": 56,
+     "n_bear": 61,
+     "lean": 54.4,
      "top": [
       {
        "time": "09:55",
@@ -5880,6 +6264,24 @@
        "bucket": "1m+"
       },
       {
+       "time": "14:17",
+       "ts": "2:17",
+       "contract": "3/19/27 $80P",
+       "exp": "3/19/27",
+       "strike": "80",
+       "cp": "PUT",
+       "size": 543,
+       "price": "13.65",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": false,
+       "dir": "bull",
+       "premium": 741125,
+       "spot": "95.75",
+       "dte": 100,
+       "bucket": "1m+"
+      },
+      {
        "time": "13:02",
        "ts": "1:02",
        "contract": "3/19/27 $80P",
@@ -5895,24 +6297,6 @@
        "premium": 731680,
        "spot": "95.86",
        "dte": 100,
-       "bucket": "1m+"
-      },
-      {
-       "time": "09:40",
-       "ts": "9:40",
-       "contract": "1/15/27 $95C",
-       "exp": "1/15/27",
-       "strike": "95",
-       "cp": "CALL",
-       "size": 411,
-       "price": "14.00",
-       "side": "Bid",
-       "sidecode": "B",
-       "sweep": false,
-       "dir": "bear",
-       "premium": 575400,
-       "spot": "95.57",
-       "dte": 37,
        "bucket": "1m+"
       }
      ]
@@ -5980,40 +6364,60 @@
      57.2
     ],
     [
-     "13:18",
-     57.4
+     "13:30",
+     57.2
+    ],
+    [
+     "13:45",
+     57.0
+    ],
+    [
+     "14:00",
+     56.2
+    ],
+    [
+     "14:15",
+     55.8
+    ],
+    [
+     "14:30",
+     54.4
+    ],
+    [
+     "14:42",
+     53.9
     ]
    ],
-   "speed": "steady",
-   "speed_text": "Steady",
-   "recent_total": 291165.0,
+   "speed": "up_bear",
+   "speed_text": "Picking up bearish",
+   "recent_total": 438990.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 134.3,
-    "n_bull_big": 9.3,
-    "n_bear_small": 120.4,
-    "n_bear_big": 7.6,
-    "bull_small": 7275323.9,
-    "bull_big": 3877435.3,
-    "bear_small": 6766669.4,
-    "bear_big": 2325982.0,
-    "ratio_small": 1.11,
-    "ratio_big": 1.5
+    "n_bull_small": 159.0,
+    "n_bull_big": 11.0,
+    "n_bear_small": 139.9,
+    "n_bear_big": 9.0,
+    "bull_small": 8630765.3,
+    "bull_big": 4740669.6,
+    "bear_small": 7763836.1,
+    "bear_big": 2918238.4,
+    "ratio_small": 1.14,
+    "ratio_big": 1.48
    },
    "vs": {
-    "n_bull_small": 0.39,
-    "n_bull_big": 0.86,
-    "n_bear_small": 0.42,
-    "n_bear_big": 1.32
+    "n_bull_small": 0.47,
+    "n_bull_big": 0.82,
+    "n_bear_small": 0.56,
+    "n_bear_big": 1.33
    },
    "vs_read": {
     "code": "quiet",
-    "text": "Quieter than normal (0.5x)",
-    "x": 0.47,
-    "short": "Quieter than normal (0.5x)"
+    "text": "Quieter than normal (0.6x)",
+    "x": 0.61,
+    "short": "Quieter than normal (0.6x)"
    },
    "ready": {
     "dir": "bull",
@@ -6022,34 +6426,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "57% bullish",
+      "detail": "54% bullish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bullish side",
       "ok": true,
-      "detail": "$4.7M vs $3.7M other side (needs $1M+ and more)",
+      "detail": "$5.4M vs $4.5M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": true,
-      "detail": "steady, last 15m 64% bull",
+      "ok": false,
+      "detail": "picking up bearish, last 15m 32% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "61 bullish orders vs ~144 normal (0.4x)",
+      "detail": "84 bullish orders vs ~170 normal (0.5x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, count not above normal",
-    "short": "Thin: no one-sided lean, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, not accelerating, count not above normal",
+    "short": "Thin: no one-sided lean, not accelerating, count not above normal"
    },
    "read5": {
     "days": [
@@ -6081,7 +6485,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 57.4
+      "lean": 53.9
      }
     ],
     "overall": "Mixed",
@@ -6095,35 +6499,53 @@
    }
   },
   "PLTR": {
-   "bull_small": 4958371.0,
-   "bull_big": 1595172.0,
-   "bear_small": 3075862.0,
-   "bear_big": 2554761.0,
-   "n": 158,
-   "n_bull_small": 87,
-   "n_bull_big": 4,
-   "n_bear_small": 60,
-   "n_bear_big": 7,
-   "skipped_multileg": 40598382.0,
-   "skipped_itm": 14740597.0,
-   "bull": 6553543.0,
-   "bear": 5630623.0,
-   "lean": 53.8,
-   "big_lean": 38.4,
-   "recent_bull": 30160.0,
-   "recent_bear": 380403.0,
-   "recent_lean": 7.3,
-   "early_lean": 55.4,
+   "bull_small": 7278034.0,
+   "bull_big": 2502367.0,
+   "bear_small": 4697559.0,
+   "bear_big": 2759576.0,
+   "n": 238,
+   "n_bull_small": 133,
+   "n_bull_big": 6,
+   "n_bear_small": 91,
+   "n_bear_big": 8,
+   "skipped_multileg": 43671485.0,
+   "skipped_itm": 19213322.0,
+   "bull": 9780401.0,
+   "bear": 7457135.0,
+   "lean": 56.7,
+   "big_lean": 47.6,
+   "recent_bull": 1406806.0,
+   "recent_bear": 313640.0,
+   "recent_lean": 81.8,
+   "early_lean": 54.0,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 183.22,
-    "last": 186.81,
+    "last": 189.33,
     "low": 182.06,
-    "high": 188.77,
-    "chg": 1.95
+    "high": 189.33,
+    "chg": 3.33
    },
    "top": [
+    {
+     "time": "14:39",
+     "ts": "2:39",
+     "contract": "1/15/27 $175C",
+     "exp": "1/15/27",
+     "strike": "175",
+     "cp": "CALL",
+     "size": 300,
+     "price": "21.50",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bull",
+     "premium": 645000,
+     "spot": "189.2",
+     "dte": 37,
+     "bucket": "1m+"
+    },
     {
      "time": "11:32",
      "ts": "11:32",
@@ -6195,38 +6617,20 @@
      "spot": "187.21",
      "dte": 9,
      "bucket": "2w"
-    },
-    {
-     "time": "10:07",
-     "ts": "10:07",
-     "contract": "9/17/27 $260C",
-     "exp": "9/17/27",
-     "strike": "260",
-     "cp": "CALL",
-     "size": 247,
-     "price": "16.76",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bull",
-     "premium": 413972,
-     "spot": "188.05",
-     "dte": 282,
-     "bucket": "1m+"
     }
    ],
    "repeat": null,
    "buckets": {
     "wk": {
-     "bull": 381889.0,
-     "bear": 1193804.0,
+     "bull": 441889.0,
+     "bear": 1342851.0,
      "bull_big": 0.0,
      "bear_big": 897141.0,
-     "bull_small": 381889.0,
-     "bear_small": 296663.0,
-     "n_bull": 9,
-     "n_bear": 8,
-     "lean": 24.2,
+     "bull_small": 441889.0,
+     "bear_small": 445710.0,
+     "n_bull": 10,
+     "n_bear": 11,
+     "lean": 24.8,
      "top": [
       {
        "time": "11:32",
@@ -6267,15 +6671,15 @@
      ]
     },
     "2w": {
-     "bull": 883896.0,
-     "bear": 414130.0,
+     "bull": 1076905.0,
+     "bear": 473930.0,
      "bull_big": 474095.0,
      "bear_big": 216305.0,
-     "bull_small": 409801.0,
-     "bear_small": 197825.0,
-     "n_bull": 9,
-     "n_bear": 5,
-     "lean": 68.1,
+     "bull_small": 602810.0,
+     "bear_small": 257625.0,
+     "n_bull": 12,
+     "n_bear": 6,
+     "lean": 69.4,
      "top": [
       {
        "time": "09:52",
@@ -6316,28 +6720,46 @@
      ]
     },
     "1m": {
-     "bull": 723163.0,
-     "bear": 448572.0,
+     "bull": 853957.0,
+     "bear": 485092.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 723163.0,
-     "bear_small": 448572.0,
-     "n_bull": 11,
-     "n_bear": 5,
-     "lean": 61.7,
+     "bull_small": 853957.0,
+     "bear_small": 485092.0,
+     "n_bull": 15,
+     "n_bear": 6,
+     "lean": 63.8,
      "top": []
     },
     "1m+": {
-     "bull": 4564595.0,
-     "bear": 3574117.0,
-     "bull_big": 1121077.0,
-     "bear_big": 1441315.0,
-     "bull_small": 3443518.0,
-     "bear_small": 2132802.0,
-     "n_bull": 62,
-     "n_bear": 49,
-     "lean": 56.1,
+     "bull": 7407650.0,
+     "bear": 5155262.0,
+     "bull_big": 2028272.0,
+     "bear_big": 1646130.0,
+     "bull_small": 5379378.0,
+     "bear_small": 3509132.0,
+     "n_bull": 102,
+     "n_bear": 76,
+     "lean": 59.0,
      "top": [
+      {
+       "time": "14:39",
+       "ts": "2:39",
+       "contract": "1/15/27 $175C",
+       "exp": "1/15/27",
+       "strike": "175",
+       "cp": "CALL",
+       "size": 300,
+       "price": "21.50",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bull",
+       "premium": 645000,
+       "spot": "189.2",
+       "dte": 37,
+       "bucket": "1m+"
+      },
       {
        "time": "10:18",
        "ts": "10:18",
@@ -6372,24 +6794,6 @@
        "premium": 506105,
        "spot": "187.5151",
        "dte": 100,
-       "bucket": "1m+"
-      },
-      {
-       "time": "10:07",
-       "ts": "10:07",
-       "contract": "9/17/27 $260C",
-       "exp": "9/17/27",
-       "strike": "260",
-       "cp": "CALL",
-       "size": 247,
-       "price": "16.76",
-       "side": "Ask",
-       "sidecode": "A",
-       "sweep": false,
-       "dir": "bull",
-       "premium": 413972,
-       "spot": "188.05",
-       "dte": 282,
        "bucket": "1m+"
       }
      ]
@@ -6457,40 +6861,60 @@
      53.8
     ],
     [
-     "13:18",
+     "13:30",
+     53.9
+    ],
+    [
+     "13:45",
+     52.8
+    ],
+    [
+     "14:00",
+     53.1
+    ],
+    [
+     "14:15",
      53.8
+    ],
+    [
+     "14:30",
+     54.1
+    ],
+    [
+     "14:42",
+     56.7
     ]
    ],
-   "speed": "flip_bear",
-   "speed_text": "Flipping bearish",
-   "recent_total": 410563.0,
+   "speed": "up_bull",
+   "speed_text": "Picking up bullish",
+   "recent_total": 1720446.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 106.3,
-    "n_bull_big": 7.9,
-    "n_bear_small": 88.1,
-    "n_bear_big": 4.6,
-    "bull_small": 5897459.4,
-    "bull_big": 3179626.1,
-    "bear_small": 5019896.9,
-    "bear_big": 2173832.0,
-    "ratio_small": 1.32,
-    "ratio_big": 2.09
+    "n_bull_small": 123.6,
+    "n_bull_big": 8.6,
+    "n_bear_small": 107.6,
+    "n_bear_big": 6.4,
+    "bull_small": 6905558.0,
+    "bull_big": 3389367.4,
+    "bear_small": 6044865.3,
+    "bear_big": 2976486.4,
+    "ratio_small": 1.23,
+    "ratio_big": 1.52
    },
    "vs": {
-    "n_bull_small": 0.82,
-    "n_bull_big": 0.51,
-    "n_bear_small": 0.68,
-    "n_bear_big": 1.52
+    "n_bull_small": 1.08,
+    "n_bull_big": 0.7,
+    "n_bear_small": 0.85,
+    "n_bear_big": 1.25
    },
    "vs_read": {
-    "code": "normal",
-    "text": "About normal (bulls 0.8x, bears 0.7x)",
-    "x": 0.8,
-    "short": "About normal"
+    "code": "lean_bull",
+    "text": "Bullish tilt vs normal: bulls 1.1x, bears 0.9x",
+    "x": 1.05,
+    "short": "Bullish tilt vs normal"
    },
    "ready": {
     "dir": "bull",
@@ -6499,34 +6923,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "54% bullish",
+      "detail": "57% bullish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bullish side",
       "ok": false,
-      "detail": "$1.6M vs $2.6M other side (needs $1M+ and more)",
+      "detail": "$2.5M vs $2.8M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": false,
-      "detail": "flipping bearish, last 15m 7% bull",
+      "ok": true,
+      "detail": "picking up bullish, last 15m 82% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "91 bullish orders vs ~114 normal (0.8x)",
+      "detail": "139 bullish orders vs ~132 normal (1.1x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, other side has more $200K+ money, not accelerating, count not above normal",
-    "short": "Thin: no one-sided lean, other side has more $200K+ money, not accelerating, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, other side has more $200K+ money, count not above normal",
+    "short": "Thin: no one-sided lean, other side has more $200K+ money, count not above normal"
    },
    "read5": {
     "days": [
@@ -6558,7 +6982,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 53.8
+      "lean": 56.7
      }
     ],
     "overall": "Mixed",
@@ -6572,33 +6996,33 @@
    }
   },
   "SHOP": {
-   "bull_small": 646733.0,
+   "bull_small": 689733.0,
    "bull_big": 1296500.0,
-   "bear_small": 685168.0,
+   "bear_small": 794212.0,
    "bear_big": 0.0,
-   "n": 27,
-   "n_bull_small": 13,
+   "n": 29,
+   "n_bull_small": 14,
    "n_bull_big": 2,
-   "n_bear_small": 12,
+   "n_bear_small": 13,
    "n_bear_big": 0,
-   "skipped_multileg": 5484045.0,
-   "skipped_itm": 33950.0,
-   "bull": 1943233.0,
-   "bear": 685168.0,
-   "lean": 73.9,
+   "skipped_multileg": 6604709.0,
+   "skipped_itm": 327030.0,
+   "bull": 1986233.0,
+   "bear": 794212.0,
+   "lean": 71.4,
    "big_lean": 100.0,
    "recent_bull": 0.0,
    "recent_bear": 0.0,
    "recent_lean": null,
-   "early_lean": 73.9,
+   "early_lean": 71.4,
    "call": "Big money leaning bullish",
    "call_dir": "bull",
    "px": {
     "first": 151.03,
-    "last": 154.71,
+    "last": 153.21,
     "low": 151.03,
     "high": 156.93,
-    "chg": 2.44
+    "chg": 1.44
    },
    "top": [
     {
@@ -6677,15 +7101,15 @@
      "top": []
     },
     "1m+": {
-     "bull": 1525325.0,
-     "bear": 268056.0,
+     "bull": 1568325.0,
+     "bear": 377100.0,
      "bull_big": 1296500.0,
      "bear_big": 0.0,
-     "bull_small": 228825.0,
-     "bear_small": 268056.0,
-     "n_bull": 7,
-     "n_bear": 6,
-     "lean": 85.1,
+     "bull_small": 271825.0,
+     "bear_small": 377100.0,
+     "n_bull": 8,
+     "n_bear": 7,
+     "lean": 80.6,
      "top": [
       {
        "time": "10:19",
@@ -6776,39 +7200,59 @@
      73.9
     ],
     [
-     "13:18",
-     73.9
+     "13:30",
+     71.0
+    ],
+    [
+     "13:45",
+     71.0
+    ],
+    [
+     "14:00",
+     71.0
+    ],
+    [
+     "14:15",
+     71.4
+    ],
+    [
+     "14:30",
+     71.4
+    ],
+    [
+     "14:42",
+     71.4
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
    "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 10.7,
-    "n_bull_big": 0.4,
-    "n_bear_small": 7.9,
-    "n_bear_big": 0.4,
-    "bull_small": 480068.0,
-    "bull_big": 203266.1,
-    "bear_small": 358654.4,
-    "bear_big": 120339.1,
-    "ratio_small": 3.28,
-    "ratio_big": 0.67
+    "n_bull_small": 12.0,
+    "n_bull_big": 0.7,
+    "n_bear_small": 9.4,
+    "n_bear_big": 0.6,
+    "bull_small": 524484.4,
+    "bull_big": 272531.9,
+    "bear_small": 413448.6,
+    "bear_big": 150097.1,
+    "ratio_small": 1.75,
+    "ratio_big": 0.75
    },
    "vs": {
-    "n_bull_small": 1.21,
-    "n_bull_big": 5.0,
-    "n_bear_small": 1.52,
+    "n_bull_small": 1.17,
+    "n_bull_big": 2.86,
+    "n_bear_small": 1.38,
     "n_bear_big": 0.0
    },
    "vs_read": {
     "code": "normal",
-    "text": "About normal (bulls 1.4x, bears 1.4x)",
-    "x": 1.45,
+    "text": "About normal (bulls 1.3x, bears 1.3x)",
+    "x": 1.3,
     "short": "About normal"
    },
    "ready": {
@@ -6818,7 +7262,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": true,
-      "detail": "74% bullish",
+      "detail": "71% bullish",
       "miss": "no one-sided lean"
      },
      {
@@ -6839,7 +7283,7 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "15 bullish orders vs ~11 normal (1.4x)",
+      "detail": "16 bullish orders vs ~13 normal (1.3x)",
       "miss": "count not above normal"
      }
     ],
@@ -6877,7 +7321,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "bull",
-      "lean": 73.9
+      "lean": 71.4
      }
     ],
     "overall": "Bullish",
@@ -6891,35 +7335,54 @@
    }
   },
   "BRK.B": {
-   "bull_small": 765315.0,
+   "bull_small": 835355.0,
    "bull_big": 0.0,
-   "bear_small": 842408.0,
-   "bear_big": 0.0,
-   "n": 30,
-   "n_bull_small": 12,
+   "bear_small": 1038221.0,
+   "bear_big": 405000.0,
+   "n": 36,
+   "n_bull_small": 13,
    "n_bull_big": 0,
-   "n_bear_small": 18,
-   "n_bear_big": 0,
-   "skipped_multileg": 6010843.0,
+   "n_bear_small": 22,
+   "n_bear_big": 1,
+   "skipped_multileg": 6492425.0,
    "skipped_itm": 757645.0,
-   "bull": 765315.0,
-   "bear": 842408.0,
-   "lean": 47.6,
-   "big_lean": null,
-   "recent_bull": 80600.0,
-   "recent_bear": 87300.0,
-   "recent_lean": 48.0,
-   "early_lean": 47.6,
+   "bull": 835355.0,
+   "bear": 1443221.0,
+   "lean": 36.7,
+   "big_lean": 0.0,
+   "recent_bull": 0.0,
+   "recent_bear": 104763.0,
+   "recent_lean": 0.0,
+   "early_lean": 38.4,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 574.82,
-    "last": 571.49,
-    "low": 571.49,
+    "last": 568.96,
+    "low": 568.42,
     "high": 576.98,
-    "chg": -0.58
+    "chg": -1.02
    },
-   "top": [],
+   "top": [
+    {
+     "time": "14:00",
+     "ts": "2:00",
+     "contract": "3/19/27 $565P",
+     "exp": "3/19/27",
+     "strike": "565",
+     "cp": "PUT",
+     "size": 250,
+     "price": "16.20",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 405000,
+     "spot": "570.68",
+     "dte": 100,
+     "bucket": "1m+"
+    }
+   ],
    "repeat": null,
    "buckets": {
     "wk": {
@@ -6935,15 +7398,15 @@
      "top": []
     },
     "2w": {
-     "bull": 0.0,
+     "bull": 70040.0,
      "bear": 0.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 0.0,
+     "bull_small": 70040.0,
      "bear_small": 0.0,
-     "n_bull": 0,
+     "n_bull": 1,
      "n_bear": 0,
-     "lean": null,
+     "lean": 100.0,
      "top": []
     },
     "1m": {
@@ -6960,15 +7423,34 @@
     },
     "1m+": {
      "bull": 765315.0,
-     "bear": 842408.0,
+     "bear": 1443221.0,
      "bull_big": 0.0,
-     "bear_big": 0.0,
+     "bear_big": 405000.0,
      "bull_small": 765315.0,
-     "bear_small": 842408.0,
+     "bear_small": 1038221.0,
      "n_bull": 12,
-     "n_bear": 18,
-     "lean": 47.6,
-     "top": []
+     "n_bear": 23,
+     "lean": 34.7,
+     "top": [
+      {
+       "time": "14:00",
+       "ts": "2:00",
+       "contract": "3/19/27 $565P",
+       "exp": "3/19/27",
+       "strike": "565",
+       "cp": "PUT",
+       "size": 250,
+       "price": "16.20",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 405000,
+       "spot": "570.68",
+       "dte": 100,
+       "bucket": "1m+"
+      }
+     ]
     }
    },
    "series": [
@@ -7025,39 +7507,59 @@
      44.8
     ],
     [
-     "13:18",
+     "13:30",
      47.6
+    ],
+    [
+     "13:45",
+     46.6
+    ],
+    [
+     "14:00",
+     46.6
+    ],
+    [
+     "14:15",
+     36.9
+    ],
+    [
+     "14:30",
+     36.7
+    ],
+    [
+     "14:42",
+     36.7
     ]
    ],
-   "speed": "steady",
-   "speed_text": "Steady",
-   "recent_total": 167900.0,
+   "speed": "up_bear",
+   "speed_text": "Picking up bearish",
+   "recent_total": 104763.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 15.0,
-    "n_bull_big": 1.0,
-    "n_bear_small": 16.6,
+    "n_bull_small": 21.9,
+    "n_bull_big": 1.7,
+    "n_bear_small": 19.4,
     "n_bear_big": 1.1,
-    "bull_small": 766702.9,
-    "bull_big": 277506.6,
-    "bear_small": 886816.1,
+    "bull_small": 1040549.9,
+    "bull_big": 560570.6,
+    "bear_small": 1042062.1,
     "bear_big": 461670.1,
-    "ratio_small": 0.92,
-    "ratio_big": 0.72
+    "ratio_small": 1.2,
+    "ratio_big": 1.44
    },
    "vs": {
-    "n_bull_small": 0.8,
+    "n_bull_small": 0.59,
     "n_bull_big": 0.0,
-    "n_bear_small": 1.08,
-    "n_bear_big": 0.0
+    "n_bear_small": 1.13,
+    "n_bear_big": 0.91
    },
    "vs_read": {
     "code": "lean_bear",
-    "text": "Bearish tilt vs normal: bears 1.0x, bulls 0.8x",
-    "x": 1.02,
+    "text": "Bearish tilt vs normal: bears 1.1x, bulls 0.6x",
+    "x": 1.12,
     "short": "Bearish tilt vs normal"
    },
    "ready": {
@@ -7067,34 +7569,34 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "52% bearish",
+      "detail": "63% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": false,
-      "detail": "$0.0M vs $0.0M other side (needs $1M+ and more)",
-      "miss": "no $200K+ money"
+      "detail": "$0.4M vs $0.0M other side (needs $1M+ and more)",
+      "miss": "under $1M of $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
-      "ok": false,
-      "detail": "steady, last 15m 48% bull",
+      "ok": true,
+      "detail": "picking up bearish, last 15m 0% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "18 bearish orders vs ~18 normal (1.0x)",
+      "detail": "23 bearish orders vs ~20 normal (1.1x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no one-sided lean, no $200K+ money, not accelerating, count not above normal",
-    "short": "Thin: no one-sided lean, no $200K+ money, not accelerating, count not above normal"
+    "verdict": "Thin \u2014 missing: no one-sided lean, under $1M of $200K+ money, count not above normal",
+    "short": "Thin: no one-sided lean, under $1M of $200K+ money, count not above normal"
    },
    "read5": {
     "days": [
@@ -7125,8 +7627,8 @@
      {
       "date": "2026-12-09",
       "wd": "Wed",
-      "mark": "mixed",
-      "lean": 47.6
+      "mark": "bear",
+      "lean": 36.7
      }
     ],
     "overall": "Mixed",
@@ -7140,33 +7642,33 @@
    }
   },
   "KO": {
-   "bull_small": 255100.0,
+   "bull_small": 285483.0,
    "bull_big": 0.0,
-   "bear_small": 872907.0,
+   "bear_small": 901907.0,
    "bear_big": 272200.0,
-   "n": 17,
-   "n_bull_small": 4,
+   "n": 19,
+   "n_bull_small": 5,
    "n_bull_big": 0,
-   "n_bear_small": 12,
+   "n_bear_small": 13,
    "n_bear_big": 1,
    "skipped_multileg": 487900.0,
    "skipped_itm": 25920.0,
-   "bull": 255100.0,
-   "bear": 1145107.0,
-   "lean": 18.2,
+   "bull": 285483.0,
+   "bear": 1174107.0,
+   "lean": 19.6,
    "big_lean": 0.0,
    "recent_bull": 0.0,
    "recent_bear": 0.0,
    "recent_lean": null,
-   "early_lean": 18.2,
+   "early_lean": 19.6,
    "call": "Big money leaning bearish",
    "call_dir": "bear",
    "px": {
     "first": 96.75,
-    "last": 95.61,
-    "low": 95.58,
+    "last": 95.43,
+    "low": 95.39,
     "high": 96.75,
-    "chg": -1.17
+    "chg": -1.36
    },
    "top": [
     {
@@ -7191,15 +7693,15 @@
    "repeat": null,
    "buckets": {
     "wk": {
-     "bull": 0.0,
+     "bull": 30383.0,
      "bear": 0.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 0.0,
+     "bull_small": 30383.0,
      "bear_small": 0.0,
-     "n_bull": 0,
+     "n_bull": 1,
      "n_bear": 0,
-     "lean": null,
+     "lean": 100.0,
      "top": []
     },
     "2w": {
@@ -7216,14 +7718,14 @@
     },
     "1m": {
      "bull": 0.0,
-     "bear": 0.0,
+     "bear": 29000.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
      "bull_small": 0.0,
-     "bear_small": 0.0,
+     "bear_small": 29000.0,
      "n_bull": 0,
-     "n_bear": 0,
-     "lean": null,
+     "n_bear": 1,
+     "lean": 0.0,
      "top": []
     },
     "1m+": {
@@ -7320,40 +7822,60 @@
      18.2
     ],
     [
-     "13:18",
+     "13:30",
      18.2
+    ],
+    [
+     "13:45",
+     17.8
+    ],
+    [
+     "14:00",
+     19.6
+    ],
+    [
+     "14:15",
+     19.6
+    ],
+    [
+     "14:30",
+     19.6
+    ],
+    [
+     "14:42",
+     19.6
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
    "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 5.6,
+    "n_bull_small": 6.2,
     "n_bull_big": 0.2,
-    "n_bear_small": 2.8,
+    "n_bear_small": 4.2,
     "n_bear_big": 0.4,
-    "bull_small": 320771.0,
+    "bull_small": 349201.0,
     "bull_big": 58906.4,
-    "bear_small": 132739.0,
+    "bear_small": 190452.8,
     "bear_big": 104683.8,
-    "ratio_small": 1.83,
+    "ratio_small": 2.1,
     "ratio_big": 0.0
    },
    "vs": {
-    "n_bull_small": 0.71,
+    "n_bull_small": 0.81,
     "n_bull_big": 0.0,
-    "n_bear_small": 4.29,
+    "n_bear_small": 3.1,
     "n_bear_big": 2.5
    },
    "vs_read": {
     "code": "unusual_bear",
-    "text": "Unusually bearish: 4.1x normal bearish orders",
-    "x": 4.06,
-    "short": "Bearish orders 4.1x normal"
+    "text": "Unusually bearish: 3.0x normal bearish orders",
+    "x": 3.04,
+    "short": "Bearish orders 3.0x normal"
    },
    "ready": {
     "dir": "bear",
@@ -7362,7 +7884,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": true,
-      "detail": "82% bearish",
+      "detail": "80% bearish",
       "miss": "no one-sided lean"
      },
      {
@@ -7383,7 +7905,7 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "13 bearish orders vs ~3 normal (4.1x)",
+      "detail": "14 bearish orders vs ~5 normal (3.0x)",
       "miss": "count not above normal"
      }
     ],
@@ -7421,7 +7943,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "bear",
-      "lean": 18.2
+      "lean": 19.6
      }
     ],
     "overall": "Mixed",
@@ -7444,24 +7966,24 @@
    "n_bull_big": 0,
    "n_bear_small": 1,
    "n_bear_big": 0,
-   "skipped_multileg": 158553.0,
+   "skipped_multileg": 238425.0,
    "skipped_itm": 0.0,
    "bull": 27825.0,
    "bear": 61425.0,
    "lean": 31.2,
    "big_lean": null,
    "recent_bull": 0.0,
-   "recent_bear": 61425.0,
-   "recent_lean": 0.0,
-   "early_lean": 100.0,
+   "recent_bear": 0.0,
+   "recent_lean": null,
+   "early_lean": 31.2,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 136.67,
-    "last": 135.42,
-    "low": 135.42,
+    "last": 134.84,
+    "low": 134.84,
     "high": 136.67,
-    "chg": -0.91
+    "chg": -1.34
    },
    "top": [],
    "repeat": null,
@@ -7565,40 +8087,60 @@
      100.0
     ],
     [
-     "13:18",
+     "13:30",
+     31.2
+    ],
+    [
+     "13:45",
+     31.2
+    ],
+    [
+     "14:00",
+     31.2
+    ],
+    [
+     "14:15",
+     31.2
+    ],
+    [
+     "14:30",
+     31.2
+    ],
+    [
+     "14:42",
      31.2
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
-   "recent_total": 61425.0,
+   "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 2.0,
+    "n_bull_small": 2.8,
     "n_bull_big": 0.0,
-    "n_bear_small": 2.6,
+    "n_bear_small": 3.0,
     "n_bear_big": 0.0,
-    "bull_small": 111502.8,
+    "bull_small": 140944.4,
     "bull_big": 0.0,
-    "bear_small": 122362.6,
+    "bear_small": 133835.6,
     "bear_big": 0.0,
-    "ratio_small": 1.1,
+    "ratio_small": 0.85,
     "ratio_big": null
    },
    "vs": {
-    "n_bull_small": 0.5,
+    "n_bull_small": 0.36,
     "n_bull_big": null,
-    "n_bear_small": 0.38,
+    "n_bear_small": 0.33,
     "n_bear_big": null
    },
    "vs_read": {
     "code": "quiet",
-    "text": "Quieter than normal (0.5x)",
-    "x": 0.5,
-    "short": "Quieter than normal (0.5x)"
+    "text": "Quieter than normal (0.4x)",
+    "x": 0.36,
+    "short": "Quieter than normal (0.4x)"
    },
    "ready": {
     "dir": "bear",
@@ -7628,7 +8170,7 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "1 bearish orders vs ~3 normal (0.4x)",
+      "detail": "1 bearish orders vs ~3 normal (0.3x)",
       "miss": "count not above normal"
      }
     ],
@@ -7680,33 +8222,33 @@
    }
   },
   "WMT": {
-   "bull_small": 1689577.0,
+   "bull_small": 1841327.0,
    "bull_big": 1143750.0,
-   "bear_small": 935708.0,
+   "bear_small": 1063652.0,
    "bear_big": 676000.0,
-   "n": 54,
-   "n_bull_small": 33,
+   "n": 58,
+   "n_bull_small": 35,
    "n_bull_big": 2,
-   "n_bear_small": 18,
+   "n_bear_small": 20,
    "n_bear_big": 1,
-   "skipped_multileg": 20503594.0,
-   "skipped_itm": 59916079.0,
-   "bull": 2833327.0,
-   "bear": 1611708.0,
-   "lean": 63.7,
+   "skipped_multileg": 20636994.0,
+   "skipped_itm": 59944779.0,
+   "bull": 2985077.0,
+   "bear": 1739652.0,
+   "lean": 63.2,
    "big_lean": 62.9,
-   "recent_bull": 108870.0,
-   "recent_bear": 251091.0,
-   "recent_lean": 30.2,
-   "early_lean": 66.7,
+   "recent_bull": 0.0,
+   "recent_bear": 30000.0,
+   "recent_lean": 0.0,
+   "early_lean": 63.6,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 126.16,
-    "last": 125.15,
-    "low": 124.57,
+    "last": 124.83,
+    "low": 124.33,
     "high": 126.24,
-    "chg": -0.8
+    "chg": -1.05
    },
    "top": [
     {
@@ -7767,27 +8309,27 @@
    "repeat": null,
    "buckets": {
     "wk": {
-     "bull": 49420.0,
-     "bear": 25893.0,
+     "bull": 166570.0,
+     "bear": 123837.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 49420.0,
-     "bear_small": 25893.0,
-     "n_bull": 1,
-     "n_bear": 1,
-     "lean": 65.6,
+     "bull_small": 166570.0,
+     "bear_small": 123837.0,
+     "n_bull": 2,
+     "n_bear": 2,
+     "lean": 57.4,
      "top": []
     },
     "2w": {
-     "bull": 1231875.0,
+     "bull": 1266475.0,
      "bear": 308897.0,
      "bull_big": 650000.0,
      "bear_big": 0.0,
-     "bull_small": 581875.0,
+     "bull_small": 616475.0,
      "bear_small": 308897.0,
-     "n_bull": 13,
+     "n_bull": 14,
      "n_bear": 5,
-     "lean": 80.0,
+     "lean": 80.4,
      "top": [
       {
        "time": "11:34",
@@ -7823,14 +8365,14 @@
     },
     "1m+": {
      "bull": 1523367.0,
-     "bear": 1249918.0,
+     "bear": 1279918.0,
      "bull_big": 493750.0,
      "bear_big": 676000.0,
      "bull_small": 1029617.0,
-     "bear_small": 573918.0,
+     "bear_small": 603918.0,
      "n_bull": 20,
-     "n_bear": 12,
-     "lean": 54.9,
+     "n_bear": 13,
+     "lean": 54.3,
      "top": [
       {
        "time": "11:34",
@@ -7929,39 +8471,59 @@
      62.8
     ],
     [
-     "13:18",
+     "13:30",
      63.7
+    ],
+    [
+     "13:45",
+     62.4
+    ],
+    [
+     "14:00",
+     62.4
+    ],
+    [
+     "14:15",
+     62.4
+    ],
+    [
+     "14:30",
+     63.6
+    ],
+    [
+     "14:42",
+     63.2
     ]
    ],
-   "speed": "flip_bear",
-   "speed_text": "Flipping bearish",
-   "recent_total": 359961.0,
+   "speed": "quiet",
+   "speed_text": "Quiet last 15m",
+   "recent_total": 30000.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 7,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 28.9,
-    "n_bull_big": 1.6,
-    "n_bear_small": 22.1,
-    "n_bear_big": 2.3,
-    "bull_small": 1852595.6,
-    "bull_big": 654366.4,
-    "bear_small": 1246701.1,
-    "bear_big": 651867.9,
-    "ratio_small": 1.62,
-    "ratio_big": 0.25
+    "n_bull_small": 33.4,
+    "n_bull_big": 2.1,
+    "n_bear_small": 25.1,
+    "n_bear_big": 2.6,
+    "bull_small": 2118067.3,
+    "bull_big": 800416.3,
+    "bear_small": 1425887.1,
+    "bear_big": 723115.0,
+    "ratio_small": 1.56,
+    "ratio_big": 0.47
    },
    "vs": {
-    "n_bull_small": 1.14,
-    "n_bull_big": 1.25,
-    "n_bear_small": 0.81,
-    "n_bear_big": 0.43
+    "n_bull_small": 1.05,
+    "n_bull_big": 0.95,
+    "n_bear_small": 0.8,
+    "n_bear_big": 0.38
    },
    "vs_read": {
     "code": "lean_bull",
-    "text": "Bullish tilt vs normal: bulls 1.1x, bears 0.8x",
-    "x": 1.15,
+    "text": "Bullish tilt vs normal: bulls 1.0x, bears 0.8x",
+    "x": 1.04,
     "short": "Bullish tilt vs normal"
    },
    "ready": {
@@ -7971,7 +8533,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "64% bullish",
+      "detail": "63% bullish",
       "miss": "no one-sided lean"
      },
      {
@@ -7985,14 +8547,14 @@
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "flipping bearish, last 15m 30% bull",
+      "detail": "quiet last 15 min",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "35 bullish orders vs ~30 normal (1.1x)",
+      "detail": "37 bullish orders vs ~36 normal (1.0x)",
       "miss": "count not above normal"
      }
     ],
@@ -8030,7 +8592,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "bull",
-      "lean": 63.7
+      "lean": 63.2
      }
     ],
     "overall": "Mixed",
@@ -8044,33 +8606,33 @@
    }
   },
   "JPM": {
-   "bull_small": 884356.0,
+   "bull_small": 1302661.0,
    "bull_big": 971955.0,
-   "bear_small": 1096327.0,
-   "bear_big": 1019505.0,
-   "n": 41,
-   "n_bull_small": 16,
+   "bear_small": 1461122.0,
+   "bear_big": 1431005.0,
+   "n": 60,
+   "n_bull_small": 25,
    "n_bull_big": 3,
-   "n_bear_small": 19,
-   "n_bear_big": 3,
-   "skipped_multileg": 3955157.0,
+   "n_bear_small": 27,
+   "n_bear_big": 5,
+   "skipped_multileg": 4763846.0,
    "skipped_itm": 94585.0,
-   "bull": 1856311.0,
-   "bear": 2115832.0,
-   "lean": 46.7,
-   "big_lean": 48.8,
-   "recent_bull": 0.0,
-   "recent_bear": 38340.0,
-   "recent_lean": 0.0,
-   "early_lean": 47.2,
+   "bull": 2274616.0,
+   "bear": 2892127.0,
+   "lean": 44.0,
+   "big_lean": 40.4,
+   "recent_bull": 123055.0,
+   "recent_bear": 76570.0,
+   "recent_lean": 61.6,
+   "early_lean": 43.3,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 311.05,
-    "last": 312.92,
-    "low": 310.05,
+    "last": 310.73,
+    "low": 308.65,
     "high": 314.55,
-    "chg": 0.6
+    "chg": -0.1
    },
    "top": [
     {
@@ -8216,15 +8778,15 @@
      ]
     },
     "2w": {
-     "bull": 61000.0,
+     "bull": 87550.0,
      "bear": 254854.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 61000.0,
+     "bull_small": 87550.0,
      "bear_small": 254854.0,
-     "n_bull": 1,
+     "n_bull": 2,
      "n_bear": 5,
-     "lean": 19.3,
+     "lean": 25.6,
      "top": []
     },
     "1m": {
@@ -8240,15 +8802,15 @@
      "top": []
     },
     "1m+": {
-     "bull": 1480208.0,
-     "bear": 859406.0,
+     "bull": 1871963.0,
+     "bear": 1635701.0,
      "bull_big": 971955.0,
-     "bear_big": 302175.0,
-     "bull_small": 508253.0,
-     "bear_small": 557231.0,
-     "n_bull": 13,
-     "n_bear": 11,
-     "lean": 63.3,
+     "bear_big": 713675.0,
+     "bull_small": 900008.0,
+     "bear_small": 922026.0,
+     "n_bull": 21,
+     "n_bear": 21,
+     "lean": 53.4,
      "top": [
       {
        "time": "12:13",
@@ -8369,39 +8931,59 @@
      46.7
     ],
     [
-     "13:18",
+     "13:30",
      46.7
+    ],
+    [
+     "13:45",
+     47.8
+    ],
+    [
+     "14:00",
+     47.0
+    ],
+    [
+     "14:15",
+     43.0
+    ],
+    [
+     "14:30",
+     43.6
+    ],
+    [
+     "14:42",
+     44.0
     ]
    ],
-   "speed": "quiet",
-   "speed_text": "Quiet last 15m",
-   "recent_total": 38340.0,
+   "speed": "flip_bull",
+   "speed_text": "Flipping bullish",
+   "recent_total": 199625.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 18.6,
-    "n_bull_big": 2.4,
-    "n_bear_small": 22.0,
+    "n_bull_small": 23.0,
+    "n_bull_big": 3.6,
+    "n_bear_small": 25.6,
     "n_bear_big": 1.6,
-    "bull_small": 1065197.2,
-    "bull_big": 968886.6,
-    "bear_small": 1265607.0,
+    "bull_small": 1279822.0,
+    "bull_big": 1379956.6,
+    "bear_small": 1511199.2,
     "bear_big": 922519.2,
-    "ratio_small": 0.9,
-    "ratio_big": 1.0
+    "ratio_small": 0.95,
+    "ratio_big": 1.33
    },
    "vs": {
-    "n_bull_small": 0.86,
-    "n_bull_big": 1.25,
-    "n_bear_small": 0.86,
-    "n_bear_big": 1.88
+    "n_bull_small": 1.09,
+    "n_bull_big": 0.83,
+    "n_bear_small": 1.05,
+    "n_bear_big": 3.12
    },
    "vs_read": {
     "code": "normal",
-    "text": "About normal (bulls 0.9x, bears 0.9x)",
-    "x": 0.93,
+    "text": "About normal (bulls 1.1x, bears 1.2x)",
+    "x": 1.18,
     "short": "About normal"
    },
    "ready": {
@@ -8411,28 +8993,28 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "53% bearish",
+      "detail": "56% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
       "label": "$1M+ of $200K+ money on the bearish side",
       "ok": true,
-      "detail": "$1.0M vs $1.0M other side (needs $1M+ and more)",
+      "detail": "$1.4M vs $1.0M other side (needs $1M+ and more)",
       "miss": "other side has more $200K+ money"
      },
      {
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "quiet last 15 min",
+      "detail": "flipping bullish, last 15m 62% bull",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "22 bearish orders vs ~24 normal (0.9x)",
+      "detail": "32 bearish orders vs ~27 normal (1.2x)",
       "miss": "count not above normal"
      }
     ],
@@ -8470,7 +9052,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 46.7
+      "lean": 44.0
      }
     ],
     "overall": "Mixed",
@@ -8486,31 +9068,31 @@
   "SCHW": {
    "bull_small": 62370.0,
    "bull_big": 0.0,
-   "bear_small": 249960.0,
+   "bear_small": 343561.0,
    "bear_big": 0.0,
-   "n": 5,
+   "n": 6,
    "n_bull_small": 1,
    "n_bull_big": 0,
-   "n_bear_small": 4,
+   "n_bear_small": 5,
    "n_bear_big": 0,
    "skipped_multileg": 1620000.0,
    "skipped_itm": 0.0,
    "bull": 62370.0,
-   "bear": 249960.0,
-   "lean": 20.0,
+   "bear": 343561.0,
+   "lean": 15.4,
    "big_lean": null,
    "recent_bull": 0.0,
-   "recent_bear": 77422.0,
-   "recent_lean": 0.0,
-   "early_lean": 26.6,
+   "recent_bear": 0.0,
+   "recent_lean": null,
+   "early_lean": 15.4,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 94.23,
-    "last": 93.22,
+    "last": 93.46,
     "low": 93.22,
     "high": 94.23,
-    "chg": -1.07
+    "chg": -0.82
    },
    "top": [],
    "repeat": null,
@@ -8553,14 +9135,14 @@
     },
     "1m+": {
      "bull": 62370.0,
-     "bear": 140782.0,
+     "bear": 234383.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
      "bull_small": 62370.0,
-     "bear_small": 140782.0,
+     "bear_small": 234383.0,
      "n_bull": 1,
-     "n_bear": 2,
-     "lean": 30.7,
+     "n_bear": 3,
+     "lean": 21.0,
      "top": []
     }
    },
@@ -8618,39 +9200,59 @@
      26.6
     ],
     [
-     "13:18",
+     "13:30",
      20.0
+    ],
+    [
+     "13:45",
+     20.0
+    ],
+    [
+     "14:00",
+     15.4
+    ],
+    [
+     "14:15",
+     15.4
+    ],
+    [
+     "14:30",
+     15.4
+    ],
+    [
+     "14:42",
+     15.4
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
-   "recent_total": 77422.0,
+   "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 7.6,
-    "n_bull_big": 0.6,
-    "n_bear_small": 7.6,
+    "n_bull_small": 8.0,
+    "n_bull_big": 0.8,
+    "n_bear_small": 9.2,
     "n_bear_big": 0.8,
-    "bull_small": 468112.8,
-    "bull_big": 357240.0,
-    "bear_small": 494470.6,
+    "bull_small": 481666.8,
+    "bull_big": 411148.0,
+    "bear_small": 553729.2,
     "bear_big": 465299.4,
-    "ratio_small": 0.96,
+    "ratio_small": 0.85,
     "ratio_big": 0.5
    },
    "vs": {
-    "n_bull_small": 0.13,
+    "n_bull_small": 0.12,
     "n_bull_big": 0.0,
-    "n_bear_small": 0.53,
+    "n_bear_small": 0.54,
     "n_bear_big": 0.0
    },
    "vs_read": {
     "code": "quiet",
     "text": "Quieter than normal (0.5x)",
-    "x": 0.48,
+    "x": 0.5,
     "short": "Quieter than normal (0.5x)"
    },
    "ready": {
@@ -8660,7 +9262,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": true,
-      "detail": "80% bearish",
+      "detail": "85% bearish",
       "miss": "no one-sided lean"
      },
      {
@@ -8681,7 +9283,7 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": false,
-      "detail": "4 bearish orders vs ~8 normal (0.5x)",
+      "detail": "5 bearish orders vs ~10 normal (0.5x)",
       "miss": "count not above normal"
      }
     ],
@@ -8719,7 +9321,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "bear",
-      "lean": 20.0
+      "lean": 15.4
      }
     ],
     "overall": "Mixed",
@@ -8735,17 +9337,17 @@
   "LUV": {
    "bull_small": 0.0,
    "bull_big": 0.0,
-   "bear_small": 72814.0,
+   "bear_small": 108537.0,
    "bear_big": 0.0,
-   "n": 2,
+   "n": 3,
    "n_bull_small": 0,
    "n_bull_big": 0,
-   "n_bear_small": 2,
+   "n_bear_small": 3,
    "n_bear_big": 0,
    "skipped_multileg": 145728.0,
    "skipped_itm": 33000.0,
    "bull": 0.0,
-   "bear": 72814.0,
+   "bear": 108537.0,
    "lean": 0.0,
    "big_lean": null,
    "recent_bull": 0.0,
@@ -8756,24 +9358,24 @@
    "call_dir": null,
    "px": {
     "first": 42.71,
-    "last": 42.35,
+    "last": 42.89,
     "low": 42.35,
     "high": 42.92,
-    "chg": -0.84
+    "chg": 0.42
    },
    "top": [],
    "repeat": null,
    "buckets": {
     "wk": {
      "bull": 0.0,
-     "bear": 0.0,
+     "bear": 35723.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
      "bull_small": 0.0,
-     "bear_small": 0.0,
+     "bear_small": 35723.0,
      "n_bull": 0,
-     "n_bear": 0,
-     "lean": null,
+     "n_bear": 1,
+     "lean": 0.0,
      "top": []
     },
     "2w": {
@@ -8843,7 +9445,27 @@
      0.0
     ],
     [
-     "13:18",
+     "13:30",
+     0.0
+    ],
+    [
+     "13:45",
+     0.0
+    ],
+    [
+     "14:00",
+     0.0
+    ],
+    [
+     "14:15",
+     0.0
+    ],
+    [
+     "14:30",
+     0.0
+    ],
+    [
+     "14:42",
      0.0
     ]
    ],
@@ -8851,17 +9473,17 @@
    "speed_text": "Quiet last 15m",
    "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
     "n_bull_small": 0.4,
     "n_bull_big": 0.0,
-    "n_bear_small": 0.8,
+    "n_bear_small": 1.0,
     "n_bear_big": 0.2,
     "bull_small": 27919.0,
     "bull_big": 0.0,
-    "bear_small": 40854.8,
+    "bear_small": 50070.8,
     "bear_big": 69653.2,
     "ratio_small": 0.0,
     "ratio_big": 0.0
@@ -8869,14 +9491,14 @@
    "vs": {
     "n_bull_small": 0.0,
     "n_bull_big": null,
-    "n_bear_small": 2.5,
+    "n_bear_small": 3.0,
     "n_bear_big": 0.0
    },
    "vs_read": {
     "code": "unusual_bear",
-    "text": "Unusually bearish: 2.0x normal bearish orders",
-    "x": 2.0,
-    "short": "Bearish orders 2.0x normal"
+    "text": "Unusually bearish: 2.5x normal bearish orders",
+    "x": 2.5,
+    "short": "Bearish orders 2.5x normal"
    },
    "ready": {
     "dir": "bear",
@@ -8906,7 +9528,7 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "2 bearish orders vs ~1 normal (2.0x)",
+      "detail": "3 bearish orders vs ~1 normal (2.5x)",
       "miss": "count not above normal"
      }
     ],
@@ -8973,10 +9595,10 @@
    "bear": 690890.0,
    "lean": 28.0,
    "big_lean": 0.0,
-   "recent_bull": 76138.0,
-   "recent_bear": 57000.0,
-   "recent_lean": 57.2,
-   "early_lean": 23.3,
+   "recent_bull": 0.0,
+   "recent_bear": 0.0,
+   "recent_lean": null,
+   "early_lean": 28.0,
    "call": "Whales selling the rip",
    "call_dir": "bear",
    "px": {
@@ -9134,40 +9756,60 @@
      28.0
     ],
     [
-     "13:18",
+     "13:30",
+     28.0
+    ],
+    [
+     "13:45",
+     28.0
+    ],
+    [
+     "14:00",
+     28.0
+    ],
+    [
+     "14:15",
+     28.0
+    ],
+    [
+     "14:30",
+     28.0
+    ],
+    [
+     "14:42",
      28.0
     ]
    ],
-   "speed": "flip_bull",
-   "speed_text": "Flipping bullish",
-   "recent_total": 133138.0,
+   "speed": "quiet",
+   "speed_text": "Quiet last 15m",
+   "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 3.2,
-    "n_bull_big": 0.6,
-    "n_bear_small": 5.4,
-    "n_bear_big": 0.0,
-    "bull_small": 207947.2,
-    "bull_big": 244515.8,
-    "bear_small": 257750.0,
-    "bear_big": 0.0,
-    "ratio_small": 0.73,
-    "ratio_big": null
+    "n_bull_small": 3.4,
+    "n_bull_big": 0.8,
+    "n_bear_small": 6.4,
+    "n_bear_big": 0.2,
+    "bull_small": 245447.2,
+    "bull_big": 287569.0,
+    "bear_small": 289274.0,
+    "bear_big": 51810.0,
+    "ratio_small": 0.69,
+    "ratio_big": 0.0
    },
    "vs": {
-    "n_bull_small": 1.88,
+    "n_bull_small": 1.76,
     "n_bull_big": 0.0,
-    "n_bear_small": 1.11,
-    "n_bear_big": null
+    "n_bear_small": 0.94,
+    "n_bear_big": 5.0
    },
    "vs_read": {
     "code": "unusual_bull",
-    "text": "Unusually bullish: 1.6x normal bullish orders",
-    "x": 1.58,
-    "short": "Bullish orders 1.6x normal"
+    "text": "Unusually bullish: 1.4x normal bullish orders",
+    "x": 1.43,
+    "short": "Bullish orders 1.4x normal"
    },
    "ready": {
     "dir": "bear",
@@ -9190,20 +9832,20 @@
       "key": "accel",
       "label": "Accelerating",
       "ok": false,
-      "detail": "flipping bullish, last 15m 57% bull",
+      "detail": "quiet last 15 min",
       "miss": "not accelerating"
      },
      {
       "key": "count",
       "label": "Above-normal order count",
-      "ok": true,
-      "detail": "7 bearish orders vs ~5 normal (1.3x)",
+      "ok": false,
+      "detail": "7 bearish orders vs ~7 normal (1.1x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: under $1M of $200K+ money, not accelerating",
-    "short": "Thin: under $1M of $200K+ money, not accelerating"
+    "verdict": "Thin \u2014 missing: under $1M of $200K+ money, not accelerating, count not above normal",
+    "short": "Thin: under $1M of $200K+ money, not accelerating, count not above normal"
    },
    "read5": {
     "days": [
@@ -9249,33 +9891,33 @@
    }
   },
   "WEC": {
-   "bull_small": 186000.0,
+   "bull_small": 217498.0,
    "bull_big": 0.0,
    "bear_small": 278390.0,
    "bear_big": 0.0,
-   "n": 6,
-   "n_bull_small": 3,
+   "n": 7,
+   "n_bull_small": 4,
    "n_bull_big": 0,
    "n_bear_small": 3,
    "n_bear_big": 0,
    "skipped_multileg": 728802.0,
    "skipped_itm": 0.0,
-   "bull": 186000.0,
+   "bull": 217498.0,
    "bear": 278390.0,
-   "lean": 40.1,
+   "lean": 43.9,
    "big_lean": null,
    "recent_bull": 0.0,
    "recent_bear": 0.0,
    "recent_lean": null,
-   "early_lean": 40.1,
+   "early_lean": 43.9,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 117.97,
-    "last": 118.07,
-    "low": 117.97,
+    "last": 117.87,
+    "low": 117.87,
     "high": 118.23,
-    "chg": 0.08
+    "chg": -0.08
    },
    "top": [],
    "repeat": null,
@@ -9317,15 +9959,15 @@
      "top": []
     },
     "1m+": {
-     "bull": 186000.0,
+     "bull": 217498.0,
      "bear": 278390.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 186000.0,
+     "bull_small": 217498.0,
      "bear_small": 278390.0,
-     "n_bull": 3,
+     "n_bull": 4,
      "n_bear": 3,
-     "lean": 40.1,
+     "lean": 43.9,
      "top": []
     }
    },
@@ -9379,15 +10021,35 @@
      40.1
     ],
     [
-     "13:18",
+     "13:30",
      40.1
+    ],
+    [
+     "13:45",
+     40.1
+    ],
+    [
+     "14:00",
+     43.9
+    ],
+    [
+     "14:15",
+     43.9
+    ],
+    [
+     "14:30",
+     43.9
+    ],
+    [
+     "14:42",
+     43.9
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
    "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
@@ -9420,7 +10082,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": false,
-      "detail": "60% bearish",
+      "detail": "56% bearish",
       "miss": "no one-sided lean"
      },
      {
@@ -9475,7 +10137,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "mixed",
-      "lean": 40.1
+      "lean": 43.9
      }
     ],
     "overall": "Building",
@@ -9491,31 +10153,31 @@
   "DUK": {
    "bull_small": 31680.0,
    "bull_big": 0.0,
-   "bear_small": 85100.0,
+   "bear_small": 133610.0,
    "bear_big": 0.0,
-   "n": 3,
+   "n": 4,
    "n_bull_small": 1,
    "n_bull_big": 0,
-   "n_bear_small": 2,
+   "n_bear_small": 3,
    "n_bear_big": 0,
    "skipped_multileg": 0.0,
    "skipped_itm": 0.0,
    "bull": 31680.0,
-   "bear": 85100.0,
-   "lean": 27.1,
+   "bear": 133610.0,
+   "lean": 19.2,
    "big_lean": null,
    "recent_bull": 0.0,
    "recent_bear": 0.0,
    "recent_lean": null,
-   "early_lean": 27.1,
+   "early_lean": 19.2,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 130.02,
-    "last": 129.85,
-    "low": 129.76,
+    "last": 129.43,
+    "low": 129.43,
     "high": 130.02,
-    "chg": -0.13
+    "chg": -0.46
    },
    "top": [],
    "repeat": null,
@@ -9558,14 +10220,14 @@
     },
     "1m+": {
      "bull": 31680.0,
-     "bear": 85100.0,
+     "bear": 133610.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
      "bull_small": 31680.0,
-     "bear_small": 85100.0,
+     "bear_small": 133610.0,
      "n_bull": 1,
-     "n_bear": 2,
-     "lean": 27.1,
+     "n_bear": 3,
+     "lean": 19.2,
      "top": []
     }
    },
@@ -9623,23 +10285,43 @@
      27.1
     ],
     [
-     "13:18",
+     "13:30",
      27.1
+    ],
+    [
+     "13:45",
+     27.1
+    ],
+    [
+     "14:00",
+     27.1
+    ],
+    [
+     "14:15",
+     19.2
+    ],
+    [
+     "14:30",
+     19.2
+    ],
+    [
+     "14:42",
+     19.2
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
    "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
-    "n_bull_small": 0.6,
+    "n_bull_small": 0.8,
     "n_bull_big": 0.0,
     "n_bear_small": 1.2,
     "n_bear_big": 0.0,
-    "bull_small": 33405.4,
+    "bull_small": 43005.4,
     "bull_big": 0.0,
     "bear_small": 76733.2,
     "bear_big": 0.0,
@@ -9647,16 +10329,16 @@
     "ratio_big": null
    },
    "vs": {
-    "n_bull_small": 1.67,
+    "n_bull_small": 1.25,
     "n_bull_big": null,
-    "n_bear_small": 1.67,
+    "n_bear_small": 2.5,
     "n_bear_big": null
    },
    "vs_read": {
-    "code": "busy",
-    "text": "Busy both ways: 1.7x+ normal orders",
-    "x": 1.67,
-    "short": "Busy both ways: 1.7x normal"
+    "code": "unusual_bear",
+    "text": "Unusually bearish: 2.5x normal bearish orders",
+    "x": 2.5,
+    "short": "Bearish orders 2.5x normal"
    },
    "ready": {
     "dir": "bear",
@@ -9665,7 +10347,7 @@
       "key": "lean",
       "label": "One-sided lean (65%+)",
       "ok": true,
-      "detail": "73% bearish",
+      "detail": "81% bearish",
       "miss": "no one-sided lean"
      },
      {
@@ -9686,7 +10368,7 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "2 bearish orders vs ~1 normal (1.7x)",
+      "detail": "3 bearish orders vs ~1 normal (2.5x)",
       "miss": "count not above normal"
      }
     ],
@@ -9724,7 +10406,7 @@
       "date": "2026-12-09",
       "wd": "Wed",
       "mark": "bear",
-      "lean": 27.1
+      "lean": 19.2
      }
     ],
     "overall": "Mixed",
@@ -9738,27 +10420,34 @@
    }
   },
   "SO": {
-   "bull_small": 31969.0,
+   "bull_small": 67069.0,
    "bull_big": 0.0,
-   "bear_small": 0.0,
+   "bear_small": 104100.0,
    "bear_big": 0.0,
-   "n": 1,
-   "n_bull_small": 1,
+   "n": 5,
+   "n_bull_small": 2,
    "n_bull_big": 0,
-   "n_bear_small": 0,
+   "n_bear_small": 3,
    "n_bear_big": 0,
    "skipped_multileg": 0.0,
    "skipped_itm": 0.0,
-   "bull": 31969.0,
-   "bear": 0.0,
-   "lean": 100.0,
+   "bull": 67069.0,
+   "bear": 104100.0,
+   "lean": 39.2,
    "big_lean": null,
    "recent_bull": 0.0,
    "recent_bear": 0.0,
    "recent_lean": null,
-   "early_lean": 100.0,
+   "early_lean": 39.2,
    "call": "Nothing significant",
    "call_dir": null,
+   "px": {
+    "first": 94.78,
+    "last": 94.41,
+    "low": 94.41,
+    "high": 94.78,
+    "chg": -0.39
+   },
    "top": [],
    "repeat": null,
    "buckets": {
@@ -9799,15 +10488,15 @@
      "top": []
     },
     "1m+": {
-     "bull": 31969.0,
-     "bear": 0.0,
+     "bull": 67069.0,
+     "bear": 104100.0,
      "bull_big": 0.0,
      "bear_big": 0.0,
-     "bull_small": 31969.0,
-     "bear_small": 0.0,
-     "n_bull": 1,
-     "n_bear": 0,
-     "lean": 100.0,
+     "bull_small": 67069.0,
+     "bear_small": 104100.0,
+     "n_bull": 2,
+     "n_bear": 3,
+     "lean": 39.2,
      "top": []
     }
    },
@@ -9849,15 +10538,35 @@
      100.0
     ],
     [
-     "13:18",
+     "13:30",
      100.0
+    ],
+    [
+     "13:45",
+     100.0
+    ],
+    [
+     "14:00",
+     39.2
+    ],
+    [
+     "14:15",
+     39.2
+    ],
+    [
+     "14:30",
+     39.2
+    ],
+    [
+     "14:42",
+     39.2
     ]
    ],
    "speed": "quiet",
    "speed_text": "Quiet last 15m",
    "recent_total": 0.0,
    "base": {
-    "slot": "13:15",
+    "slot": "14:30",
     "days": 5,
     "first": "2026-11-17",
     "last": "2026-12-08",
@@ -9873,30 +10582,30 @@
     "ratio_big": 0.0
    },
    "vs": {
-    "n_bull_small": 1.25,
+    "n_bull_small": 2.5,
     "n_bull_big": null,
-    "n_bear_small": 0.0,
+    "n_bear_small": 2.14,
     "n_bear_big": 0.0
    },
    "vs_read": {
-    "code": "lean_bull",
-    "text": "Bullish tilt vs normal: bulls 1.2x, bears 0.0x",
-    "x": 1.25,
-    "short": "Bullish tilt vs normal"
+    "code": "unusual_bull",
+    "text": "Unusually bullish: 2.5x normal bullish orders",
+    "x": 2.5,
+    "short": "Bullish orders 2.5x normal"
    },
    "ready": {
-    "dir": "bull",
+    "dir": "bear",
     "items": [
      {
       "key": "lean",
       "label": "One-sided lean (65%+)",
-      "ok": true,
-      "detail": "100% bullish",
+      "ok": false,
+      "detail": "61% bearish",
       "miss": "no one-sided lean"
      },
      {
       "key": "big",
-      "label": "$1M+ of $200K+ money on the bullish side",
+      "label": "$1M+ of $200K+ money on the bearish side",
       "ok": false,
       "detail": "$0.0M vs $0.0M other side (needs $1M+ and more)",
       "miss": "no $200K+ money"
@@ -9912,13 +10621,13 @@
       "key": "count",
       "label": "Above-normal order count",
       "ok": true,
-      "detail": "1 bullish orders vs ~1 normal (1.2x)",
+      "detail": "3 bearish orders vs ~2 normal (1.9x)",
       "miss": "count not above normal"
      }
     ],
     "ready": false,
-    "verdict": "Thin \u2014 missing: no $200K+ money, not accelerating",
-    "short": "Thin: no $200K+ money, not accelerating"
+    "verdict": "Thin \u2014 missing: no one-sided lean, no $200K+ money, not accelerating",
+    "short": "Thin: no one-sided lean, no $200K+ money, not accelerating"
    },
    "read5": {
     "days": [
@@ -9948,8 +10657,8 @@
      {
       "date": "2026-12-09",
       "wd": "Wed",
-      "mark": "bull",
-      "lean": 100.0
+      "mark": "bear",
+      "lean": 39.2
      }
     ],
     "overall": "Mixed",
@@ -9965,33 +10674,33 @@
  },
  "gauges": {
   "SPY": {
-   "bull_small": 29715197.0,
-   "bull_big": 148972199.0,
-   "bear_small": 19686158.0,
-   "bear_big": 81812237.0,
-   "n": 632,
-   "n_bull_small": 216,
-   "n_bull_big": 151,
-   "n_bear_small": 146,
-   "n_bear_big": 119,
-   "skipped_multileg": 99612328.0,
-   "skipped_itm": 19012839.0,
-   "bull": 178687396.0,
-   "bear": 101498395.0,
-   "lean": 63.8,
-   "big_lean": 64.6,
-   "recent_bull": 3810370.0,
-   "recent_bear": 2458233.0,
-   "recent_lean": 60.8,
-   "early_lean": 63.8,
+   "bull_small": 46729851.0,
+   "bull_big": 185307833.0,
+   "bear_small": 34219738.0,
+   "bear_big": 129690803.0,
+   "n": 1016,
+   "n_bull_small": 338,
+   "n_bull_big": 231,
+   "n_bear_small": 249,
+   "n_bear_big": 198,
+   "skipped_multileg": 158900000.0,
+   "skipped_itm": 19648936.0,
+   "bull": 232037684.0,
+   "bear": 163910541.0,
+   "lean": 58.6,
+   "big_lean": 58.8,
+   "recent_bull": 15880418.0,
+   "recent_bear": 11416910.0,
+   "recent_lean": 58.2,
+   "early_lean": 58.6,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 722.43,
-    "last": 722.66,
-    "low": 721.99,
+    "last": 719.53,
+    "low": 716.72,
     "high": 727.48,
-    "chg": 0.03
+    "chg": -0.4
    },
    "top": [
     {
@@ -10085,18 +10794,18 @@
      "bucket": "2w"
     }
    ],
-   "repeat": "3/19/27 690P hit 11 times ($50.7M, buyers and sellers); 2/19/27 700P hit 14 times ($15.3M, all buyers)",
+   "repeat": "3/19/27 690P hit 12 times ($50.9M, buyers and sellers); 2/19/27 700P hit 25 times ($24.4M, all buyers)",
    "buckets": {
     "wk": {
-     "bull": 22895716.0,
-     "bear": 20580212.0,
-     "bull_big": 7592254.0,
-     "bear_big": 9733543.0,
-     "bull_small": 15303462.0,
-     "bear_small": 10846669.0,
-     "n_bull": 139,
-     "n_bear": 114,
-     "lean": 52.7,
+     "bull": 36429638.0,
+     "bear": 30482984.0,
+     "bull_big": 13146956.0,
+     "bear_big": 13562654.0,
+     "bull_small": 23282682.0,
+     "bear_small": 16920330.0,
+     "n_bull": 217,
+     "n_bear": 172,
+     "lean": 54.4,
      "top": [
       {
        "time": "09:36",
@@ -10117,6 +10826,24 @@
        "bucket": "wk"
       },
       {
+       "time": "14:17",
+       "ts": "2:17",
+       "contract": "12/11 $725P",
+       "exp": "12/11",
+       "strike": "725",
+       "cp": "PUT",
+       "size": 1000,
+       "price": "10.00",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 1000000,
+       "spot": "717.55",
+       "dte": 2,
+       "bucket": "wk"
+      },
+      {
        "time": "09:52",
        "ts": "9:52",
        "contract": "12/10 $730C",
@@ -10133,37 +10860,19 @@
        "spot": "726.435",
        "dte": 1,
        "bucket": "wk"
-      },
-      {
-       "time": "10:49",
-       "ts": "10:49",
-       "contract": "12/11 $725C",
-       "exp": "12/11",
-       "strike": "725",
-       "cp": "CALL",
-       "size": 1001,
-       "price": "6.26",
-       "side": "Bid",
-       "sidecode": "B",
-       "sweep": true,
-       "dir": "bear",
-       "premium": 626331,
-       "spot": "725.87",
-       "dte": 2,
-       "bucket": "wk"
       }
      ]
     },
     "2w": {
-     "bull": 80279312.0,
-     "bear": 24762205.0,
-     "bull_big": 73667804.0,
-     "bear_big": 21723584.0,
-     "bull_small": 6611508.0,
-     "bear_small": 3038621.0,
-     "n_bull": 110,
-     "n_bear": 56,
-     "lean": 76.4,
+     "bull": 100117287.0,
+     "bear": 39333600.0,
+     "bull_big": 89013888.0,
+     "bear_big": 32764335.0,
+     "bull_small": 11103399.0,
+     "bear_small": 6569265.0,
+     "n_bull": 166,
+     "n_bear": 103,
+     "lean": 71.8,
      "top": [
       {
        "time": "09:42",
@@ -10222,15 +10931,15 @@
      ]
     },
     "1m": {
-     "bull": 7851101.0,
-     "bear": 3908111.0,
-     "bull_big": 6174052.0,
-     "bear_big": 2397004.0,
-     "bull_small": 1677049.0,
-     "bear_small": 1511107.0,
-     "n_bull": 20,
-     "n_bear": 18,
-     "lean": 66.8,
+     "bull": 11996077.0,
+     "bear": 9701880.0,
+     "bull_big": 9548649.0,
+     "bear_big": 7027163.0,
+     "bull_small": 2447428.0,
+     "bear_small": 2674717.0,
+     "n_bull": 33,
+     "n_bear": 33,
+     "lean": 55.3,
      "top": [
       {
        "time": "11:53",
@@ -10269,35 +10978,35 @@
        "bucket": "1m"
       },
       {
-       "time": "12:24",
-       "ts": "12:24",
-       "contract": "12/31 $692P",
+       "time": "13:29",
+       "ts": "1:29",
+       "contract": "12/31 $654C",
        "exp": "12/31",
-       "strike": "692",
-       "cp": "PUT",
-       "size": 1738,
-       "price": "4.84",
-       "side": "Ask",
-       "sidecode": "A",
+       "strike": "654",
+       "cp": "CALL",
+       "size": 200,
+       "price": "70.94",
+       "side": "Bid",
+       "sidecode": "B",
        "sweep": false,
        "dir": "bear",
-       "premium": 841192,
-       "spot": "723.48",
+       "premium": 1418737,
+       "spot": "723.13",
        "dte": 22,
        "bucket": "1m"
       }
      ]
     },
     "1m+": {
-     "bull": 67661267.0,
-     "bear": 52247867.0,
-     "bull_big": 61538089.0,
-     "bear_big": 47958106.0,
-     "bull_small": 6123178.0,
-     "bear_small": 4289761.0,
-     "n_bull": 98,
-     "n_bear": 77,
-     "lean": 56.4,
+     "bull": 83494682.0,
+     "bear": 84392077.0,
+     "bull_big": 73598340.0,
+     "bear_big": 76336651.0,
+     "bull_small": 9896342.0,
+     "bear_small": 8055426.0,
+     "n_bull": 153,
+     "n_bear": 139,
+     "lean": 49.7,
      "top": [
       {
        "time": "09:34",
@@ -10418,42 +11127,62 @@
      63.8
     ],
     [
-     "13:18",
-     63.8
+     "13:30",
+     63.7
+    ],
+    [
+     "13:45",
+     63.7
+    ],
+    [
+     "14:00",
+     63.1
+    ],
+    [
+     "14:15",
+     59.6
+    ],
+    [
+     "14:30",
+     58.2
+    ],
+    [
+     "14:42",
+     58.6
     ]
    ],
    "speed": "steady",
    "speed_text": "Steady",
-   "recent_total": 6268603.0
+   "recent_total": 27297328.0
   },
   "QQQ": {
-   "bull_small": 19821945.0,
-   "bull_big": 19103771.0,
-   "bear_small": 20499977.0,
-   "bear_big": 32853454.0,
-   "n": 408,
-   "n_bull_small": 143,
-   "n_bull_big": 56,
-   "n_bear_small": 150,
-   "n_bear_big": 59,
-   "skipped_multileg": 172323622.0,
-   "skipped_itm": 1531619.0,
-   "bull": 38925716.0,
-   "bear": 53353431.0,
-   "lean": 42.2,
-   "big_lean": 36.8,
-   "recent_bull": 500998.0,
-   "recent_bear": 1810866.0,
-   "recent_lean": 21.7,
-   "early_lean": 42.7,
+   "bull_small": 31771953.0,
+   "bull_big": 40334978.0,
+   "bear_small": 29646380.0,
+   "bear_big": 49242400.0,
+   "n": 648,
+   "n_bull_small": 234,
+   "n_bull_big": 101,
+   "n_bear_small": 220,
+   "n_bear_big": 93,
+   "skipped_multileg": 219221483.0,
+   "skipped_itm": 2298219.0,
+   "bull": 72106931.0,
+   "bear": 78888780.0,
+   "lean": 47.8,
+   "big_lean": 45.0,
+   "recent_bull": 11620731.0,
+   "recent_bear": 9158170.0,
+   "recent_lean": 55.9,
+   "early_lean": 46.5,
    "call": "Nothing significant",
    "call_dir": null,
    "px": {
     "first": 647.02,
-    "last": 650.99,
-    "low": 647.02,
+    "last": 648.42,
+    "low": 645.17,
     "high": 655.22,
-    "chg": 0.61
+    "chg": 0.22
    },
    "top": [
     {
@@ -10475,6 +11204,24 @@
      "bucket": "wk"
     },
     {
+     "time": "14:29",
+     "ts": "2:29",
+     "contract": "12/18 $610P",
+     "exp": "12/18",
+     "strike": "610",
+     "cp": "PUT",
+     "size": 10479,
+     "price": "3.75",
+     "side": "Ask",
+     "sidecode": "A",
+     "sweep": false,
+     "dir": "bear",
+     "premium": 3926645,
+     "spot": "645.49",
+     "dte": 9,
+     "bucket": "2w"
+    },
+    {
      "time": "12:11",
      "ts": "12:11",
      "contract": "2/19/27 $630P",
@@ -10493,72 +11240,54 @@
      "bucket": "1m+"
     },
     {
-     "time": "09:45",
-     "ts": "9:45",
-     "contract": "12/11 $648C",
-     "exp": "12/11",
-     "strike": "648",
-     "cp": "CALL",
-     "size": 1200,
-     "price": "10.84",
+     "time": "13:45",
+     "ts": "1:45",
+     "contract": "2/26/27 $650P",
+     "exp": "2/26/27",
+     "strike": "650",
+     "cp": "PUT",
+     "size": 740,
+     "price": "28.60",
      "side": "Bid",
      "sidecode": "B",
      "sweep": true,
-     "dir": "bear",
-     "premium": 1300221,
-     "spot": "652.29",
-     "dte": 2,
-     "bucket": "wk"
-    },
-    {
-     "time": "13:03",
-     "ts": "1:03",
-     "contract": "12/17/27 $670P",
-     "exp": "12/17/27",
-     "strike": "670",
-     "cp": "PUT",
-     "size": 170,
-     "price": "63.74",
-     "side": "Ask",
-     "sidecode": "A",
-     "sweep": false,
-     "dir": "bear",
-     "premium": 1083593,
-     "spot": "650.88",
-     "dte": 373,
+     "dir": "bull",
+     "premium": 2116360,
+     "spot": "651.42",
+     "dte": 79,
      "bucket": "1m+"
     },
     {
-     "time": "09:55",
-     "ts": "9:55",
-     "contract": "12/11 $645P",
-     "exp": "12/11",
-     "strike": "645",
+     "time": "13:44",
+     "ts": "1:44",
+     "contract": "2/26/27 $650P",
+     "exp": "2/26/27",
+     "strike": "650",
      "cp": "PUT",
-     "size": 2328,
-     "price": "4.65",
-     "side": "Ask",
-     "sidecode": "A",
+     "size": 600,
+     "price": "28.50",
+     "side": "Bid",
+     "sidecode": "B",
      "sweep": false,
-     "dir": "bear",
-     "premium": 1082520,
-     "spot": "653.745",
-     "dte": 2,
-     "bucket": "wk"
+     "dir": "bull",
+     "premium": 1710000,
+     "spot": "651.54",
+     "dte": 79,
+     "bucket": "1m+"
     }
    ],
-   "repeat": "12/17/27 670P hit 3 times ($2.0M, buyers and sellers); 1/29/27 620P hit 2 times ($1.9M, all buyers)",
+   "repeat": "2/26/27 650P hit 8 times ($7.3M, all sellers); 1/15/27 640P hit 4 times ($2.9M, buyers and sellers)",
    "buckets": {
     "wk": {
-     "bull": 20717243.0,
-     "bear": 27582203.0,
-     "bull_big": 6407583.0,
-     "bear_big": 13295752.0,
-     "bull_small": 14309660.0,
-     "bear_small": 14286451.0,
-     "n_bull": 123,
-     "n_bear": 124,
-     "lean": 42.9,
+     "bull": 30842065.0,
+     "bear": 37037819.0,
+     "bull_big": 10372799.0,
+     "bear_big": 18030252.0,
+     "bull_small": 20469266.0,
+     "bear_small": 19007567.0,
+     "n_bull": 183,
+     "n_bear": 176,
+     "lean": 45.4,
      "top": [
       {
        "time": "11:25",
@@ -10617,16 +11346,34 @@
      ]
     },
     "2w": {
-     "bull": 4935846.0,
-     "bear": 4115503.0,
-     "bull_big": 4097650.0,
-     "bear_big": 2633739.0,
-     "bull_small": 838196.0,
-     "bear_small": 1481764.0,
-     "n_bull": 19,
-     "n_bear": 19,
-     "lean": 54.5,
+     "bull": 8500750.0,
+     "bear": 12747123.0,
+     "bull_big": 5452185.0,
+     "bear_big": 9871585.0,
+     "bull_small": 3048565.0,
+     "bear_small": 2875538.0,
+     "n_bull": 40,
+     "n_bear": 40,
+     "lean": 40.0,
      "top": [
+      {
+       "time": "14:29",
+       "ts": "2:29",
+       "contract": "12/18 $610P",
+       "exp": "12/18",
+       "strike": "610",
+       "cp": "PUT",
+       "size": 10479,
+       "price": "3.75",
+       "side": "Ask",
+       "sidecode": "A",
+       "sweep": false,
+       "dir": "bear",
+       "premium": 3926645,
+       "spot": "645.49",
+       "dte": 9,
+       "bucket": "2w"
+      },
       {
        "time": "09:51",
        "ts": "9:51",
@@ -10646,53 +11393,35 @@
        "bucket": "2w"
       },
       {
-       "time": "12:33",
-       "ts": "12:33",
-       "contract": "12/18 $650P",
-       "exp": "12/18",
-       "strike": "650",
+       "time": "14:25",
+       "ts": "2:25",
+       "contract": "12/14 $651P",
+       "exp": "12/14",
+       "strike": "651",
        "cp": "PUT",
-       "size": 500,
-       "price": "12.30",
+       "size": 600,
+       "price": "11.59",
        "side": "Ask",
        "sidecode": "A",
        "sweep": false,
        "dir": "bear",
-       "premium": 615000,
-       "spot": "650.47",
-       "dte": 9,
-       "bucket": "2w"
-      },
-      {
-       "time": "11:14",
-       "ts": "11:14",
-       "contract": "12/18 $665C",
-       "exp": "12/18",
-       "strike": "665",
-       "cp": "CALL",
-       "size": 780,
-       "price": "7.30",
-       "side": "Ask",
-       "sidecode": "A",
-       "sweep": false,
-       "dir": "bull",
-       "premium": 569400,
-       "spot": "653.52",
-       "dte": 9,
+       "premium": 695156,
+       "spot": "646.605",
+       "dte": 5,
        "bucket": "2w"
       }
      ]
     },
     "1m": {
-     "bull": 581609.0,
-     "bear": 1366300.0,
-     "bull_big": 0.0,
-     "bear_big": 991800.0,
-     "bull_small": 581609.0,
-     "bear_small": 374500.0,
-     "n_bull": 4,
-     "n_bear": 6,
-     "lean": 29.9,
+     "bull": 1296248.0,
+     "bear": 2682505.0,
+     "bull_big": 553139.0,
+     "bear_big": 1458400.0,
+     "bull_small": 743109.0,
+     "bear_small": 1224105.0,
+     "n_bull": 7,
+     "n_bear": 14,
+     "lean": 32.6,
      "top": [
       {
        "time": "11:18",
@@ -10713,53 +11442,53 @@
        "bucket": "1m"
       },
       {
-       "time": "12:08",
-       "ts": "12:08",
-       "contract": "12/31 $645C",
-       "exp": "12/31",
-       "strike": "645",
-       "cp": "CALL",
-       "size": 100,
-       "price": "21.25",
+       "time": "14:15",
+       "ts": "2:15",
+       "contract": "12/24 $650P",
+       "exp": "12/24",
+       "strike": "650",
+       "cp": "PUT",
+       "size": 202,
+       "price": "16.58",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
-       "dir": "bear",
-       "premium": 212500,
-       "spot": "650.578",
-       "dte": 22,
+       "dir": "bull",
+       "premium": 334939,
+       "spot": "647.55",
+       "dte": 15,
        "bucket": "1m"
       },
       {
-       "time": "09:47",
-       "ts": "9:47",
-       "contract": "12/31 $672C",
-       "exp": "12/31",
-       "strike": "672",
+       "time": "14:01",
+       "ts": "2:01",
+       "contract": "1/08/27 $644C",
+       "exp": "1/08/27",
+       "strike": "644",
        "cp": "CALL",
-       "size": 250,
-       "price": "8.08",
+       "size": 100,
+       "price": "24.34",
        "side": "Bid",
        "sidecode": "B",
        "sweep": false,
        "dir": "bear",
-       "premium": 202000,
-       "spot": "651.68",
-       "dte": 22,
+       "premium": 243400,
+       "spot": "649.99",
+       "dte": 30,
        "bucket": "1m"
       }
      ]
     },
     "1m+": {
-     "bull": 12691018.0,
-     "bear": 20289425.0,
-     "bull_big": 8598538.0,
-     "bear_big": 15932163.0,
-     "bull_small": 4092480.0,
-     "bear_small": 4357262.0,
-     "n_bull": 53,
-     "n_bear": 60,
-     "lean": 38.5,
+     "bull": 31467868.0,
+     "bear": 26421333.0,
+     "bull_big": 23956855.0,
+     "bear_big": 19882163.0,
+     "bull_small": 7511013.0,
+     "bear_small": 6539170.0,
+     "n_bull": 105,
+     "n_bear": 83,
+     "lean": 54.4,
      "top": [
       {
        "time": "12:11",
@@ -10780,39 +11509,39 @@
        "bucket": "1m+"
       },
       {
-       "time": "13:03",
-       "ts": "1:03",
-       "contract": "12/17/27 $670P",
-       "exp": "12/17/27",
-       "strike": "670",
+       "time": "13:45",
+       "ts": "1:45",
+       "contract": "2/26/27 $650P",
+       "exp": "2/26/27",
+       "strike": "650",
        "cp": "PUT",
-       "size": 170,
-       "price": "63.74",
-       "side": "Ask",
-       "sidecode": "A",
-       "sweep": false,
-       "dir": "bear",
-       "premium": 1083593,
-       "spot": "650.88",
-       "dte": 373,
+       "size": 740,
+       "price": "28.60",
+       "side": "Bid",
+       "sidecode": "B",
+       "sweep": true,
+       "dir": "bull",
+       "premium": 2116360,
+       "spot": "651.42",
+       "dte": 79,
        "bucket": "1m+"
       },
       {
-       "time": "13:14",
-       "ts": "1:14",
-       "contract": "6/17/27 $675P",
-       "exp": "6/17/27",
-       "strike": "675",
+       "time": "13:44",
+       "ts": "1:44",
+       "contract": "2/26/27 $650P",
+       "exp": "2/26/27",
+       "strike": "650",
        "cp": "PUT",
-       "size": 200,
-       "price": "53.30",
-       "side": "Ask",
-       "sidecode": "A",
+       "size": 600,
+       "price": "28.50",
+       "side": "Bid",
+       "sidecode": "B",
        "sweep": false,
-       "dir": "bear",
-       "premium": 1066000,
-       "spot": "650.6751",
-       "dte": 190,
+       "dir": "bull",
+       "premium": 1710000,
+       "spot": "651.54",
+       "dte": 79,
        "bucket": "1m+"
       }
      ]
@@ -10880,19 +11609,39 @@
      41.9
     ],
     [
-     "13:18",
-     42.2
+     "13:30",
+     42.4
+    ],
+    [
+     "13:45",
+     43.6
+    ],
+    [
+     "14:00",
+     46.9
+    ],
+    [
+     "14:15",
+     46.8
+    ],
+    [
+     "14:30",
+     45.2
+    ],
+    [
+     "14:42",
+     47.8
     ]
    ],
-   "speed": "up_bear",
-   "speed_text": "Picking up bearish",
-   "recent_total": 2311864.0
+   "speed": "steady",
+   "speed_text": "Steady",
+   "recent_total": 20778901.0
   }
  },
  "tide": {
-  "time": "13:15",
-  "ncp": 112199158.0,
-  "npp": -164431432.0,
+  "time": "14:40",
+  "ncp": 78074606.0,
+  "npp": -101052494.0,
   "read": "Bullish"
  },
  "focus": null,
@@ -11839,106 +12588,106 @@
   },
   "2026-12-09": {
    "GOOGL": {
-    "lean": 43.8,
-    "n": 321
+    "lean": 40.2,
+    "n": 404
    },
    "MSFT": {
-    "lean": 44.8,
-    "n": 955
+    "lean": 42.6,
+    "n": 1135
    },
    "AAPL": {
-    "lean": 46.0,
-    "n": 253
+    "lean": 50.9,
+    "n": 460
    },
    "AMD": {
-    "lean": 47.6,
-    "n": 1084
+    "lean": 46.3,
+    "n": 1322
    },
    "NVDA": {
-    "lean": 45.0,
-    "n": 1953
+    "lean": 45.6,
+    "n": 2318
    },
    "MU": {
-    "lean": 59.1,
-    "n": 5062
+    "lean": 56.9,
+    "n": 5954
    },
    "AMZN": {
-    "lean": 44.6,
-    "n": 184
+    "lean": 47.3,
+    "n": 236
    },
    "META": {
-    "lean": 50.0,
-    "n": 468
+    "lean": 50.2,
+    "n": 615
    },
    "TSLA": {
-    "lean": 44.9,
-    "n": 1147
+    "lean": 40.6,
+    "n": 1536
    },
    "AVGO": {
-    "lean": 39.6,
-    "n": 622
+    "lean": 40.7,
+    "n": 760
    },
    "CRWD": {
-    "lean": 53.7,
-    "n": 165
+    "lean": 50.4,
+    "n": 250
    },
    "NBIS": {
-    "lean": 57.4,
-    "n": 121
+    "lean": 53.9,
+    "n": 175
    },
    "PLTR": {
-    "lean": 53.8,
-    "n": 158
+    "lean": 56.7,
+    "n": 238
    },
    "SHOP": {
-    "lean": 73.9,
-    "n": 27
+    "lean": 71.4,
+    "n": 29
    },
    "BRK.B": {
-    "lean": 47.6,
-    "n": 30
+    "lean": 36.7,
+    "n": 36
    },
    "KO": {
-    "lean": 18.2,
-    "n": 17
+    "lean": 19.6,
+    "n": 19
    },
    "PEP": {
     "lean": 31.2,
     "n": 2
    },
    "WMT": {
-    "lean": 63.7,
-    "n": 54
+    "lean": 63.2,
+    "n": 58
    },
    "JPM": {
-    "lean": 46.7,
-    "n": 41
+    "lean": 44.0,
+    "n": 60
    },
    "SCHW": {
-    "lean": 20.0,
-    "n": 5
+    "lean": 15.4,
+    "n": 6
    },
    "LUV": {
     "lean": 0.0,
-    "n": 2
+    "n": 3
    },
    "DAL": {
     "lean": 28.0,
     "n": 13
    },
    "WEC": {
-    "lean": 40.1,
-    "n": 6
+    "lean": 43.9,
+    "n": 7
    },
    "DUK": {
-    "lean": 27.1,
-    "n": 3
+    "lean": 19.2,
+    "n": 4
    },
    "SO": {
-    "lean": 100.0,
-    "n": 1
+    "lean": 39.2,
+    "n": 5
    }
   }
  },
- "api_calls": 36
+ "api_calls": 35
 }
